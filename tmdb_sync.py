@@ -109,6 +109,31 @@ def aired_episodes(show_id, season, today):
                   if e.get("air_date") and e["air_date"] <= today)
 
 
+def apply_file_rules(g, rules):
+    """Aplica lo que has aclarado a mano sobre archivos sin reconocer (overrides.json -> "files").
+
+    rules: {clave_de_archivo: {"season": N, "episode": M?}  |  {"ignore": true}}
+    Sin episodio, el archivo cuenta como parte de un pack (temporada completa).
+    Devuelve una copia de g con las temporadas ajustadas y la lista de lo que sigue sin reconocer.
+    """
+    left, seasons = [], json.loads(json.dumps(g.get("seasons", {})))
+    for u in g.get("unrecognized", []):
+        r = (rules or {}).get(u["key"])
+        if not r:
+            left.append(u)
+        elif r.get("ignore"):
+            continue
+        elif r.get("season") is not None:
+            d = seasons.setdefault(str(r["season"]), {"packed": 0, "episodes": []})
+            if r.get("episode") is None:
+                d["packed"] += u["count"]
+            elif r["episode"] not in d["episodes"]:
+                d["episodes"] = sorted(d["episodes"] + [r["episode"]])
+        else:
+            left.append(u)
+    return {**g, "seasons": seasons, "unrecognized": left}
+
+
 def build_entry(g, d, confianza, today):
     last = d.get("last_episode_to_air") or {}
     nxt = d.get("next_episode_to_air") or None
@@ -171,6 +196,7 @@ def build_entry(g, d, confianza, today):
         "size_gb": g["size_gb"],
         "files": g["file_count"],
         "last_activity": g["last_activity"],
+        "unrecognized": g.get("unrecognized", []),
     }
 
 
@@ -203,6 +229,7 @@ def main():
         ov = overrides.get(tid, {})
         if ov.get("ignore"):
             continue
+        g = apply_file_rules(g, (overrides.get("files") or {}).get(tid))
         if ov.get("tmdb_id"):
             matches[tid] = {"tmdb_id": ov["tmdb_id"], "match": "manual"}
         elif tid not in matches:

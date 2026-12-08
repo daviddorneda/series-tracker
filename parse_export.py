@@ -69,6 +69,15 @@ def clean_title(title):
     return (names or [t]), year
 
 
+RE_PART = re.compile(r"\.part\d+\.rar$", re.I)
+RE_EXT = re.compile(r"\.(rar|zip|7z|mkv|mp4|avi|m4v|r\d\d)$", re.I)
+
+
+def file_key(fn):
+    """Nombre sin la extensión ni el .partNN.rar: todas las partes de un mismo archivo comparten clave."""
+    return RE_EXT.sub("", RE_PART.sub("", fn)).strip()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("export")
@@ -131,14 +140,17 @@ def main():
 
         seasons = {}
         unknown = 0
+        unk = defaultdict(int)
         for fn in p["files"]:
             r = season_of(fn)
             if r is None:
                 unknown += 1
+                unk[file_key(fn)] += 1
                 continue
             s, e = r
             if not (0 <= s <= 60):
                 unknown += 1
+                unk[file_key(fn)] += 1
                 continue
             d = seasons.setdefault(str(s), {"packed": 0, "episodes": []})
             if e is None:
@@ -159,7 +171,8 @@ def main():
             continue
         order = ov.get("order") or ("tvdb" if (p["tvdb"] or RE_TVDB.search(t["title"])) else "tmdb")
         series.append({**base, "kind": "serie", "order": order, "seasons": seasons,
-                       "unrecognized_files": unknown})
+                       "unrecognized_files": unknown,
+                       "unrecognized": [{"key": k, "count": c} for k, c in sorted(unk.items())]})
 
     series.sort(key=lambda s: s["title"].lower())
     out = {

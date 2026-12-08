@@ -4,6 +4,8 @@ struct DiskCache: Codable {
     var matches: [Int: Match] = [:]        // tema de Telegram -> ficha TMDB
     var details: [Int: TVDetails] = [:]    // id TMDB -> ficha
     var syncedAt: Date?
+    var fileRules: [String: FileRule]?     // "tema|clave" -> lo aclarado a mano sobre archivos sin reconocer
+    var pendingFiles: [String: FileRule]?  // reglas aún sin subir a GitHub
     var seasonEps: [String: [Int]]?        // "idTMDB-temporada" -> episodios ya emitidos
     var pending: [Int: Int]?               // fichas corregidas aún sin subir a GitHub (tema -> id TMDB)
 }
@@ -48,6 +50,63 @@ final class CatalogStore: ObservableObject {
         loadGroup()
         loadCache()
         rebuild()
+    }
+
+    // MARK: archivos sin reconocer
+
+    /// Reglas de overrides.json (copia que lleva la app) + las que has aclarado en este iPhone.
+    private func allFileRules() -> [String: FileRule] {
+        var out: [String: FileRule] = [:]
+        if let url = Bundle.main.url(forResource: "overrides", withExtension: "json"),
+           let data = try? Data(contentsOf: url),
+           let obj = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any],
+           let files = obj["files"] as? [String: Any] {
+            for (topic, v) in files {
+                guard let d = v as? [String: Any] else { continue }
+                for (key, r) in d {
+                    guard let rd = r as? [String: Any] else { continue }
+                    out["\(topic)|\(key)"] = FileRule(season: rd["season"] as? Int, episode: rd["episode"] as? Int,
+                                                       ignore: rd["ignore"] as? Bool)
+                }
+            }
+        }
+        for (k, v) in cache.fileRules ?? [:] { out[k] = v }
+        return out
+    }
+
+    /// La serie con lo aclarado a mano ya aplicado (mismas reglas que apply_file_rules en tmdb_sync.py).
+    private func adjusted(_ s: GroupSeries) -> GroupSeries {
+        guard let list = s.unrecognized, !list.isEmpty else { return s }
+        let rules = allFileRules()
+        var out = s
+        var left: [Unrecognized] = []
+        for u in list {
+            guard let r = rules["\(s.topicId)|\(u.key)"] else { left.append(u); continue }
+            if r.ignore == true { continue }
+            guard let season = r.season else { left.append(u); continue }
+            var info = out.seasons[String(season)] ?? SeasonInfo(packed: 0, episodes: [], assumed: nil)
+            if let e = r.episode {
+                if !info.episodes.contains(e) { info.episodes.append(e); info.episodes.sort() }
+            } else {
+                info.packed += u.count
+            }
+            out.seasons[String(season)] = info
+        }
+        out.unrecognized = left
+        return out
+    }
+
+    func setFileRule(topicId: Int, key: String, rule: FileRule) async {
+        let k = "\(topicId)|\(key)"
+        var rules = cache.fileRules ?? [:]
+        rules[k] = rule
+        cache.fileRules = rules
+        var p = cache.pendingFiles ?? [:]
+        p[k] = rule
+        cache.pendingFiles = p
+        saveCache()
+        rebuild()
+        await flushPending()
     }
 
     // MARK: carga / guardado
@@ -106,7 +165,7 @@ final class CatalogStore: ObservableObject {
     private func rebuild() {
         let today = Self.today()
         let synced = cache.syncedAt != nil
-        entries = group.series.map { s in
+        entries = group.series.map(adjusted).map { s in
             let m = cache.matches[s.topicId]
             let d = m.flatMap { cache.details[$0.tmdbId] }
             return SeriesEntry(group: s, match: m, details: d, synced: synced, today: today,
@@ -136,18 +195,31 @@ final class CatalogStore: ObservableObject {
         hasGitHub = !(UserDefaults.standard.string(forKey: Self.ghTokenName) ?? "").isEmpty
     }
 
-    var pendingCount: Int { cache.pending?.count ?? 0 }
+    var pendingCount: Int { (cache.pending?.count ?? 0) + (cache.pendingFiles?.count ?? 0) }
 
     /// Sube a overrides.json las fichas pendientes. Si falla, quedan guardadas y se reintenta más tarde.
     func flushPending() async {
-        guard hasGitHub, let items = cache.pending, !items.isEmpty,
+        let items = cache.pending ?? [:]
+        let pf = cache.pendingFiles ?? [:]
+        guard hasGitHub, !items.isEmpty || !pf.isEmpty,
               let token = UserDefaults.standard.string(forKey: Self.ghTokenName) else { return }
         do {
-            try await GitHubSync(token: token, repo: githubRepo).pushOverrides(items)
+            var files: [Int: [String: [String: Any]]] = [:]
+            for (k, r) in pf {
+                guard let bar = k.firstIndex(of: "|"), let topic = Int(k[k.startIndex..<bar]) else { continue }
+                let key = String(k[k.index(after: bar)...])
+                var d: [String: Any] = [:]
+                if r.ignore == true { d["ignore"] = true }
+                if let s = r.season { d["season"] = s }
+                if let e = r.episode { d["episode"] = e }
+                files[topic, default: [:]][key] = d
+            }
+            try await GitHubSync(token: token, repo: githubRepo).pushOverrides(items, files: files)
             cache.pending = [:]
+            cache.pendingFiles = [:]
             saveCache()
             objectWillChange.send()
-            githubStatus = "Enviadas a GitHub: \(items.count). La web se actualizará en un par de minutos."
+            githubStatus = "Enviado a GitHub. La web se actualizará en un par de minutos."
         } catch {
             githubStatus = "No se pudo enviar a GitHub (\(error.localizedDescription)). Se reintentará."
         }
@@ -176,7 +248,7 @@ final class CatalogStore: ObservableObject {
         guard hasKey else { errorMessage = "Falta la clave de TMDB (pestaña Ajustes)."; return }
         isRefreshing = true
         errorMessage = nil
-        let series = group.series
+        let series = group.series.map(adjusted)
         total = series.count
         done = 0
         let client = TMDBClient(key: key)

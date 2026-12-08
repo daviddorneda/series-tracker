@@ -18,7 +18,23 @@ struct GroupSeries: Codable, Identifiable, Hashable {
     var lastActivity: String
     var seasons: [String: SeasonInfo]
     var order: String?          // "tvdb" si el tema está ordenado por TVDB
+    var unrecognized: [Unrecognized]?   // archivos cuyo nombre no dice temporada ni episodio
     var id: Int { topicId }
+}
+
+/// Archivos sin reconocer agrupados por nombre (sin .partNN.rar): todas las partes cuentan como uno.
+struct Unrecognized: Codable, Hashable, Identifiable {
+    var key: String
+    var count: Int
+    var id: String { key }
+}
+
+/// Lo que aclaras a mano sobre un archivo sin reconocer.
+/// Sin episodio cuenta como pack (temporada completa); con episodio, como episodio suelto.
+struct FileRule: Codable, Hashable {
+    var season: Int?
+    var episode: Int?
+    var ignore: Bool?
 }
 
 struct SeasonInfo: Codable, Hashable {

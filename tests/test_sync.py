@@ -62,3 +62,12 @@ g1 = {"topic_id": 1, "title": "X", "size_gb": 1, "file_count": 3, "last_activity
 e = t.build_entry(g1, show(7, "X", "Returning Series", [(1, 10), (2, 10)], ep(2, 10, "2026-06-01")), "exacta", TODAY)
 assert e["partial"] == [{"season": 1, "have": 3, "of": 4, "missing_eps": [2]}], e["partial"]
 print("episodios sueltos OK")
+
+# --- archivos sin reconocer aclarados a mano
+g2 = {"seasons": {"1": {"packed": 0, "episodes": [1]}},
+      "unrecognized": [{"key": "A", "count": 3}, {"key": "B", "count": 1}, {"key": "C", "count": 2}, {"key": "D", "count": 1}]}
+r = t.apply_file_rules(g2, {"A": {"season": 2}, "B": {"season": 1, "episode": 4}, "C": {"ignore": True}})
+assert r["seasons"] == {"1": {"packed": 0, "episodes": [1, 4]}, "2": {"packed": 3, "episodes": []}}, r["seasons"]
+assert r["unrecognized"] == [{"key": "D", "count": 1}], r["unrecognized"]
+assert g2["seasons"] == {"1": {"packed": 0, "episodes": [1]}}      # no modifica el original
+print("reglas de archivos OK")

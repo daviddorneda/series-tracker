@@ -46,7 +46,7 @@ struct GitHubSync {
     }
 
     /// Añade/actualiza {"<tema>": {"tmdb_id": N}} en overrides.json, conservando el resto de claves.
-    func pushOverrides(_ items: [Int: Int]) async throws {
+    func pushOverrides(_ items: [Int: Int], files: [Int: [String: [String: Any]]] = [:]) async throws {
         for attempt in 0..<2 {
             // 1) leer el fichero actual
             let (data, resp) = try await URLSession.shared.data(for: try request("GET", "/contents/overrides.json?ref=main"))
@@ -64,12 +64,21 @@ struct GitHubSync {
                 entry["tmdb_id"] = tmdb
                 dict[String(topic)] = entry
             }
+            if !files.isEmpty {
+                var all = dict["files"] as? [String: Any] ?? [:]
+                for (topic, rules) in files {
+                    var t = all[String(topic)] as? [String: Any] ?? [:]
+                    for (k, r) in rules { t[k] = r }
+                    all[String(topic)] = t
+                }
+                dict["files"] = all
+            }
             let out = try JSONSerialization.data(withJSONObject: dict,
                                                  options: [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes])
 
             // 3) escribir (si alguien cambió el fichero entretanto, se reintenta una vez)
             let payload: [String: Any] = [
-                "message": "Fichas confirmadas desde la app (\(items.count))",
+                "message": "Cambios desde la app (fichas: \(items.count), archivos: \(files.values.reduce(0) { $0 + $1.count }))",
                 "content": out.base64EncodedString(),
                 "sha": sha,
                 "branch": "main"

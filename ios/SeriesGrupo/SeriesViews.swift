@@ -241,6 +241,26 @@ struct SeriesDetailView: View {
                 }
             }
 
+            if let unk = e.group.unrecognized, !unk.isEmpty {
+                Section {
+                    ForEach(unk) { u in
+                        NavigationLink {
+                            FileRuleView(topicId: e.group.topicId, item: u)
+                        } label: {
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(u.key).lineLimit(2)
+                                Text(u.count == 1 ? "1 archivo" : "\(u.count) archivos")
+                                    .font(.caption).foregroundStyle(.secondary)
+                            }
+                        }
+                    }
+                } header: {
+                    Text("Archivos sin reconocer")
+                } footer: {
+                    Text("Su nombre no dice temporada ni episodio. Toca uno para aclarar qué es.")
+                }
+            }
+
             Section("Datos") {
                 if let d = e.details {
                     LabeledContent("Ficha TMDB", value: d.name ?? "—")
@@ -324,6 +344,60 @@ struct SeasonGrid: View {
                         .strokeBorder(color, style: StrokeStyle(lineWidth: 1, dash: [3]))
                 }
             }
+    }
+}
+
+// MARK: - Aclarar un archivo sin reconocer
+
+struct FileRuleView: View {
+    @EnvironmentObject var store: CatalogStore
+    @Environment(\.dismiss) private var dismiss
+    let topicId: Int
+    let item: Unrecognized
+
+    enum Kind: String, CaseIterable { case pack = "Temporada completa", episode = "Episodio suelto", ignore = "Ignorar" }
+    @State private var kind: Kind = .pack
+    @State private var season = 1
+    @State private var episode = 1
+
+    var body: some View {
+        Form {
+            Section("Archivo") {
+                Text(item.key)
+                Text(item.count == 1 ? "1 archivo" : "\(item.count) partes o archivos con este nombre")
+                    .font(.caption).foregroundStyle(.secondary)
+            }
+            Section("¿Qué es?") {
+                Picker("Tipo", selection: $kind) {
+                    ForEach(Kind.allCases, id: \.self) { Text($0.rawValue).tag($0) }
+                }
+                .pickerStyle(.segmented)
+                if kind != .ignore {
+                    Stepper("Temporada \(season)", value: $season, in: 0...60)
+                }
+                if kind == .episode {
+                    Stepper("Episodio \(episode)", value: $episode, in: 1...999)
+                }
+            }
+            Section {
+                Button("Guardar") {
+                    let rule: FileRule
+                    switch kind {
+                    case .pack: rule = FileRule(season: season, episode: nil, ignore: nil)
+                    case .episode: rule = FileRule(season: season, episode: episode, ignore: nil)
+                    case .ignore: rule = FileRule(season: nil, episode: nil, ignore: true)
+                    }
+                    Task {
+                        await store.setFileRule(topicId: topicId, key: item.key, rule: rule)
+                        dismiss()
+                    }
+                }
+            } footer: {
+                Text("Temporada 0 son los especiales. Si tienes GitHub conectado, también se guarda en el repositorio para la web.")
+            }
+        }
+        .navigationTitle("Aclarar archivo")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 

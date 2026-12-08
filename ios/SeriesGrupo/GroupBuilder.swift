@@ -66,6 +66,14 @@ enum GroupBuilder {
         regex.stringByReplacingMatches(in: s, options: [], range: full(s), withTemplate: t)
     }
 
+    private static let rePart = re("\\.part\\d+\\.rar$", .caseInsensitive)
+    private static let reExt = re("\\.(rar|zip|7z|mkv|mp4|avi|m4v|r\\d\\d)$", .caseInsensitive)
+
+    /// Nombre sin extensión ni .partNN.rar: todas las partes de un archivo comparten clave (igual que parse_export.py).
+    static func fileKey(_ name: String) -> String {
+        sub(reExt, sub(rePart, name, with: ""), with: "").trimmingCharacters(in: .whitespaces)
+    }
+
     static func plain(_ s: String) -> String {
         s.replacingOccurrences(of: "\u{FE0F}", with: "")
             .trimmingCharacters(in: .whitespacesAndNewlines)
@@ -164,8 +172,9 @@ enum GroupBuilder {
             }
 
             var seasons: [String: SeasonInfo] = [:]
+            var unk: [String: Int] = [:]
             for f in fs {
-                guard let s = f.season, (0...60).contains(s) else { continue }
+                guard let s = f.season, (0...60).contains(s) else { unk[fileKey(f.name), default: 0] += 1; continue }
                 var info = seasons[String(s)] ?? SeasonInfo(packed: 0, episodes: [], assumed: nil)
                 if let e = f.episode {
                     if !info.episodes.contains(e) { info.episodes.append(e) }
@@ -188,7 +197,8 @@ enum GroupBuilder {
 
             series.append(GroupSeries(topicId: tid, title: t.name, searchNames: names, yearHint: year,
                                       fileCount: fs.count, sizeGb: sizeGb, lastActivity: lastDay,
-                                      seasons: seasons, order: order))
+                                      seasons: seasons, order: order,
+                                      unrecognized: unk.sorted { $0.key < $1.key }.map { Unrecognized(key: $0.key, count: $0.value) }))
         }
 
         series.sort { $0.title.localizedCaseInsensitiveCompare($1.title) == .orderedAscending }

@@ -147,6 +147,8 @@ function card(s){
     const pe=(s.partial||[]).filter(p=>p.missing_eps&&p.missing_eps.length);
     if(pe.length) bd.append(el("span","b falta","Faltan episodios: "+pe.map(p=>`T${p.season} ${p.missing_eps.map(e=>"E"+e).join(" ")}`).join(" · ")));
   }
+  const un=(s.unrecognized||[]).reduce((a,u)=>a+u.count,0);
+  if(un){ const u=el("span","b rev",`${un} sin reconocer`); u.title=(s.unrecognized||[]).map(x=>x.key).join("\n")+"\n(se aclaran desde la app)"; bd.append(u); }
   if(s.order==="tvdb") bd.append(el("span","b sin_match","Orden TVDB"));
   if(s.next_air) bd.append(el("span","b renovada","Próx. "+fmtDate(s.next_air)));
   if(s.match==="revisar") bd.append(el("span","b rev","Revisar ficha"));
