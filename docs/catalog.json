@@ -1,0 +1,8267 @@
+{
+ "generated_at": "2026-12-08T14:22:56+00:00",
+ "group_parsed_at": "2026-12-08T13:55:33+00:00",
+ "series": [
+  {
+   "order": "tmdb",
+   "topic_id": 1980,
+   "title": "9-1-1 Lone Star",
+   "tmdb_id": 89393,
+   "tvdb_id": 364080,
+   "tmdb_name": "9-1-1: Lone Star",
+   "original_name": "9-1-1: Lone Star",
+   "match": "exacta",
+   "poster": "/BOTITv548LYGB4xRD3rHfbwkqm.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "FOX",
+   "first_air": "2020-01-19",
+   "last_air": "2025-02-03",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 19,
+     "episodes": 0,
+     "tmdb_eps": 14
+    },
+    "3": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "4": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 18
+    }
+   },
+   "missing": [
+    5
+   ],
+   "partial": [],
+   "size_gb": 148.88,
+   "files": 75,
+   "last_activity": "2023-12-17"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 21147,
+   "title": "9-1-1 Nashville",
+   "tmdb_id": 284838,
+   "tvdb_id": 460463,
+   "tmdb_name": "9-1-1: Nashville",
+   "original_name": "9-1-1: Nashville",
+   "match": "exacta",
+   "poster": "/63JFLM8L8H1Jlp62kZGPvSKc50j.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "ABC",
+   "first_air": "2025-10-09",
+   "last_air": "2026-11-19",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": "2027-01-07",
+   "next_ep": {
+    "season": 2,
+    "episode": 7
+   },
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 18,
+     "tmdb_eps": 18
+    }
+   },
+   "missing": [
+    2
+   ],
+   "partial": [],
+   "size_gb": 33.31,
+   "files": 18,
+   "last_activity": "2026-06-15"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1353,
+   "title": "911",
+   "tmdb_id": 65619,
+   "tvdb_id": 300745,
+   "tmdb_name": "911",
+   "original_name": "911",
+   "match": "exacta",
+   "poster": "/hr1eiVvKs97zVfrl3YIr97HeV72.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "V",
+   "first_air": "2015-09-11",
+   "last_air": "2017-04-14",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 26
+    },
+    "2": {
+     "packed": 30,
+     "episodes": 0,
+     "tmdb_eps": 26
+    },
+    "3": {
+     "packed": 29,
+     "episodes": 0,
+     "tmdb_eps": null
+    },
+    "4": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": null
+    },
+    "5": {
+     "packed": 25,
+     "episodes": 0,
+     "tmdb_eps": null
+    },
+    "6": {
+     "packed": 30,
+     "episodes": 0,
+     "tmdb_eps": null
+    },
+    "7": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": null
+    },
+    "8": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": null
+    },
+    "9": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": null
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 390.65,
+   "files": 195,
+   "last_activity": "2026-07-03"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 14197,
+   "title": "Acuarios XXL",
+   "tmdb_id": 61329,
+   "tvdb_id": 250181,
+   "tmdb_name": "Acuarios XXL",
+   "original_name": "Tanked",
+   "match": "exacta",
+   "poster": "/njjzKLWtJ3IZVxG0A5vm0FWIAiz.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Animal Planet",
+   "first_air": "2011-08-07",
+   "last_air": "2018-12-28",
+   "tmdb_seasons": 13,
+   "tmdb_aired_seasons": 13,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 6,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 15,
+     "tmdb_eps": 15
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 23
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 11,
+     "tmdb_eps": 11
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 14
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 5,
+     "tmdb_eps": 5
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 11
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 9,
+     "tmdb_eps": 10
+    },
+    "9": {
+     "packed": 0,
+     "episodes": 9,
+     "tmdb_eps": 11
+    },
+    "10": {
+     "packed": 0,
+     "episodes": 4,
+     "tmdb_eps": 10
+    },
+    "11": {
+     "packed": 0,
+     "episodes": 1,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [
+    12,
+    13
+   ],
+   "partial": [
+    {
+     "season": 3,
+     "have": 22,
+     "of": 23
+    },
+    {
+     "season": 5,
+     "have": 13,
+     "of": 14
+    },
+    {
+     "season": 7,
+     "have": 10,
+     "of": 11
+    },
+    {
+     "season": 8,
+     "have": 9,
+     "of": 10
+    },
+    {
+     "season": 9,
+     "have": 9,
+     "of": 11
+    },
+    {
+     "season": 10,
+     "have": 4,
+     "of": 10
+    },
+    {
+     "season": 11,
+     "have": 1,
+     "of": 10
+    }
+   ],
+   "size_gb": 236.03,
+   "files": 205,
+   "last_activity": "2024-04-02"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1694,
+   "title": "After Life",
+   "tmdb_id": 79410,
+   "tvdb_id": 347507,
+   "tmdb_name": "After Life",
+   "original_name": "After Life",
+   "match": "exacta",
+   "poster": "/6eJf4h9XcvqK64vbx27EFlLVURm.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2019-03-08",
+   "last_air": "2022-01-14",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "3": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 14.51,
+   "files": 9,
+   "last_activity": "2023-10-21"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 14444,
+   "title": "Alert: Unidad de Personas Desaparecidas",
+   "tmdb_id": 202308,
+   "tvdb_id": 420207,
+   "tmdb_name": "Alert: Unidad de Personas Desaparecidas",
+   "original_name": "Alert: Missing Persons Unit",
+   "match": "exacta",
+   "poster": "/lAZzOLTWk3SCwh7LRe1h5KZfhpX.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "FOX",
+   "first_air": "2023-01-08",
+   "last_air": "2025-05-27",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 9
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 60.1,
+   "files": 37,
+   "last_activity": "2025-06-17"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3741,
+   "title": "Amor con fianza Destino Cerdeña",
+   "tmdb_id": 214302,
+   "tvdb_id": 426676,
+   "tmdb_name": "Amor con fianza: Destino Cerdeña",
+   "original_name": "Amor con fianza: Destino Cerdeña",
+   "match": "exacta",
+   "poster": "/nyJJSdRH1NOqGBN5odRRvTZoF2B.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2022-11-10",
+   "last_air": "2022-11-17",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 23.24,
+   "files": 12,
+   "last_activity": "2023-05-13"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 16782,
+   "title": "Apatrullando (2024)",
+   "tmdb_id": 256388,
+   "tvdb_id": 450931,
+   "tmdb_name": "Apatrullando",
+   "original_name": "Apatrullando",
+   "match": "exacta",
+   "poster": "/9UCbiwZIq1dFgsll0AyODyDGzMN.jpg",
+   "estado": "renovada",
+   "tmdb_status": "Returning Series",
+   "network": "laSexta",
+   "first_air": "2024-06-12",
+   "last_air": "2026-03-13",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 5,
+     "tmdb_eps": 5
+    }
+   },
+   "missing": [
+    2
+   ],
+   "partial": [],
+   "size_gb": 7.5,
+   "files": 5,
+   "last_activity": "2024-07-04"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 20441,
+   "title": "Atracadores",
+   "tmdb_id": 130523,
+   "tvdb_id": 408071,
+   "tmdb_name": "Atracadores: La serie",
+   "original_name": "Braqueurs : La série",
+   "match": "revisar",
+   "poster": "/lPpPkvOZQaYVDGHzDvdmhhUkxIS.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2021-09-24",
+   "last_air": "2023-02-17",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 6,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 6,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 7.6,
+   "files": 12,
+   "last_activity": "2025-12-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12903,
+   "title": "Better Call Saul",
+   "tmdb_id": 60059,
+   "tvdb_id": 273181,
+   "tmdb_name": "Better Call Saul",
+   "original_name": "Better Call Saul",
+   "match": "exacta",
+   "poster": "/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "AMC",
+   "first_air": "2015-02-08",
+   "last_air": "2022-08-15",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "4": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "5": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "6": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 104.62,
+   "files": 54,
+   "last_activity": "2024-01-22"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 7889,
+   "title": "Black Mirror",
+   "tmdb_id": 42009,
+   "tvdb_id": 253463,
+   "tmdb_name": "Black Mirror",
+   "original_name": "Black Mirror",
+   "match": "exacta",
+   "poster": "/pY80haDeUJLHjWLW7edqWaQ2UfW.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "Channel 4",
+   "first_air": "2011-12-04",
+   "last_air": "2025-04-10",
+   "tmdb_seasons": 7,
+   "tmdb_aired_seasons": 7,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 2,
+     "episodes": 0,
+     "tmdb_eps": 3
+    },
+    "2": {
+     "packed": 2,
+     "episodes": 0,
+     "tmdb_eps": 4
+    },
+    "3": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "4": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "5": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 3
+    },
+    "6": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 5
+    },
+    "7": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 56.04,
+   "files": 32,
+   "last_activity": "2025-04-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1320,
+   "title": "Blindspot",
+   "tmdb_id": 62710,
+   "tvdb_id": 295647,
+   "tmdb_name": "Blindspot",
+   "original_name": "Blindspot",
+   "match": "exacta",
+   "poster": "/tHN1BwqEeRsNefHWscN6W7FXrar.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "NBC",
+   "first_air": "2015-09-21",
+   "last_air": "2020-07-23",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 9,
+     "episodes": 23,
+     "tmdb_eps": 23
+    },
+    "2": {
+     "packed": 7,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 8,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "4": {
+     "packed": 7,
+     "episodes": 21,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 4,
+     "episodes": 11,
+     "tmdb_eps": 11
+    }
+   },
+   "missing": [],
+   "partial": [
+    {
+     "season": 4,
+     "have": 21,
+     "of": 22
+    }
+   ],
+   "size_gb": 145.23,
+   "files": 134,
+   "last_activity": "2024-01-25"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 16338,
+   "title": "Blue Bloods",
+   "tmdb_id": 32692,
+   "tvdb_id": 164981,
+   "tmdb_name": "Familia de policías",
+   "original_name": "Blue Bloods",
+   "match": "exacta",
+   "poster": "/c82lWgp2JDSoFjYhpbeS2TrOQtD.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "CBS",
+   "first_air": "2010-09-24",
+   "last_air": "2024-12-13",
+   "tmdb_seasons": 14,
+   "tmdb_aired_seasons": 14,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 23,
+     "tmdb_eps": 23
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "9": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "10": {
+     "packed": 0,
+     "episodes": 19,
+     "tmdb_eps": 19
+    },
+    "11": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "12": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 20
+    },
+    "13": {
+     "packed": 0,
+     "episodes": 21,
+     "tmdb_eps": 21
+    },
+    "14": {
+     "packed": 0,
+     "episodes": 18,
+     "tmdb_eps": 18
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 308.46,
+   "files": 293,
+   "last_activity": "2025-06-13"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 9685,
+   "title": "Blue Lights",
+   "tmdb_id": 218344,
+   "tvdb_id": 400187,
+   "tmdb_name": "Blue Lights",
+   "original_name": "Blue Lights",
+   "match": "exacta",
+   "poster": "/e0dGmNA9Wory3p526RX6oTpMVbF.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "BBC One",
+   "first_air": "2023-03-27",
+   "last_air": "2026-11-03",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [
+    3,
+    4
+   ],
+   "partial": [],
+   "size_gb": 42.63,
+   "files": 22,
+   "last_activity": "2024-06-19"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 561,
+   "title": "Bob's Burger",
+   "tmdb_id": 32726,
+   "tvdb_id": 194031,
+   "tmdb_name": "Bob's Burgers",
+   "original_name": "Bob's Burgers",
+   "match": "revisar",
+   "poster": "/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "FOX",
+   "first_air": "2011-01-09",
+   "last_air": "2026-05-17",
+   "tmdb_seasons": 16,
+   "tmdb_aired_seasons": 16,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 9,
+     "tmdb_eps": 9
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 23,
+     "tmdb_eps": 23
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 15,
+     "tmdb_eps": 21
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 19,
+     "tmdb_eps": 19
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 21
+    },
+    "9": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "10": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "11": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "partial": [
+    {
+     "season": 5,
+     "have": 15,
+     "of": 21
+    },
+    {
+     "season": 8,
+     "have": 20,
+     "of": 21
+    }
+   ],
+   "size_gb": 89.4,
+   "files": 209,
+   "last_activity": "2023-04-27"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1007,
+   "title": "BoJack Horseman",
+   "tmdb_id": 61222,
+   "tvdb_id": 282254,
+   "tmdb_name": "BoJack Horseman",
+   "original_name": "BoJack Horseman",
+   "match": "exacta",
+   "poster": "/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2014-08-22",
+   "last_air": "2020-01-31",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "2": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "3": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "4": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "5": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "6": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 16
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 38.28,
+   "files": 21,
+   "last_activity": "2023-12-08"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 2449,
+   "title": "Bones",
+   "tmdb_id": 1911,
+   "tvdb_id": 75682,
+   "tmdb_name": "Bones",
+   "original_name": "Bones",
+   "match": "exacta",
+   "poster": "/eyTu5c8LniVciRZIOSHTvvkkgJa.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "FOX",
+   "first_air": "2005-09-13",
+   "last_air": "2017-03-28",
+   "tmdb_seasons": 12,
+   "tmdb_aired_seasons": 12,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 29,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "3": {
+     "packed": 20,
+     "episodes": 0,
+     "tmdb_eps": 15
+    },
+    "4": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 26
+    },
+    "5": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "6": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "7": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "8": {
+     "packed": 26,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "9": {
+     "packed": 27,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "10": {
+     "packed": 25,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "11": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "12": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 12
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 571.78,
+   "files": 294,
+   "last_activity": "2023-08-03"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12149,
+   "title": "Breaking Bad",
+   "tmdb_id": 1396,
+   "tvdb_id": 81189,
+   "tmdb_name": "Breaking Bad",
+   "original_name": "Breaking Bad",
+   "match": "exacta",
+   "poster": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "AMC",
+   "first_air": "2008-01-20",
+   "last_air": "2013-09-29",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 7
+    },
+    "2": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "3": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "4": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "5": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 16
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 108.22,
+   "files": 55,
+   "last_activity": "2024-01-15"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12967,
+   "title": "Castle",
+   "tmdb_id": 1419,
+   "tvdb_id": 83462,
+   "tmdb_name": "Castle",
+   "original_name": "Castle",
+   "match": "exacta",
+   "poster": "/kQPTXQbh4gob7fDwAoacnREwZTe.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "ABC",
+   "first_air": "2009-03-09",
+   "last_air": "2016-05-16",
+   "tmdb_seasons": 8,
+   "tmdb_aired_seasons": 8,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "3": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 33,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "5": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "6": {
+     "packed": 33,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "7": {
+     "packed": 33,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "8": {
+     "packed": 31,
+     "episodes": 0,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 494.04,
+   "files": 246,
+   "last_activity": "2024-01-30"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1156,
+   "title": "Chicago Fire",
+   "tmdb_id": 44006,
+   "tvdb_id": 258541,
+   "tmdb_name": "Chicago Fire",
+   "original_name": "Chicago Fire",
+   "match": "exacta",
+   "poster": "/mqwUwexSSiBGC9qGgu38tKczFn.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "NBC",
+   "first_air": "2012-10-10",
+   "last_air": "2026-11-18",
+   "tmdb_seasons": 15,
+   "tmdb_aired_seasons": 15,
+   "next_air": "2026-12-09",
+   "next_ep": {
+    "season": 15,
+    "episode": 8
+   },
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "2": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 29,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "4": {
+     "packed": 27,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "5": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "6": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "7": {
+     "packed": 27,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "8": {
+     "packed": 25,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "9": {
+     "packed": 35,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "10": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "11": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "12": {
+     "packed": 19,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "13": {
+     "packed": 30,
+     "episodes": 0,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [
+    14,
+    15
+   ],
+   "partial": [],
+   "size_gb": 746.62,
+   "files": 372,
+   "last_activity": "2026-07-08"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 17522,
+   "title": "Chicago Justice",
+   "tmdb_id": 67993,
+   "tvdb_id": 311896,
+   "tmdb_name": "Chicago Justice",
+   "original_name": "Chicago Justice",
+   "match": "exacta",
+   "poster": "/A3Q6lcCjNjvVAW2AWZHsWG9XL9V.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "NBC",
+   "first_air": "2017-03-01",
+   "last_air": "2017-05-14",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 9.08,
+   "files": 13,
+   "last_activity": "2024-09-08"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 15639,
+   "title": "Chicago Med",
+   "tmdb_id": 62650,
+   "tvdb_id": 295640,
+   "tmdb_name": "Chicago Med",
+   "original_name": "Chicago Med",
+   "match": "exacta",
+   "poster": "/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "NBC",
+   "first_air": "2015-11-17",
+   "last_air": "2026-11-18",
+   "tmdb_seasons": 12,
+   "tmdb_aired_seasons": 12,
+   "next_air": "2026-12-09",
+   "next_ep": {
+    "season": 12,
+    "episode": 8
+   },
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "2": {
+     "packed": 25,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "3": {
+     "packed": 18,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "4": {
+     "packed": 17,
+     "episodes": 1,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "6": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "7": {
+     "packed": 27,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "8": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "9": {
+     "packed": 19,
+     "episodes": 0,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [
+    10,
+    11,
+    12
+   ],
+   "partial": [
+    {
+     "season": 4,
+     "have": 1,
+     "of": 22
+    }
+   ],
+   "size_gb": 369.05,
+   "files": 184,
+   "last_activity": "2025-07-03"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 9962,
+   "title": "Chicago P.D",
+   "tmdb_id": 58841,
+   "tvdb_id": 269641,
+   "tmdb_name": "Chicago P.D.",
+   "original_name": "Chicago P.D.",
+   "match": "exacta",
+   "poster": "/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "NBC",
+   "first_air": "2014-01-08",
+   "last_air": "2026-11-18",
+   "tmdb_seasons": 14,
+   "tmdb_aired_seasons": 14,
+   "next_air": "2026-12-09",
+   "next_ep": {
+    "season": 14,
+    "episode": 8
+   },
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 15
+    },
+    "2": {
+     "packed": 32,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "3": {
+     "packed": 31,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "4": {
+     "packed": 30,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "5": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "6": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "7": {
+     "packed": 19,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "8": {
+     "packed": 18,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "9": {
+     "packed": 33,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "10": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "11": {
+     "packed": 18,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "12": {
+     "packed": 26,
+     "episodes": 0,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [
+    13,
+    14
+   ],
+   "partial": [],
+   "size_gb": 577.35,
+   "files": 289,
+   "last_activity": "2025-06-24"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 5906,
+   "title": "Chuck",
+   "tmdb_id": 1404,
+   "tvdb_id": 80348,
+   "tmdb_name": "Chuck",
+   "original_name": "Chuck",
+   "match": "exacta",
+   "poster": "/81foDoKoJvQZ67OlqgVqAVnVYmD.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "NBC",
+   "first_air": "2007-09-24",
+   "last_air": "2012-01-27",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 19
+    },
+    "4": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "5": {
+     "packed": 6,
+     "episodes": 0,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 84.2,
+   "files": 43,
+   "last_activity": "2023-07-22"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 4528,
+   "title": "Close Enough",
+   "tmdb_id": 84503,
+   "tvdb_id": 332335,
+   "tmdb_name": "Close Enough",
+   "original_name": "Close Enough",
+   "match": "exacta",
+   "poster": "/8aNYMcMyhv1m0MKibgCVmJrAeLs.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "HBO Max",
+   "first_air": "2020-07-09",
+   "last_air": "2022-04-07",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 2,
+     "episodes": 0,
+     "tmdb_eps": 15
+    },
+    "2": {
+     "packed": 2,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 11,
+     "tmdb_eps": 15
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 7.87,
+   "files": 15,
+   "last_activity": "2023-05-30"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 17338,
+   "title": "Coches Viejos Resucitados",
+   "tmdb_id": 257168,
+   "tvdb_id": 451673,
+   "tmdb_name": "Coches viejos resucitados",
+   "original_name": "Resurrected Rides",
+   "match": "exacta",
+   "poster": "/5jSVkv9gGFLfy8wnIC76KeQYhEM.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2024-07-24",
+   "last_air": "2024-07-24",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 9.28,
+   "files": 8,
+   "last_activity": "2024-07-24"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 17775,
+   "title": "Cross (2024)",
+   "tmdb_id": 213306,
+   "tvdb_id": 426501,
+   "tmdb_name": "Cross",
+   "original_name": "Cross",
+   "match": "exacta",
+   "poster": "/5bPu59SvLNxW27UUKluGZ5FfpDL.jpg",
+   "estado": "renovada",
+   "tmdb_status": "Returning Series",
+   "network": "Prime Video",
+   "first_air": "2024-11-14",
+   "last_air": "2026-03-18",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 41.05,
+   "files": 16,
+   "last_activity": "2026-03-18"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 10561,
+   "title": "CSI (CSI Las Vegas)",
+   "tmdb_id": 1431,
+   "tvdb_id": 72546,
+   "tmdb_name": "CSI: Las Vegas",
+   "original_name": "CSI: Crime Scene Investigation",
+   "match": "revisar",
+   "poster": "/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "CBS",
+   "first_air": "2000-10-06",
+   "last_air": "2015-02-15",
+   "tmdb_seasons": 15,
+   "tmdb_aired_seasons": 15,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 30,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "2": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "3": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "4": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "5": {
+     "packed": 19,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "6": {
+     "packed": 18,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "7": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "8": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 17
+    },
+    "9": {
+     "packed": 31,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "10": {
+     "packed": 18,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "11": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "12": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "13": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "14": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "15": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 18
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 549.91,
+   "files": 276,
+   "last_activity": "2023-12-14"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 11883,
+   "title": "CSI Nueva York",
+   "tmdb_id": 2458,
+   "tvdb_id": 73696,
+   "tmdb_name": "CSI: Nueva York",
+   "original_name": "CSI: NY",
+   "match": "exacta",
+   "poster": "/4TGV4Bb3OPay4cHkQRlfwghv3vC.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2004-09-22",
+   "last_air": "2013-02-22",
+   "tmdb_seasons": 9,
+   "tmdb_aired_seasons": 9,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "2": {
+     "packed": 18,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "3": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "5": {
+     "packed": 18,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "6": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "7": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "8": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "9": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 17
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 281.54,
+   "files": 142,
+   "last_activity": "2024-01-13"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12092,
+   "title": "CSI: Cyber",
+   "tmdb_id": 61811,
+   "tvdb_id": 281551,
+   "tmdb_name": "CSI: Cyber",
+   "original_name": "CSI: Cyber",
+   "match": "exacta",
+   "poster": "/p56xB5YJDeYaGGOaYFtsjWycTYl.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2015-03-04",
+   "last_air": "2016-03-13",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 18
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 44.77,
+   "files": 23,
+   "last_activity": "2024-01-14"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 8598,
+   "title": "CSI: Miami",
+   "tmdb_id": 1620,
+   "tvdb_id": 78310,
+   "tmdb_name": "CSI: Miami",
+   "original_name": "CSI: Miami",
+   "match": "exacta",
+   "poster": "/pNW64pjaHvf6purNaFhq4SHYRfl.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "CBS",
+   "first_air": "2002-09-23",
+   "last_air": "2012-04-08",
+   "tmdb_seasons": 10,
+   "tmdb_aired_seasons": 10,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "2": {
+     "packed": 17,
+     "episodes": 1,
+     "tmdb_eps": 24
+    },
+    "3": {
+     "packed": 18,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 18,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "5": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "6": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "7": {
+     "packed": 19,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "8": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "9": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "10": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 19
+    }
+   },
+   "missing": [],
+   "partial": [
+    {
+     "season": 2,
+     "have": 1,
+     "of": 24
+    }
+   ],
+   "size_gb": 329.75,
+   "files": 169,
+   "last_activity": "2023-12-23"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12121,
+   "title": "CSI: Vegas",
+   "tmdb_id": 122194,
+   "tvdb_id": 400248,
+   "tmdb_name": "CSI: Vegas",
+   "original_name": "CSI: Vegas",
+   "match": "exacta",
+   "poster": "/8DtOnaOQPiptM9umpV0Xntwv9t3.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2021-10-06",
+   "last_air": "2024-05-19",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 68.86,
+   "files": 38,
+   "last_activity": "2024-06-30"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 16815,
+   "title": "Desde el Mañana",
+   "tmdb_id": 249670,
+   "tvdb_id": 450515,
+   "tmdb_name": "Desde el mañana",
+   "original_name": "Desde el mañana",
+   "match": "exacta",
+   "poster": "/l28KTQLjtuwce7FVrlKis5INL3V.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Disney+",
+   "first_air": "2024-06-12",
+   "last_air": "2024-06-12",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 14.24,
+   "files": 7,
+   "last_activity": "2024-06-14"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3610,
+   "title": "Dope",
+   "tmdb_id": 75892,
+   "tvdb_id": 339662,
+   "tmdb_name": "Dope",
+   "original_name": "Dope",
+   "match": "exacta",
+   "poster": "/lsqqr89sCIrmOhJceEHTCgPmKJ4.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2017-12-22",
+   "last_air": "2019-06-28",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 4
+    },
+    "2": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 4
+    },
+    "3": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 4
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 24.76,
+   "files": 14,
+   "last_activity": "2023-05-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3313,
+   "title": "DRIFT - Partners in Crime",
+   "tmdb_id": 219347,
+   "tvdb_id": 430399,
+   "tmdb_name": "Drift - Partners in Crime",
+   "original_name": "Drift - Partners in Crime",
+   "match": "exacta",
+   "poster": "/ixEwQj5pIQ8v1sGsAYsZBAbz53e.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "Sky One",
+   "first_air": "2023-02-24",
+   "last_air": "2023-09-29",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 5
+    },
+    "2": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 5
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 29.09,
+   "files": 15,
+   "last_activity": "2023-11-16"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 6376,
+   "title": "El Coche Fantastico (1982)",
+   "tmdb_id": 2384,
+   "tvdb_id": 77216,
+   "tmdb_name": "El coche fantástico",
+   "original_name": "Knight Rider",
+   "match": "exacta",
+   "poster": "/sDt5jfNCfdeIbVyEoKXnosDwy03.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "NBC",
+   "first_air": "1982-09-26",
+   "last_air": "1986-04-04",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 37,
+     "episodes": 22,
+     "tmdb_eps": 21
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 21
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 21
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 21
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 199.83,
+   "files": 131,
+   "last_activity": "2023-08-14"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 10336,
+   "title": "El Equipo A",
+   "tmdb_id": 1516,
+   "tvdb_id": 77904,
+   "tmdb_name": "El Equipo A",
+   "original_name": "The A-Team",
+   "match": "exacta",
+   "poster": "/5FRRN2yAz0Xc3oqoURSIsQJynwM.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "NBC",
+   "first_air": "1983-01-23",
+   "last_air": "1987-03-08",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 125.84,
+   "files": 65,
+   "last_activity": "2023-11-19"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3612,
+   "title": "El negocio de los estupefacientes",
+   "tmdb_id": 105305,
+   "tvdb_id": 384508,
+   "tmdb_name": "El negocio de los estupefacientes",
+   "original_name": "The Business of Drugs",
+   "match": "exacta",
+   "poster": "/blyObONhcnleib1xqcwS9uvAfIM.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2020-07-14",
+   "last_air": "2020-07-14",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 6.71,
+   "files": 4,
+   "last_activity": "2023-05-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 19043,
+   "title": "El Principe de Bel-Air",
+   "tmdb_id": 1892,
+   "tvdb_id": 76738,
+   "tmdb_name": "El príncipe de Bel-Air",
+   "original_name": "The Fresh Prince of Bel-Air",
+   "match": "exacta",
+   "poster": "/nOsDVE1eE0mwFd6iKdpxlMHYEih.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "NBC",
+   "first_air": "1990-09-10",
+   "last_air": "1996-05-20",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 25,
+     "tmdb_eps": 25
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 24
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 26,
+     "tmdb_eps": 26
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 25,
+     "tmdb_eps": 25
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 24
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 57.17,
+   "files": 148,
+   "last_activity": "2025-06-26"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 511,
+   "title": "El Pueblo",
+   "tmdb_id": 89427,
+   "tvdb_id": 362289,
+   "tmdb_name": "El pueblo",
+   "original_name": "El pueblo",
+   "match": "exacta",
+   "poster": "/w3pJC3leDFQnXsDzHWTqvY7SyMp.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Prime Video",
+   "first_air": "2019-05-14",
+   "last_air": "2023-04-14",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "3": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "4": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 105.3,
+   "files": 54,
+   "last_activity": "2023-10-25"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 5870,
+   "title": "El verano en que me enamoré",
+   "tmdb_id": 194766,
+   "tvdb_id": 396505,
+   "tmdb_name": "El verano en que me enamoré",
+   "original_name": "The Summer I Turned Pretty",
+   "match": "exacta",
+   "poster": "/wDeFJIE5chr2P8iKW6HjyHKNm8x.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Prime Video",
+   "first_air": "2022-06-16",
+   "last_air": "2025-09-17",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 7
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [
+    3
+   ],
+   "partial": [],
+   "size_gb": 55.73,
+   "files": 32,
+   "last_activity": "2023-08-18"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 6029,
+   "title": "Fariña",
+   "tmdb_id": 77555,
+   "tvdb_id": 327799,
+   "tmdb_name": "Fariña",
+   "original_name": "Fariña",
+   "match": "exacta",
+   "poster": "/rYHpGglzDjGlRtsqb2O52ktfnmW.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Antena 3",
+   "first_air": "2018-02-28",
+   "last_air": "2019-06-06",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 0,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 11.3,
+   "files": 6,
+   "last_activity": "2023-07-31"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3560,
+   "title": "Fast & Furious Espías a todo gas",
+   "tmdb_id": 95594,
+   "tvdb_id": 372498,
+   "tmdb_name": "Fast & Furious: Espías a todo gas",
+   "original_name": "Fast & Furious Spy Racers",
+   "match": "exacta",
+   "poster": "/uf0JXBxRRzp3r3jReOKrz9llYv8.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2019-12-26",
+   "last_air": "2021-12-17",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "3": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "4": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "5": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "6": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 12
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 39.85,
+   "files": 22,
+   "last_activity": "2023-05-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 17862,
+   "title": "Fast N' Loud",
+   "tmdb_id": 46874,
+   "tvdb_id": 259393,
+   "tmdb_name": "Fast N' Loud",
+   "original_name": "Fast N' Loud",
+   "match": "exacta",
+   "poster": "/976AyeDT1isz2uAnYuQrjRkS05D.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Discovery",
+   "first_air": "2012-06-06",
+   "last_air": "2020-05-25",
+   "tmdb_seasons": 13,
+   "tmdb_aired_seasons": 13,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 20,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "2": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 7
+    },
+    "3": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "4": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "5": {
+     "packed": 21,
+     "episodes": 0,
+     "tmdb_eps": 14
+    },
+    "6": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "partial": [],
+   "size_gb": 182.06,
+   "files": 92,
+   "last_activity": "2025-12-06"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 5594,
+   "title": "FBI",
+   "tmdb_id": 80748,
+   "tvdb_id": 350071,
+   "tmdb_name": "FBI",
+   "original_name": "FBI",
+   "match": "exacta",
+   "poster": "/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "CBS",
+   "first_air": "2018-09-25",
+   "last_air": "2026-11-30",
+   "tmdb_seasons": 9,
+   "tmdb_aired_seasons": 9,
+   "next_air": "2026-12-14",
+   "next_ep": {
+    "season": 9,
+    "episode": 10
+   },
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 19,
+     "tmdb_eps": 19
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 15,
+     "tmdb_eps": 15
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 21,
+     "tmdb_eps": 21
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 23
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 1,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [
+    9
+   ],
+   "partial": [
+    {
+     "season": 5,
+     "have": 16,
+     "of": 23
+    },
+    {
+     "season": 8,
+     "have": 1,
+     "of": 22
+    }
+   ],
+   "size_gb": 124.47,
+   "files": 129,
+   "last_activity": "2025-11-08"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 2356,
+   "title": "FBI International",
+   "tmdb_id": 121658,
+   "tvdb_id": 399863,
+   "tmdb_name": "FBI: Internacional",
+   "original_name": "FBI: International",
+   "match": "exacta",
+   "poster": "/1JB0ZI31zCk9gx6dVey5hKgxdOy.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2021-09-21",
+   "last_air": "2025-05-20",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "2": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 105.73,
+   "files": 63,
+   "last_activity": "2025-09-03"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 10233,
+   "title": "FBI Most Wanted",
+   "tmdb_id": 94372,
+   "tvdb_id": 364088,
+   "tmdb_name": "FBI: Most Wanted",
+   "original_name": "FBI: Most Wanted",
+   "match": "exacta",
+   "poster": "/uwTNBqFrEur3EtK8ofWbtGXMQOP.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2020-01-07",
+   "last_air": "2025-05-20",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 14
+    },
+    "2": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 15
+    },
+    "3": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "4": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 18,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 191.33,
+   "files": 108,
+   "last_activity": "2025-05-26"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 14765,
+   "title": "Fear The Walking Dead",
+   "tmdb_id": 62286,
+   "tvdb_id": 290853,
+   "tmdb_name": "Fear the Walking Dead",
+   "original_name": "Fear the Walking Dead",
+   "match": "exacta",
+   "poster": "/rdaB95H0qnBd2Y3j8FOjUkxBuBk.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "AMC",
+   "first_air": "2015-08-23",
+   "last_air": "2023-11-19",
+   "tmdb_seasons": 8,
+   "tmdb_aired_seasons": 8,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 6,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 15,
+     "tmdb_eps": 15
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 12
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 150.3,
+   "files": 113,
+   "last_activity": "2024-04-04"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 18255,
+   "title": "Fire Country (2022)",
+   "tmdb_id": 202297,
+   "tvdb_id": 420063,
+   "tmdb_name": "Fire Country",
+   "original_name": "Fire Country",
+   "match": "exacta",
+   "poster": "/6XnA02VRG4dhBpTZWGZuXQdYGDW.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "CBS",
+   "first_air": "2022-10-07",
+   "last_air": "2026-11-13",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": "2026-12-11",
+   "next_ep": {
+    "season": 5,
+    "episode": 7
+   },
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 30,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 29,
+     "episodes": 0,
+     "tmdb_eps": 20
+    }
+   },
+   "missing": [
+    4,
+    5
+   ],
+   "partial": [],
+   "size_gb": 146.85,
+   "files": 74,
+   "last_activity": "2026-02-23"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 7134,
+   "title": "Futurama",
+   "tmdb_id": 615,
+   "tvdb_id": 73871,
+   "tmdb_name": "Futurama",
+   "original_name": "Futurama",
+   "match": "exacta",
+   "poster": "/sqQGouRucsrFV2FgIZEKKkP5fSb.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "FOX",
+   "first_air": "1999-03-28",
+   "last_air": "2026-09-28",
+   "tmdb_seasons": 11,
+   "tmdb_aired_seasons": 11,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 9,
+     "tmdb_eps": 9
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 20
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 15,
+     "tmdb_eps": 15
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 12
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 15,
+     "tmdb_eps": 26
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 26
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 10
+    },
+    "9": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 10
+    },
+    "10": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 10
+    },
+    "11": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "12": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": null
+    }
+   },
+   "missing": [],
+   "partial": [
+    {
+     "season": 6,
+     "have": 15,
+     "of": 26
+    },
+    {
+     "season": 7,
+     "have": 13,
+     "of": 26
+    }
+   ],
+   "size_gb": 98.97,
+   "files": 159,
+   "last_activity": "2024-10-01"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 418,
+   "title": "Gravity Falls",
+   "tmdb_id": 40075,
+   "tvdb_id": 259972,
+   "tmdb_name": "Gravity Falls",
+   "original_name": "Gravity Falls",
+   "match": "exacta",
+   "poster": "/gX9NP6pWG47oAkq723TfxtkG4Pr.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Disney Channel",
+   "first_air": "2012-06-15",
+   "last_air": "2016-02-15",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 20
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 21,
+     "tmdb_eps": 20
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 62.31,
+   "files": 58,
+   "last_activity": "2023-10-17"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 20433,
+   "title": "Guardaespaldas (2018)",
+   "tmdb_id": 80307,
+   "tvdb_id": 349310,
+   "tmdb_name": "Guardaespaldas",
+   "original_name": "Bodyguard",
+   "match": "exacta",
+   "poster": "/mrOJeCkpnWnVX10hm4h10LuSzr2.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "BBC One",
+   "first_air": "2018-08-26",
+   "last_air": "2018-09-23",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 6,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 6.12,
+   "files": 6,
+   "last_activity": "2025-12-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 202,
+   "title": "Hawaii 5-0",
+   "tmdb_id": 2303,
+   "tvdb_id": 71223,
+   "tmdb_name": "Hawaii 5-0",
+   "original_name": "Hawaii Five-O",
+   "match": "exacta",
+   "poster": "/8iFAlqhfY1D0ithTrfKTxObPlUH.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "CBS",
+   "first_air": "1969-06-04",
+   "last_air": "1980-04-05",
+   "tmdb_seasons": 12,
+   "tmdb_aired_seasons": 12,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 26,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "2": {
+     "packed": 21,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "3": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 20,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "5": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "6": {
+     "packed": 33,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "7": {
+     "packed": 32,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "8": {
+     "packed": 31,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "9": {
+     "packed": 49,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "10": {
+     "packed": 48,
+     "episodes": 0,
+     "tmdb_eps": 24
+    }
+   },
+   "missing": [
+    11,
+    12
+   ],
+   "partial": [],
+   "size_gb": 612.29,
+   "files": 306,
+   "last_activity": "2023-05-18"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3675,
+   "title": "Jugando con fuego",
+   "tmdb_id": 102085,
+   "tvdb_id": 379962,
+   "tmdb_name": "Jugando con fuego",
+   "original_name": "Too Hot to Handle",
+   "match": "exacta",
+   "poster": "/zn10h2O14pZSjrifn0iqlgUjDQP.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "Netflix",
+   "first_air": "2020-04-17",
+   "last_air": "2024-08-02",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 9
+    },
+    "2": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "4": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "5": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [
+    6
+   ],
+   "partial": [],
+   "size_gb": 131.71,
+   "files": 67,
+   "last_activity": "2024-07-26"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 13363,
+   "title": "L.A.'s Finest. Policías de Los Ángeles (2019)",
+   "tmdb_id": 85385,
+   "tvdb_id": 357527,
+   "tmdb_name": "L.A.'s Finest. Policías de Los Ángeles",
+   "original_name": "L.A.'s Finest",
+   "match": "exacta",
+   "poster": "/er9CGqzf1ezbTpRqK06eNUeodGM.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "Spectrum",
+   "first_air": "2019-05-13",
+   "last_air": "2020-09-09",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 49.49,
+   "files": 25,
+   "last_activity": "2024-02-05"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12702,
+   "title": "La Guerra del Hachís [M+]",
+   "tmdb_id": 243843,
+   "tvdb_id": null,
+   "tmdb_name": "La guerra del hachís",
+   "original_name": "La guerra del hachís",
+   "match": "exacta",
+   "poster": "/hxFgzWZIywz8grcjF8skJvi1xSQ.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": null,
+   "first_air": "2024-01-16",
+   "last_air": "2024-01-16",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 0,
+     "tmdb_eps": 2
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 6.03,
+   "files": 3,
+   "last_activity": "2024-01-19"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 7489,
+   "title": "La Que Se Avecina",
+   "tmdb_id": 35338,
+   "tvdb_id": 82753,
+   "tmdb_name": "La que se avecina",
+   "original_name": "La que se avecina",
+   "match": "exacta",
+   "poster": "/jTIK9JdLffUbRirQ6O29J4aAdOI.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "Telecinco",
+   "first_air": "2007-04-22",
+   "last_air": "2026-12-07",
+   "tmdb_seasons": 18,
+   "tmdb_aired_seasons": 17,
+   "next_air": "2026-12-14",
+   "next_ep": {
+    "season": 17,
+    "episode": 7
+   },
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 15,
+     "tmdb_eps": 15
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 14,
+     "tmdb_eps": 14
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 12
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "9": {
+     "packed": 0,
+     "episodes": 19,
+     "tmdb_eps": 19
+    },
+    "10": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "11": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "12": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "13": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    },
+    "14": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    },
+    "15": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    },
+    "16": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [
+    17
+   ],
+   "partial": [],
+   "size_gb": 311.32,
+   "files": 230,
+   "last_activity": "2026-01-25"
+  },
+  {
+   "topic_id": 4630,
+   "title": "La Resistencia #0 Movistar +",
+   "tmdb_id": null,
+   "estado": "sin_match",
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "size_gb": 1100.91,
+   "files": 987,
+   "last_activity": "2024-07-05",
+   "missing": [],
+   "partial": []
+  },
+  {
+   "topic_id": 17541,
+   "title": "La Revuelta (RTVE)",
+   "tmdb_id": null,
+   "estado": "sin_match",
+   "group_seasons": [
+    1
+   ],
+   "size_gb": 139.56,
+   "files": 58,
+   "last_activity": "2024-12-22",
+   "missing": [],
+   "partial": []
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 18416,
+   "title": "Ley y Orden: Crimen Organizado",
+   "tmdb_id": 106158,
+   "tvdb_id": 383397,
+   "tmdb_name": "Ley y orden: Crimen organizado",
+   "original_name": "Law & Order: Organized Crime",
+   "match": "exacta",
+   "poster": "/nrvC396CkMwR1v5hKOI19fMUUnQ.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "NBC",
+   "first_air": "2021-04-01",
+   "last_air": "2025-06-12",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 35,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [
+    4,
+    5
+   ],
+   "partial": [],
+   "size_gb": 162.97,
+   "files": 82,
+   "last_activity": "2025-12-06"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 18379,
+   "title": "Ley y Orden: Unidad de Victimas Especiales",
+   "tmdb_id": 2734,
+   "tvdb_id": 75692,
+   "tmdb_name": "Ley y orden: Unidad de Víctimas Especiales",
+   "original_name": "Law & Order: Special Victims Unit",
+   "match": "exacta",
+   "poster": "/zvQDigyHIZMKWT8QciLn9xFtGAc.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "NBC",
+   "first_air": "1999-09-20",
+   "last_air": "2026-12-03",
+   "tmdb_seasons": 28,
+   "tmdb_aired_seasons": 28,
+   "next_air": "2027-01-07",
+   "next_ep": {
+    "season": 28,
+    "episode": 8
+   },
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 21,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "3": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "4": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "5": {
+     "packed": 21,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "6": {
+     "packed": 2,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "7": {
+     "packed": 2,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "8": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "9": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 19
+    },
+    "10": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "11": {
+     "packed": 2,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "12": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "13": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "14": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "15": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "16": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "17": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "18": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "19": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "20": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "21": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "22": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "23": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "24": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "25": {
+     "packed": 21,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "26": {
+     "packed": 29,
+     "episodes": 0,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [
+    27,
+    28
+   ],
+   "partial": [],
+   "size_gb": 1137.23,
+   "files": 331,
+   "last_activity": "2025-12-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 5917,
+   "title": "Los Simpson",
+   "tmdb_id": 456,
+   "tvdb_id": 71663,
+   "tmdb_name": "Los Simpson",
+   "original_name": "The Simpsons",
+   "match": "exacta",
+   "poster": "/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "FOX",
+   "first_air": "1989-12-17",
+   "last_air": "2026-11-29",
+   "tmdb_seasons": 38,
+   "tmdb_aired_seasons": 38,
+   "next_air": "2026-12-13",
+   "next_ep": {
+    "season": 38,
+    "episode": 11
+   },
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "6": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "7": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "8": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "9": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "10": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "11": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "12": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "13": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "14": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "15": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "16": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "17": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "18": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "19": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "20": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "21": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "22": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "23": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "24": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "25": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "26": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "27": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "28": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "29": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "30": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "31": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "32": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "33": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "34": {
+     "packed": 6,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "35": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "36": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "37": {
+     "packed": 0,
+     "episodes": 15,
+     "tmdb_eps": 15
+    }
+   },
+   "missing": [
+    38
+   ],
+   "partial": [],
+   "size_gb": 695.58,
+   "files": 368,
+   "last_activity": "2026-06-17"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 17378,
+   "title": "Los vigilantes de Malibú: La serie",
+   "tmdb_id": 85958,
+   "tvdb_id": 362125,
+   "tmdb_name": "Los vigilantes de Malibú: La serie",
+   "original_name": "Malibu Rescue: The Series",
+   "match": "exacta",
+   "poster": "/w9eJhVAEe5HjWLmd5OlaAEdY2q.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "Netflix",
+   "first_air": "2019-06-03",
+   "last_air": "2019-06-03",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 6.17,
+   "files": 8,
+   "last_activity": "2024-07-26"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 2948,
+   "title": "Lucifer",
+   "tmdb_id": 63174,
+   "tvdb_id": 295685,
+   "tmdb_name": "Lucifer",
+   "original_name": "Lucifer",
+   "match": "exacta",
+   "poster": "/wQh2ytX0f8IfC3b2mKpDGOpGTXS.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "FOX",
+   "first_air": "2016-01-25",
+   "last_air": "2021-09-10",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "3": {
+     "packed": 20,
+     "episodes": 0,
+     "tmdb_eps": 26
+    },
+    "4": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "5": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "6": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 159.8,
+   "files": 82,
+   "last_activity": "2023-05-09"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 21297,
+   "title": "Luke Cage",
+   "tmdb_id": 62126,
+   "tvdb_id": 304219,
+   "tmdb_name": "Marvel - Luke Cage",
+   "original_name": "Marvel's Luke Cage",
+   "match": "revisar",
+   "poster": "/yzM1hMB3PUJqbISX0f421b3xOjB.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "Netflix",
+   "first_air": "2016-09-30",
+   "last_air": "2018-06-22",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 28.5,
+   "files": 26,
+   "last_activity": "2026-03-16"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12555,
+   "title": "MacGyver (2016)",
+   "tmdb_id": 67133,
+   "tvdb_id": 311902,
+   "tmdb_name": "MacGyver",
+   "original_name": "MacGyver",
+   "match": "exacta",
+   "poster": "/z3IpN86yJTmxCFz9KvoCDbB56Lp.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2016-09-23",
+   "last_air": "2021-04-30",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "2": {
+     "packed": 42,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "3": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "4": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "5": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 15
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 255.33,
+   "files": 93,
+   "last_activity": "2025-12-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12230,
+   "title": "Magnum P.I (2018)",
+   "tmdb_id": 79593,
+   "tvdb_id": 350068,
+   "tmdb_name": "Magnum",
+   "original_name": "Magnum P.I.",
+   "match": "exacta",
+   "poster": "/hN7DKusbmKPqSZnMG5hemioMAiE.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "NBC",
+   "first_air": "2018-09-24",
+   "last_air": "2024-01-03",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 20,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "2": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "3": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "4": {
+     "packed": 17,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 20
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 310.23,
+   "files": 88,
+   "last_activity": "2025-12-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 16089,
+   "title": "Maxton Hall",
+   "tmdb_id": 250670,
+   "tvdb_id": 443586,
+   "tmdb_name": "Maxton Hall: Un mundo entre nosotros",
+   "original_name": "Maxton Hall – Die Welt zwischen uns",
+   "match": "revisar",
+   "poster": "/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+   "estado": "renovada",
+   "tmdb_status": "Returning Series",
+   "network": "Prime Video",
+   "first_air": "2024-05-09",
+   "last_air": "2025-11-28",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 2,
+   "next_air": "2026-12-09",
+   "next_ep": {
+    "season": 3,
+    "episode": 1
+   },
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 6,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 29.81,
+   "files": 14,
+   "last_activity": "2025-12-06"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 13738,
+   "title": "Mentes Criminales (2005)",
+   "tmdb_id": 4057,
+   "tvdb_id": 75710,
+   "tmdb_name": "Mentes criminales",
+   "original_name": "Criminal Minds",
+   "match": "exacta",
+   "poster": "/3UyUgPfcs7ByA9hxbhWSW98xdpg.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "CBS",
+   "first_air": "2005-09-22",
+   "last_air": "2026-07-23",
+   "tmdb_seasons": 19,
+   "tmdb_aired_seasons": 19,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 52,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 51,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "3": {
+     "packed": 27,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "4": {
+     "packed": 35,
+     "episodes": 0,
+     "tmdb_eps": 26
+    },
+    "5": {
+     "packed": 25,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "6": {
+     "packed": 26,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "7": {
+     "packed": 29,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "8": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "9": {
+     "packed": 27,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "10": {
+     "packed": 27,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "11": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "12": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "13": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "14": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 15
+    },
+    "15": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "16": {
+     "packed": 16,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "17": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "18": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [
+    19
+   ],
+   "partial": [],
+   "size_gb": 950.45,
+   "files": 476,
+   "last_activity": "2025-12-13"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 15813,
+   "title": "Miami Vice / Corrupción en Miami (1984)",
+   "tmdb_id": 1908,
+   "tvdb_id": 77098,
+   "tmdb_name": "Corrupción en Miami",
+   "original_name": "Miami Vice",
+   "match": "exacta",
+   "poster": "/8o39rEwUosmIx0GTyHenf7gJj6m.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "NBC",
+   "first_air": "1984-09-16",
+   "last_air": "1989-06-28",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 21,
+     "tmdb_eps": 20
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 547.9,
+   "files": 200,
+   "last_activity": "2024-05-16"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 7107,
+   "title": "Mr. Inbetween",
+   "tmdb_id": 81358,
+   "tvdb_id": 349743,
+   "tmdb_name": "Mr. Inbetween",
+   "original_name": "Mr Inbetween",
+   "match": "exacta",
+   "poster": "/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "FX",
+   "first_air": "2018-09-25",
+   "last_air": "2021-07-13",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 11
+    },
+    "3": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 9
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 33.7,
+   "files": 18,
+   "last_activity": "2023-09-18"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 6548,
+   "title": "Narcos",
+   "tmdb_id": 63351,
+   "tvdb_id": 282670,
+   "tmdb_name": "Narcos",
+   "original_name": "Narcos",
+   "match": "exacta",
+   "poster": "/hbe0lyWfTu7Rm9bC9HsjTNVKOBU.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2015-08-28",
+   "last_air": "2017-09-01",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 31,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 36,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 25,
+     "episodes": 0,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 181.34,
+   "files": 95,
+   "last_activity": "2023-11-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12507,
+   "title": "NCIS Hawaii",
+   "tmdb_id": 124271,
+   "tvdb_id": 401630,
+   "tmdb_name": "NCIS: Hawaiʻi",
+   "original_name": "NCIS: Hawaiʻi",
+   "match": "exacta",
+   "poster": "/4R8xtDx2ge0GjEOnEwoR8V8X82q.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2021-09-20",
+   "last_air": "2024-05-06",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 61.97,
+   "files": 54,
+   "last_activity": "2024-06-04"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 9316,
+   "title": "NCIS Los Ángeles",
+   "tmdb_id": 17610,
+   "tvdb_id": 95441,
+   "tmdb_name": "NCIS: Los Ángeles",
+   "original_name": "NCIS: Los Angeles",
+   "match": "exacta",
+   "poster": "/TIIgcznwNfNr3KOZvxn26eKV99.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "CBS",
+   "first_air": "2009-09-22",
+   "last_air": "2023-05-21",
+   "tmdb_seasons": 14,
+   "tmdb_aired_seasons": 14,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 21,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "2": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "3": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "5": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "6": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "7": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "8": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "9": {
+     "packed": 41,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "10": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "11": {
+     "packed": 31,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "12": {
+     "packed": 25,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "13": {
+     "packed": 29,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "14": {
+     "packed": 31,
+     "episodes": 0,
+     "tmdb_eps": 21
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 730.76,
+   "files": 366,
+   "last_activity": "2023-12-14"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 20662,
+   "title": "NCIS New Orleans",
+   "tmdb_id": 61387,
+   "tvdb_id": 278125,
+   "tmdb_name": "NCIS: Nueva Orleans",
+   "original_name": "NCIS: New Orleans",
+   "match": "exacta",
+   "poster": "/1WJJUUZODmRTcFydLDBUtiztL6x.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "CBS",
+   "first_air": "2014-09-23",
+   "last_air": "2021-05-20",
+   "tmdb_seasons": 7,
+   "tmdb_aired_seasons": 7,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 23,
+     "tmdb_eps": 23
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 24
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 23,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 23,
+     "tmdb_eps": 24
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 24
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 20
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    }
+   },
+   "missing": [],
+   "partial": [
+    {
+     "season": 3,
+     "have": 23,
+     "of": 24
+    },
+    {
+     "season": 4,
+     "have": 23,
+     "of": 24
+    }
+   ],
+   "size_gb": 207.29,
+   "files": 153,
+   "last_activity": "2026-07-04"
+  },
+  {
+   "topic_id": 7018,
+   "title": "NCIS Original",
+   "tmdb_id": null,
+   "estado": "sin_match",
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "size_gb": 1594.61,
+   "files": 794,
+   "last_activity": "2025-06-05",
+   "missing": [],
+   "partial": []
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 18681,
+   "title": "NCIS Sydney",
+   "tmdb_id": 157950,
+   "tvdb_id": 416493,
+   "tmdb_name": "NCIS: Sydney",
+   "original_name": "NCIS: Sydney",
+   "match": "exacta",
+   "poster": "/6dYDa6h1AOZ7iZ1zv3nlw7qhErX.jpg",
+   "estado": "renovada",
+   "tmdb_status": "Returning Series",
+   "network": "Paramount+",
+   "first_air": "2023-11-10",
+   "last_air": "2026-05-12",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 3,
+   "next_air": "2027-01-26",
+   "next_ep": {
+    "season": 4,
+    "episode": 1
+   },
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [
+    2,
+    3
+   ],
+   "partial": [],
+   "size_gb": 26.91,
+   "files": 8,
+   "last_activity": "2025-05-06"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 19412,
+   "title": "NCIS: Tony & Ziva",
+   "tmdb_id": 247732,
+   "tvdb_id": 446847,
+   "tmdb_name": "NCIS: Tony & Ziva",
+   "original_name": "NCIS: Tony & Ziva",
+   "match": "exacta",
+   "poster": "/zNIANQsAs2kbxbzbTTe5dTBzhKe.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "Paramount+",
+   "first_air": "2025-09-04",
+   "last_air": "2025-10-23",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 30.13,
+   "files": 15,
+   "last_activity": "2026-02-21"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 16799,
+   "title": "Ni una más (2024)",
+   "tmdb_id": 242876,
+   "tvdb_id": 425177,
+   "tmdb_name": "Ni una más",
+   "original_name": "Ni una más",
+   "match": "exacta",
+   "poster": "/poeF8MRkSJQSoJ5uMVBkKEXADxF.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2024-05-31",
+   "last_air": "2024-05-31",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 22.31,
+   "files": 11,
+   "last_activity": "2024-06-14"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 16681,
+   "title": "No me gusta conducir",
+   "tmdb_id": 213753,
+   "tvdb_id": 421240,
+   "tmdb_name": "No me gusta conducir",
+   "original_name": "No me gusta conducir",
+   "match": "exacta",
+   "poster": "/sAMGJre6uL0NHdMAtfUYKIIdwep.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "WarnerTV",
+   "first_air": "2022-11-25",
+   "last_air": "2022-12-09",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 6,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 10.34,
+   "files": 6,
+   "last_activity": "2024-06-02"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 11318,
+   "title": "Odio la Navidad",
+   "tmdb_id": 212921,
+   "tvdb_id": 427195,
+   "tmdb_name": "Odio la navidad",
+   "original_name": "Odio il Natale",
+   "match": "exacta",
+   "poster": "/l6KHIibBiUkPRbMdbyNjWuzZv2T.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2022-12-07",
+   "last_air": "2023-12-07",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 13.86,
+   "files": 8,
+   "last_activity": "2023-12-16"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 18234,
+   "title": "On Call (2025)",
+   "tmdb_id": 236429,
+   "tvdb_id": 402169,
+   "tmdb_name": "On call: Long Beach P.D.",
+   "original_name": "On Call",
+   "match": "exacta",
+   "poster": "/5SIryao4EUW9SdYrjnNBfirZV45.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "Prime Video",
+   "first_air": "2025-01-09",
+   "last_air": "2025-01-09",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 15.72,
+   "files": 8,
+   "last_activity": "2025-01-09"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 17660,
+   "title": "Operaciones Especiales: Lioness",
+   "tmdb_id": 113962,
+   "tvdb_id": 388589,
+   "tmdb_name": "Operaciones Especiales: Lioness",
+   "original_name": "Lioness",
+   "match": "exacta",
+   "poster": "/d0r0rxI9UjMVvD5Krc5oET2O0gU.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "Paramount+",
+   "first_air": "2023-07-23",
+   "last_air": "2026-09-20",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 2,
+     "episodes": 6,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [
+    3
+   ],
+   "partial": [
+    {
+     "season": 2,
+     "have": 6,
+     "of": 8
+    }
+   ],
+   "size_gb": 51.44,
+   "files": 17,
+   "last_activity": "2024-12-20"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 13953,
+   "title": "Operación Marea Negra",
+   "tmdb_id": 128676,
+   "tvdb_id": 406016,
+   "tmdb_name": "Operación Marea Negra",
+   "original_name": "Operación Marea Negra",
+   "match": "exacta",
+   "poster": "/9ElfVoAsUMdp3fHHTbsEb9psIP1.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "RTP1",
+   "first_air": "2022-02-25",
+   "last_air": "2024-02-09",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 4
+    },
+    "2": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 5
+    },
+    "3": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 5
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 46.95,
+   "files": 24,
+   "last_activity": "2024-03-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12317,
+   "title": "Padre de Familia",
+   "tmdb_id": 1434,
+   "tvdb_id": 75978,
+   "tmdb_name": "Padre de familia",
+   "original_name": "Family Guy",
+   "match": "exacta",
+   "poster": "/oalgdH3vglKvg1SB4OaMyoJ29sx.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "FOX",
+   "first_air": "1999-01-31",
+   "last_air": "2026-05-17",
+   "tmdb_seasons": 24,
+   "tmdb_aired_seasons": 24,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 7
+    },
+    "2": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "3": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "4": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 30
+    },
+    "5": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "6": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "7": {
+     "packed": 6,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "8": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "9": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "10": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "11": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "12": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "13": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "14": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "15": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "16": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "17": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "18": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "19": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "20": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "21": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "22": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 15
+    },
+    "23": {
+     "packed": 6,
+     "episodes": 0,
+     "tmdb_eps": 18
+    }
+   },
+   "missing": [
+    24
+   ],
+   "partial": [],
+   "size_gb": 304.52,
+   "files": 159,
+   "last_activity": "2025-12-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 2418,
+   "title": "Peaky Blinders",
+   "tmdb_id": 60574,
+   "tvdb_id": 270915,
+   "tmdb_name": "Peaky Blinders",
+   "original_name": "Peaky Blinders",
+   "match": "exacta",
+   "poster": "/zUqNyXRfYkFAFXsqJJjKMZpjYus.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "BBC One",
+   "first_air": "2013-09-12",
+   "last_air": "2022-04-03",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "3": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "4": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "5": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "6": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 49.69,
+   "files": 27,
+   "last_activity": "2023-05-09"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3673,
+   "title": "Perfect Match",
+   "tmdb_id": 218521,
+   "tvdb_id": 429839,
+   "tmdb_name": "Perfect Match",
+   "original_name": "Perfect Match",
+   "match": "exacta",
+   "poster": "/pDMEWbEnWXkaVZ1IcNAqmAwSNtg.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "Netflix",
+   "first_air": "2023-02-14",
+   "last_air": "2026-05-27",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 12
+    }
+   },
+   "missing": [
+    2,
+    3,
+    4
+   ],
+   "partial": [],
+   "size_gb": 26.23,
+   "files": 13,
+   "last_activity": "2023-05-13"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 13998,
+   "title": "Policias en Acción",
+   "tmdb_id": 67474,
+   "tvdb_id": 273184,
+   "tmdb_name": "Policías en acción",
+   "original_name": "Policías en acción",
+   "match": "exacta",
+   "poster": "/nf9HqLe2kbeZlPOHf5JL7riPY3b.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "laSexta",
+   "first_air": "2013-06-14",
+   "last_air": "2016-09-18",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 13
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 11,
+     "tmdb_eps": 7
+    }
+   },
+   "missing": [],
+   "partial": [
+    {
+     "season": 1,
+     "have": 12,
+     "of": 13
+    }
+   ],
+   "size_gb": 54.94,
+   "files": 51,
+   "last_activity": "2024-03-14"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 6354,
+   "title": "Reacher",
+   "tmdb_id": 108978,
+   "tvdb_id": 366924,
+   "tmdb_name": "Reacher",
+   "original_name": "Reacher",
+   "match": "exacta",
+   "poster": "/6iuVqg86hJPwTWAO1TDWKLxjgn4.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "Prime Video",
+   "first_air": "2022-02-03",
+   "last_air": "2026-09-16",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    },
+    "3": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [
+    4
+   ],
+   "partial": [],
+   "size_gb": 71.84,
+   "files": 39,
+   "last_activity": "2025-12-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 2929,
+   "title": "Reformas para todos los bolsillos",
+   "tmdb_id": 111597,
+   "tvdb_id": 389106,
+   "tmdb_name": "Reformas para todos los bolsillos",
+   "original_name": "Dream Home Makeover",
+   "match": "exacta",
+   "poster": "/26hjIH09WU6wgtw3YiGQC0mpszy.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2020-10-16",
+   "last_air": "2022-12-09",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "3": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "4": {
+     "packed": 3,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 21.88,
+   "files": 12,
+   "last_activity": "2023-05-09"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 17498,
+   "title": "Rick & Morty: El Anime (2024)",
+   "tmdb_id": 202282,
+   "tvdb_id": 420279,
+   "tmdb_name": "Rick y Morty: El Anime",
+   "original_name": "Rick and Morty: The Anime",
+   "match": "revisar",
+   "poster": "/t8afaHdK5mlc7TUkYn4JqL8zBww.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "Adult Swim",
+   "first_air": "2024-08-16",
+   "last_air": "2024-10-18",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 6.2,
+   "files": 10,
+   "last_activity": "2024-10-18"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 2,
+   "title": "Rick y Morty",
+   "tmdb_id": 60625,
+   "tvdb_id": 275274,
+   "tmdb_name": "Rick y Morty",
+   "original_name": "Rick and Morty",
+   "match": "exacta",
+   "poster": "/arSWOHGl9uQvhDrWjgyl3aaypca.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "Adult Swim",
+   "first_air": "2013-12-02",
+   "last_air": "2026-07-26",
+   "tmdb_seasons": 9,
+   "tmdb_aired_seasons": 9,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 11
+    },
+    "2": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "4": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "5": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "6": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "9": {
+     "packed": 0,
+     "episodes": 7,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 114.52,
+   "files": 71,
+   "last_activity": "2026-07-13"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3755,
+   "title": "Riverdale",
+   "tmdb_id": 69050,
+   "tvdb_id": 311954,
+   "tmdb_name": "Riverdale",
+   "original_name": "Riverdale",
+   "match": "exacta",
+   "poster": "/mlk5jA1ewWUxle6LY9bEi7aiI97.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "The CW",
+   "first_air": "2017-01-26",
+   "last_air": "2023-08-23",
+   "tmdb_seasons": 7,
+   "tmdb_aired_seasons": 7,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "4": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 19
+    },
+    "5": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 19
+    },
+    "6": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "7": {
+     "packed": 20,
+     "episodes": 0,
+     "tmdb_eps": 20
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 188.65,
+   "files": 97,
+   "last_activity": "2024-03-28"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 7386,
+   "title": "Scorpion",
+   "tmdb_id": 60797,
+   "tvdb_id": 281630,
+   "tmdb_name": "Scorpion",
+   "original_name": "Scorpion",
+   "match": "exacta",
+   "poster": "/k1Edm68SE8JeOzyTafZnTOOuLTx.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2014-09-22",
+   "last_air": "2018-04-16",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 24
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 25
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [],
+   "partial": [
+    {
+     "season": 3,
+     "have": 24,
+     "of": 25
+    }
+   ],
+   "size_gb": 66.3,
+   "files": 93,
+   "last_activity": "2023-09-25"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 9701,
+   "title": "Seal Team",
+   "tmdb_id": 71789,
+   "tvdb_id": 328686,
+   "tmdb_name": "SEAL Team",
+   "original_name": "SEAL Team",
+   "match": "exacta",
+   "poster": "/6iSnec83UEMgLOXAtGYwaVNHLjR.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "CBS",
+   "first_air": "2017-09-27",
+   "last_air": "2024-10-06",
+   "tmdb_seasons": 7,
+   "tmdb_aired_seasons": 7,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 40,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 33,
+     "episodes": 0,
+     "tmdb_eps": 19
+    },
+    "4": {
+     "packed": 25,
+     "episodes": 0,
+     "tmdb_eps": 15
+    },
+    "5": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 14
+    },
+    "6": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 340.86,
+   "files": 173,
+   "last_activity": "2025-06-30"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3338,
+   "title": "Sex Education",
+   "tmdb_id": 81356,
+   "tvdb_id": 356317,
+   "tmdb_name": "Sex Education",
+   "original_name": "Sex Education",
+   "match": "exacta",
+   "poster": "/oOEOg8rawAtc1nRbgGkf5fYcMB4.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2019-01-11",
+   "last_air": "2023-09-21",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "3": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "4": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 62.31,
+   "files": 33,
+   "last_activity": "2023-09-21"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 6913,
+   "title": "Shameless (US)",
+   "tmdb_id": 34307,
+   "tvdb_id": 161511,
+   "tmdb_name": "Shameless",
+   "original_name": "Shameless",
+   "match": "revisar",
+   "poster": "/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Showtime",
+   "first_air": "2011-01-09",
+   "last_air": "2021-04-11",
+   "tmdb_seasons": 11,
+   "tmdb_aired_seasons": 11,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "2": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "3": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "4": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "5": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "6": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "7": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "8": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "9": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 14
+    },
+    "10": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "11": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 12
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 177.33,
+   "files": 92,
+   "last_activity": "2023-09-15"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 5519,
+   "title": "Silo",
+   "tmdb_id": 125988,
+   "tvdb_id": 403245,
+   "tmdb_name": "Silo",
+   "original_name": "Silo",
+   "match": "exacta",
+   "poster": "/s4yRu8IRcMLbfoUsO4q9Yuci4F0.jpg",
+   "estado": "renovada",
+   "tmdb_status": "Returning Series",
+   "network": "Apple TV",
+   "first_air": "2023-05-04",
+   "last_air": "2026-09-03",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 3,
+   "next_air": "2027-07-08",
+   "next_ep": {
+    "season": 4,
+    "episode": 1
+   },
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 21,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [
+    3
+   ],
+   "partial": [],
+   "size_gb": 88.18,
+   "files": 44,
+   "last_activity": "2025-01-18"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1324,
+   "title": "Sky Rojo",
+   "tmdb_id": 117023,
+   "tvdb_id": 354567,
+   "tmdb_name": "Sky Rojo",
+   "original_name": "Sky Rojo",
+   "match": "exacta",
+   "poster": "/uTFX9V2dct1nKjG6zhNiThPm8Tp.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2021-03-19",
+   "last_air": "2023-01-13",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 14.61,
+   "files": 24,
+   "last_activity": "2023-05-07"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 20856,
+   "title": "Snowfall (2017)",
+   "tmdb_id": 71694,
+   "tvdb_id": 328092,
+   "tmdb_name": "Snowfall",
+   "original_name": "Snowfall",
+   "match": "exacta",
+   "poster": "/y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "FX",
+   "first_air": "2017-07-05",
+   "last_air": "2023-04-19",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 60.48,
+   "files": 60,
+   "last_activity": "2025-12-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 783,
+   "title": "Solar Opposites",
+   "tmdb_id": 97645,
+   "tvdb_id": 375892,
+   "tmdb_name": "Solar Opposites",
+   "original_name": "Solar Opposites",
+   "match": "exacta",
+   "poster": "/nuBD4dlO7gfg4RhW0sS0pTeiYRc.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Hulu",
+   "first_air": "2020-05-08",
+   "last_air": "2025-10-13",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "3": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 11
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 11,
+     "tmdb_eps": 11
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 11
+    }
+   },
+   "missing": [
+    6
+   ],
+   "partial": [],
+   "size_gb": 43.62,
+   "files": 38,
+   "last_activity": "2026-01-07"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3433,
+   "title": "Station 19",
+   "tmdb_id": 76773,
+   "tvdb_id": 341852,
+   "tmdb_name": "Estación 19",
+   "original_name": "Station 19",
+   "match": "exacta",
+   "poster": "/k2RhaJ7AGBAt1ZY6cxJD7Pzjtif.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "ABC",
+   "first_air": "2018-03-22",
+   "last_air": "2024-05-30",
+   "tmdb_seasons": 7,
+   "tmdb_aired_seasons": 7,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 17
+    },
+    "3": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "4": {
+     "packed": 19,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "5": {
+     "packed": 30,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "6": {
+     "packed": 29,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "7": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 305.39,
+   "files": 154,
+   "last_activity": "2024-07-18"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 16996,
+   "title": "Suits",
+   "tmdb_id": 37680,
+   "tvdb_id": 247808,
+   "tmdb_name": "Suits: la clave del éxito",
+   "original_name": "Suits",
+   "match": "exacta",
+   "poster": "/nZsdLWlvZgA5waLpKl9koRg1VbJ.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "USA Network",
+   "first_air": "2011-06-23",
+   "last_air": "2019-09-25",
+   "tmdb_seasons": 9,
+   "tmdb_aired_seasons": 9,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 12
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "9": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 139.48,
+   "files": 134,
+   "last_activity": "2024-06-27"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 19428,
+   "title": "Suits LA",
+   "tmdb_id": 259453,
+   "tvdb_id": 452385,
+   "tmdb_name": "Suits LA",
+   "original_name": "Suits LA",
+   "match": "exacta",
+   "poster": "/3hYiNPkcLoI3QWDokOHQJIfn55O.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "NBC",
+   "first_air": "2025-02-23",
+   "last_air": "2025-05-18",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 30.32,
+   "files": 15,
+   "last_activity": "2025-11-03"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 13528,
+   "title": "Superpiscinas / Insane Pools",
+   "tmdb_id": 66661,
+   "tvdb_id": 292086,
+   "tmdb_name": "Insane Pools: Off the Deep End",
+   "original_name": "Insane Pools: Off the Deep End",
+   "match": "revisar",
+   "poster": "/ltSvN20KApozjOCfZUPohUH7pEc.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "Animal Planet",
+   "first_air": "2015-02-20",
+   "last_air": "2019-05-23",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 12,
+     "episodes": 0,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [
+    3
+   ],
+   "partial": [],
+   "size_gb": 39.15,
+   "files": 20,
+   "last_activity": "2024-02-15"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 4338,
+   "title": "Superstore",
+   "tmdb_id": 62649,
+   "tvdb_id": 295648,
+   "tmdb_name": "Superstore",
+   "original_name": "Superstore",
+   "match": "exacta",
+   "poster": "/A2ogFsUOqMPh1oUixYXJsJ2L8ji.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "NBC",
+   "first_air": "2015-11-30",
+   "last_air": "2021-03-25",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 11,
+     "tmdb_eps": 11
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 21,
+     "tmdb_eps": 21
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 15,
+     "tmdb_eps": 15
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 141.8,
+   "files": 113,
+   "last_activity": "2023-05-25"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 5506,
+   "title": "SWAT",
+   "tmdb_id": 71790,
+   "tvdb_id": 328687,
+   "tmdb_name": "S.W.A.T.: Los hombres de Harrelson",
+   "original_name": "S.W.A.T.",
+   "match": "revisar",
+   "poster": "/1l7vsAIkqOzrqiPwjO27Cb5QdfJ.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2017-11-02",
+   "last_air": "2025-05-16",
+   "tmdb_seasons": 8,
+   "tmdb_aired_seasons": 8,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 26,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "3": {
+     "packed": 27,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "4": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "5": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "6": {
+     "packed": 24,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "7": {
+     "packed": 19,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "8": {
+     "packed": 33,
+     "episodes": 0,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 406.83,
+   "files": 205,
+   "last_activity": "2025-07-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1047,
+   "title": "Ted Lasso",
+   "tmdb_id": 97546,
+   "tvdb_id": 383203,
+   "tmdb_name": "Ted Lasso",
+   "original_name": "Ted Lasso",
+   "match": "exacta",
+   "poster": "/6YUzArR2TElmGMj1HmnnfVlgunL.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "Apple TV",
+   "first_air": "2020-08-14",
+   "last_air": "2026-10-06",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 12
+    },
+    "3": {
+     "packed": 29,
+     "episodes": 0,
+     "tmdb_eps": 12
+    }
+   },
+   "missing": [
+    4
+   ],
+   "partial": [],
+   "size_gb": 131.06,
+   "files": 66,
+   "last_activity": "2024-02-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 20539,
+   "title": "Teen Wolf",
+   "tmdb_id": 34524,
+   "tvdb_id": 175001,
+   "tmdb_name": "Teen Wolf",
+   "original_name": "Teen Wolf",
+   "match": "exacta",
+   "poster": "/ycj1ReH56364LiubRLLS4mY7hJw.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "MTV",
+   "first_air": "2011-06-05",
+   "last_air": "2017-09-24",
+   "tmdb_seasons": 6,
+   "tmdb_aired_seasons": 6,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 12
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 12
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 12
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 20
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 20
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 86.88,
+   "files": 100,
+   "last_activity": "2025-12-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1495,
+   "title": "The Blacklist",
+   "tmdb_id": 46952,
+   "tvdb_id": 266189,
+   "tmdb_name": "The Blacklist",
+   "original_name": "The Blacklist",
+   "match": "exacta",
+   "poster": "/2jDYeTaDSIYnVOS4BD3d17JBkfP.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "NBC",
+   "first_air": "2013-09-23",
+   "last_air": "2023-07-13",
+   "tmdb_seasons": 10,
+   "tmdb_aired_seasons": 10,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 6,
+     "episodes": 8,
+     "tmdb_eps": 22
+    },
+    "2": {
+     "packed": 6,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "3": {
+     "packed": 6,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "4": {
+     "packed": 6,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "6": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "7": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 19
+    },
+    "8": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "9": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "10": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [],
+   "partial": [
+    {
+     "season": 1,
+     "have": 8,
+     "of": 22
+    }
+   ],
+   "size_gb": 156.42,
+   "files": 87,
+   "last_activity": "2025-12-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 8856,
+   "title": "The Boys",
+   "tmdb_id": 76479,
+   "tvdb_id": 355567,
+   "tmdb_name": "The Boys",
+   "original_name": "The Boys",
+   "match": "exacta",
+   "poster": "/5kgY14oisiHcJ4zq0Xgq1e97PHm.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Prime Video",
+   "first_air": "2019-07-25",
+   "last_air": "2026-05-20",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "2": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "3": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "4": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "5": {
+     "packed": 4,
+     "episodes": 0,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 63.18,
+   "files": 32,
+   "last_activity": "2026-05-20"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12829,
+   "title": "The Equalizer (2021)",
+   "tmdb_id": 95205,
+   "tvdb_id": 382327,
+   "tmdb_name": "The Equalizer",
+   "original_name": "The Equalizer",
+   "match": "exacta",
+   "poster": "/oxJG9F16AUji71jpPxkEOBWanMP.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2021-02-07",
+   "last_air": "2025-05-04",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "3": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 18
+    },
+    "4": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 18
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 211.53,
+   "files": 64,
+   "last_activity": "2025-12-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3652,
+   "title": "The Last of Us",
+   "tmdb_id": 100088,
+   "tvdb_id": 392256,
+   "tmdb_name": "The Last of Us",
+   "original_name": "The Last of Us",
+   "match": "exacta",
+   "poster": "/tNQWO6cNzQYCyvw36mUcAQQyf5F.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "HBO",
+   "first_air": "2023-01-15",
+   "last_air": "2025-05-25",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 20,
+     "episodes": 0,
+     "tmdb_eps": 9
+    },
+    "2": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 7
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 67.09,
+   "files": 34,
+   "last_activity": "2025-05-26"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 17463,
+   "title": "The Mallorca Files",
+   "tmdb_id": 95825,
+   "tvdb_id": 365683,
+   "tmdb_name": "The Mallorca Files",
+   "original_name": "The Mallorca Files",
+   "match": "exacta",
+   "poster": "/jrOSijpP34R1LgbRgxae2aMyzXk.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "BBC One",
+   "first_air": "2019-11-25",
+   "last_air": "2024-08-08",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 14,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [
+    3
+   ],
+   "partial": [],
+   "size_gb": 48.87,
+   "files": 25,
+   "last_activity": "2024-08-09"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1158,
+   "title": "The Rookie",
+   "tmdb_id": 79744,
+   "tvdb_id": 350665,
+   "tmdb_name": "The Rookie",
+   "original_name": "The Rookie",
+   "match": "exacta",
+   "poster": "/g39Rn6PcZjK2yLzz5Z5oBKSpsZR.jpg",
+   "estado": "renovada",
+   "tmdb_status": "Returning Series",
+   "network": "ABC",
+   "first_air": "2018-10-16",
+   "last_air": "2026-05-04",
+   "tmdb_seasons": 9,
+   "tmdb_aired_seasons": 8,
+   "next_air": "2027-01-06",
+   "next_ep": {
+    "season": 9,
+    "episode": 1
+   },
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 20
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 18,
+     "tmdb_eps": 20
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 14,
+     "tmdb_eps": 14
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 18,
+     "tmdb_eps": 18
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 18,
+     "tmdb_eps": 18
+    }
+   },
+   "missing": [],
+   "partial": [
+    {
+     "season": 2,
+     "have": 18,
+     "of": 20
+    }
+   ],
+   "size_gb": 146.13,
+   "files": 143,
+   "last_activity": "2026-07-03"
+  },
+  {
+   "topic_id": 10974,
+   "title": "The Rookie Federales",
+   "tmdb_id": null,
+   "estado": "sin_match",
+   "group_seasons": [
+    1
+   ],
+   "size_gb": 23.36,
+   "files": 22,
+   "last_activity": "2024-04-28",
+   "missing": [],
+   "partial": []
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 817,
+   "title": "The Walking Dead",
+   "tmdb_id": 1402,
+   "tvdb_id": 153021,
+   "tmdb_name": "The Walking Dead",
+   "original_name": "The Walking Dead",
+   "match": "exacta",
+   "poster": "/hUblG1KZCTRpHc3wqqoU0DW98Q3.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "AMC",
+   "first_air": "2010-10-31",
+   "last_air": "2022-11-20",
+   "tmdb_seasons": 11,
+   "tmdb_aired_seasons": 11,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 6,
+     "tmdb_eps": 6
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "8": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "9": {
+     "packed": 0,
+     "episodes": 16,
+     "tmdb_eps": 16
+    },
+    "10": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    },
+    "11": {
+     "packed": 0,
+     "episodes": 24,
+     "tmdb_eps": 24
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 185.56,
+   "files": 177,
+   "last_activity": "2023-05-08"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 14880,
+   "title": "The Walking Dead: The Ones Who Live",
+   "tmdb_id": 206586,
+   "tvdb_id": 427202,
+   "tmdb_name": "The Walking Dead: The Ones Who Live",
+   "original_name": "The Walking Dead: The Ones Who Live",
+   "match": "exacta",
+   "poster": "/ywbacot78IuNhGW4uVZPxxxVTkm.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "AMC",
+   "first_air": "2024-02-25",
+   "last_air": "2024-03-31",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 9,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 18.31,
+   "files": 9,
+   "last_activity": "2024-04-04"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 20457,
+   "title": "Tierra de Mafiosos",
+   "tmdb_id": 247718,
+   "tvdb_id": 446831,
+   "tmdb_name": "Tierra de mafiosos",
+   "original_name": "MobLand",
+   "match": "exacta",
+   "poster": "/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
+   "estado": "renovada",
+   "tmdb_status": "Returning Series",
+   "network": "Paramount+",
+   "first_air": "2025-03-30",
+   "last_air": "2026-11-20",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [
+    2
+   ],
+   "partial": [],
+   "size_gb": 11.46,
+   "files": 10,
+   "last_activity": "2025-12-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 3833,
+   "title": "Top Boy",
+   "tmdb_id": 93544,
+   "tvdb_id": null,
+   "tmdb_name": "Top Boy",
+   "original_name": "Top Boy",
+   "match": "exacta",
+   "poster": "/mGZpOEaLZTRzWeQMq5SZM5BbDZg.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2019-09-13",
+   "last_air": "2023-09-07",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 7,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 8
+    },
+    "3": {
+     "packed": 5,
+     "episodes": 0,
+     "tmdb_eps": 6
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 31.72,
+   "files": 17,
+   "last_activity": "2023-09-30"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 17843,
+   "title": "Tracker (2024)",
+   "tmdb_id": 211288,
+   "tvdb_id": 428433,
+   "tmdb_name": "Tracker",
+   "original_name": "Tracker",
+   "match": "exacta",
+   "poster": "/5PXqBrCQ0FdDDtFCVhUyLDSwZYF.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "CBS",
+   "first_air": "2024-02-11",
+   "last_air": "2026-11-29",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": "2027-01-17",
+   "next_ep": {
+    "season": 4,
+    "episode": 10
+   },
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [
+    2,
+    3,
+    4
+   ],
+   "partial": [],
+   "size_gb": 28.39,
+   "files": 13,
+   "last_activity": "2024-11-25"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1799,
+   "title": "Transporter La Serie",
+   "tmdb_id": 39497,
+   "tvdb_id": 248962,
+   "tmdb_name": "Transporter: La serie",
+   "original_name": "Transporter: The Series",
+   "match": "exacta",
+   "poster": "/kVgmUhW3vFxH1ck6EkpwRMkqbId.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "The Movie Network",
+   "first_air": "2013-01-04",
+   "last_air": "2014-12-14",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 12
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 12,
+     "tmdb_eps": 12
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 34.79,
+   "files": 24,
+   "last_activity": "2023-05-08"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 20503,
+   "title": "Tulsa King",
+   "tmdb_id": 153312,
+   "tvdb_id": 413215,
+   "tmdb_name": "Tulsa King",
+   "original_name": "Tulsa King",
+   "match": "exacta",
+   "poster": "/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "Paramount+",
+   "first_air": "2022-11-13",
+   "last_air": "2026-12-04",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": "2026-12-11",
+   "next_ep": {
+    "season": 4,
+    "episode": 9
+   },
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 9,
+     "tmdb_eps": 9
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [
+    4
+   ],
+   "partial": [],
+   "size_gb": 70.07,
+   "files": 29,
+   "last_activity": "2025-12-11"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 160,
+   "title": "Walker",
+   "tmdb_id": 99121,
+   "tvdb_id": 371768,
+   "tmdb_name": "Walker",
+   "original_name": "Walker",
+   "match": "exacta",
+   "poster": "/9uW1W9q0zKPzPdRwIcL3eCDJsfw.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "The CW",
+   "first_air": "2021-01-21",
+   "last_air": "2024-06-26",
+   "tmdb_seasons": 4,
+   "tmdb_aired_seasons": 4,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 18,
+     "tmdb_eps": 18
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 20,
+     "tmdb_eps": 20
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 18,
+     "tmdb_eps": 18
+    }
+   },
+   "missing": [
+    4
+   ],
+   "partial": [],
+   "size_gb": 152.58,
+   "files": 56,
+   "last_activity": "2024-04-24"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 18532,
+   "title": "Wu-Tang: An American Saga",
+   "tmdb_id": 90870,
+   "tvdb_id": 354080,
+   "tmdb_name": "Wu-Tang: An American Saga",
+   "original_name": "Wu-Tang: An American Saga",
+   "match": "exacta",
+   "poster": "/kbZFfquhFg2EOUnKbZedWCs1kWO.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Hulu",
+   "first_air": "2019-09-04",
+   "last_air": "2023-04-05",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 8,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 13,
+     "episodes": 0,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 55.69,
+   "files": 29,
+   "last_activity": "2025-04-09"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12656,
+   "title": "XIII La Serie (2011)",
+   "tmdb_id": 34639,
+   "tvdb_id": 193501,
+   "tmdb_name": "XIII La Serie",
+   "original_name": "XIII: The Series",
+   "match": "exacta",
+   "poster": "/jGr9iZFXCl8XOnHOAj17AYz85fr.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Showcase",
+   "first_air": "2011-04-18",
+   "last_air": "2012-11-19",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 13,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 15.39,
+   "files": 26,
+   "last_activity": "2024-01-18"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 18701,
+   "title": "You",
+   "tmdb_id": 78191,
+   "tvdb_id": 336924,
+   "tmdb_name": "You",
+   "original_name": "You",
+   "match": "exacta",
+   "poster": "/30vdq2GJKUgYW3utQnXDOiE6tvn.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Lifetime",
+   "first_air": "2018-09-09",
+   "last_air": "2025-04-24",
+   "tmdb_seasons": 5,
+   "tmdb_aired_seasons": 5,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 64.4,
+   "files": 50,
+   "last_activity": "2025-05-12"
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 12891,
+   "title": "Zorro (2024)",
+   "tmdb_id": 228477,
+   "tvdb_id": 438603,
+   "tmdb_name": "Zorro",
+   "original_name": "Zorro",
+   "match": "exacta",
+   "poster": "/pWnuHnjseVStjwz69IFenolGkRK.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Prime Video",
+   "first_air": "2024-01-25",
+   "last_air": "2024-01-25",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 10,
+     "tmdb_eps": 10
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 27.51,
+   "files": 10,
+   "last_activity": "2024-01-20"
+  }
+ ],
+ "others": [
+  {
+   "title": "American Pie [SAGA]",
+   "kind": "pelicula",
+   "files": 23,
+   "size_gb": 39.27,
+   "last_activity": "2023-09-07"
+  },
+  {
+   "title": "Fast & Furious [SAGA]",
+   "kind": "pelicula",
+   "files": 52,
+   "size_gb": 96.37,
+   "last_activity": "2023-09-12"
+  },
+  {
+   "title": "Creed [SAGA]",
+   "kind": "pelicula",
+   "files": 14,
+   "size_gb": 20.78,
+   "last_activity": "2023-05-01"
+  },
+  {
+   "title": "Peliculas",
+   "kind": "pelicula",
+   "files": 644,
+   "size_gb": 1120.4,
+   "last_activity": "2026-07-05"
+  },
+  {
+   "title": "Taxi [SAGA]",
+   "kind": "pelicula",
+   "files": 12,
+   "size_gb": 19.59,
+   "last_activity": "2023-08-27"
+  },
+  {
+   "title": "James Bond (007)",
+   "kind": "pelicula",
+   "files": 12,
+   "size_gb": 20.39,
+   "last_activity": "2023-05-02"
+  },
+  {
+   "title": "Transporter [SAGA]",
+   "kind": "pelicula",
+   "files": 9,
+   "size_gb": 15.35,
+   "last_activity": "2023-05-02"
+  },
+  {
+   "title": "Los Mercenarios [TRILOGIA]",
+   "kind": "pelicula",
+   "files": 13,
+   "size_gb": 21.29,
+   "last_activity": "2024-01-19"
+  },
+  {
+   "title": "Transformers [SAGA]",
+   "kind": "pelicula",
+   "files": 29,
+   "size_gb": 52.94,
+   "last_activity": "2024-10-24"
+  },
+  {
+   "title": "Bad Boys [SAGA]",
+   "kind": "pelicula",
+   "files": 15,
+   "size_gb": 27.98,
+   "last_activity": "2024-07-22"
+  },
+  {
+   "title": "Mi primer beso [SAGA]",
+   "kind": "pelicula",
+   "files": 8,
+   "size_gb": 11.84,
+   "last_activity": "2023-05-14"
+  },
+  {
+   "title": "365 Días [TRILOGÍA]",
+   "kind": "pelicula",
+   "files": 5,
+   "size_gb": 6.46,
+   "last_activity": "2023-05-16"
+  },
+  {
+   "title": "Tadeo Jones",
+   "kind": "pelicula",
+   "files": 8,
+   "size_gb": 13.48,
+   "last_activity": "2023-06-14"
+  },
+  {
+   "title": "Cars [SAGA]",
+   "kind": "pelicula",
+   "files": 11,
+   "size_gb": 19.6,
+   "last_activity": "2023-07-14"
+  },
+  {
+   "title": "Cincuenta Sombras de Grey",
+   "kind": "pelicula",
+   "files": 7,
+   "size_gb": 10.62,
+   "last_activity": "2023-07-14"
+  },
+  {
+   "title": "Guardianes de la Galaxia [SAGA]",
+   "kind": "pelicula",
+   "files": 25,
+   "size_gb": 46.95,
+   "last_activity": "2023-07-18"
+  },
+  {
+   "title": "Harry Potter [SAGA] [4K]",
+   "kind": "pelicula",
+   "files": 16,
+   "size_gb": 58.27,
+   "last_activity": "2023-09-28"
+  },
+  {
+   "title": "The Equalizer | El Protector [SAGA]",
+   "kind": "pelicula",
+   "files": 10,
+   "size_gb": 12.82,
+   "last_activity": "2023-10-05"
+  },
+  {
+   "title": "La Purga [SAGA]",
+   "kind": "pelicula",
+   "files": 36,
+   "size_gb": 64.08,
+   "last_activity": "2023-10-17"
+  },
+  {
+   "title": "Børning [TRILOGIA]",
+   "kind": "pelicula",
+   "files": 8,
+   "size_gb": 12.8,
+   "last_activity": "2024-01-29"
+  },
+  {
+   "title": "A Través de mi Ventana [TRILOGIA]",
+   "kind": "pelicula",
+   "files": 5,
+   "size_gb": 11.76,
+   "last_activity": "2024-02-24"
+  },
+  {
+   "title": "Boyka | Invicto [SAGA]",
+   "kind": "pelicula",
+   "files": 5,
+   "size_gb": 14.28,
+   "last_activity": "2024-03-10"
+  },
+  {
+   "title": "Rompiendo las reglas [SAGA]",
+   "kind": "pelicula",
+   "files": 10,
+   "size_gb": 15.28,
+   "last_activity": "2024-03-16"
+  },
+  {
+   "title": "Kingsman [TRILOGIA]",
+   "kind": "pelicula",
+   "files": 11,
+   "size_gb": 19.47,
+   "last_activity": "2024-03-30"
+  },
+  {
+   "title": "Crepúsculo [SAGA]",
+   "kind": "pelicula",
+   "files": 49,
+   "size_gb": 152.46,
+   "last_activity": "2025-01-08"
+  },
+  {
+   "title": "Filmografía Jason Statham",
+   "kind": "pelicula",
+   "files": 49,
+   "size_gb": 86.54,
+   "last_activity": "2026-07-05"
+  },
+  {
+   "title": "Death Race [SAGA]",
+   "kind": "pelicula",
+   "files": 11,
+   "size_gb": 18.95,
+   "last_activity": "2024-04-05"
+  },
+  {
+   "title": "Plan de Escape [TRILOGÍA]",
+   "kind": "pelicula",
+   "files": 3,
+   "size_gb": 9.65,
+   "last_activity": "2024-05-10"
+  },
+  {
+   "title": "Terminator [SAGA]",
+   "kind": "pelicula",
+   "files": 19,
+   "size_gb": 31.95,
+   "last_activity": "2024-05-26"
+  },
+  {
+   "title": "Resacón [SAGA]",
+   "kind": "pelicula",
+   "files": 10,
+   "size_gb": 17.56,
+   "last_activity": "2024-06-12"
+  },
+  {
+   "title": "Superdetective en Hollywood [SAGA]",
+   "kind": "pelicula",
+   "files": 15,
+   "size_gb": 24.32,
+   "last_activity": "2024-07-04"
+  },
+  {
+   "title": "Deadpool [TRILOGÍA]",
+   "kind": "pelicula",
+   "files": 21,
+   "size_gb": 39.12,
+   "last_activity": "2024-10-01"
+  },
+  {
+   "title": "John Wick [SAGA]",
+   "kind": "pelicula",
+   "files": 17,
+   "size_gb": 35.2,
+   "last_activity": "2024-09-16"
+  },
+  {
+   "title": "Venganza [TRILOGÍA]",
+   "kind": "pelicula",
+   "files": 17,
+   "size_gb": 32.29,
+   "last_activity": "2024-11-25"
+  },
+  {
+   "title": "Detective Knight [TRILOGÍA]",
+   "kind": "pelicula",
+   "files": 15,
+   "size_gb": 27.98,
+   "last_activity": "2024-12-19"
+  },
+  {
+   "title": "Magic Mike [TRILOGÍA]",
+   "kind": "pelicula",
+   "files": 9,
+   "size_gb": 15.83,
+   "last_activity": "2025-04-15"
+  }
+ ]
+}
