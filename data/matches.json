@@ -16,8 +16,12 @@
   "tmdb_id": 97546
  },
  "10561": {
-  "match": "revisar",
+  "match": "manual",
   "tmdb_id": 1431
+ },
+ "10974": {
+  "match": "manual",
+  "tmdb_id": 201992
  },
  "11318": {
   "match": "exacta",
@@ -56,7 +60,7 @@
   "tmdb_id": 1434
  },
  "12507": {
-  "match": "exacta",
+  "match": "manual",
   "tmdb_id": 124271
  },
  "12555": {
@@ -100,7 +104,7 @@
   "tmdb_id": 85385
  },
  "13528": {
-  "match": "revisar",
+  "match": "manual",
   "tmdb_id": 66661
  },
  "1353": {
@@ -152,7 +156,7 @@
   "tmdb_id": 99121
  },
  "16089": {
-  "match": "revisar",
+  "match": "manual",
   "tmdb_id": 250670
  },
  "16338": {
@@ -192,16 +196,20 @@
   "tmdb_id": 85958
  },
  "17463": {
-  "match": "exacta",
+  "match": "manual",
   "tmdb_id": 95825
  },
  "17498": {
-  "match": "revisar",
+  "match": "manual",
   "tmdb_id": 202282
  },
  "17522": {
   "match": "exacta",
   "tmdb_id": 67993
+ },
+ "17541": {
+  "match": "manual",
+  "tmdb_id": 270462
  },
  "17660": {
   "match": "exacta",
@@ -272,15 +280,15 @@
   "tmdb_id": 60625
  },
  "202": {
-  "match": "exacta",
-  "tmdb_id": 2303
+  "match": "manual",
+  "tmdb_id": 32798
  },
  "20433": {
   "match": "exacta",
   "tmdb_id": 80307
  },
  "20441": {
-  "match": "revisar",
+  "match": "manual",
   "tmdb_id": 130523
  },
  "20457": {
@@ -308,7 +316,7 @@
   "tmdb_id": 284838
  },
  "21297": {
-  "match": "revisar",
+  "match": "manual",
   "tmdb_id": 62126
  },
  "2356": {
@@ -391,12 +399,16 @@
   "match": "exacta",
   "tmdb_id": 84503
  },
+ "4630": {
+  "match": "manual",
+  "tmdb_id": 76949
+ },
  "511": {
   "match": "exacta",
   "tmdb_id": 89427
  },
  "5506": {
-  "match": "revisar",
+  "match": "manual",
   "tmdb_id": 71790
  },
  "5519": {
@@ -408,7 +420,7 @@
   "tmdb_id": 80748
  },
  "561": {
-  "match": "revisar",
+  "match": "manual",
   "tmdb_id": 32726
  },
  "5870": {
@@ -440,8 +452,12 @@
   "tmdb_id": 63351
  },
  "6913": {
-  "match": "revisar",
+  "match": "manual",
   "tmdb_id": 34307
+ },
+ "7018": {
+  "match": "manual",
+  "tmdb_id": 4614
  },
  "7107": {
   "match": "exacta",

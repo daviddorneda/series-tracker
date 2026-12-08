@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:22:56+00:00",
+ "generated_at": "2026-12-08T14:54:20+00:00",
  "group_parsed_at": "2026-12-08T13:55:33+00:00",
  "series": [
   {
@@ -105,7 +105,7 @@
    "tvdb_id": 300745,
    "tmdb_name": "911",
    "original_name": "911",
-   "match": "exacta",
+   "match": "revisar",
    "poster": "/hr1eiVvKs97zVfrl3YIr97HeV72.jpg",
    "estado": "finalizada",
    "tmdb_status": "Ended",
@@ -488,7 +488,7 @@
    "tvdb_id": 408071,
    "tmdb_name": "Atracadores: La serie",
    "original_name": "Braqueurs : La série",
-   "match": "revisar",
+   "match": "manual",
    "poster": "/lPpPkvOZQaYVDGHzDvdmhhUkxIS.jpg",
    "estado": "finalizada",
    "tmdb_status": "Ended",
@@ -887,7 +887,7 @@
    "tvdb_id": 194031,
    "tmdb_name": "Bob's Burgers",
    "original_name": "Bob's Burgers",
-   "match": "revisar",
+   "match": "manual",
    "poster": "/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
    "estado": "sin_confirmar",
    "tmdb_status": "Returning Series",
@@ -1834,7 +1834,7 @@
    "tvdb_id": 72546,
    "tmdb_name": "CSI: Las Vegas",
    "original_name": "CSI: Crime Scene Investigation",
-   "match": "revisar",
+   "match": "manual",
    "poster": "/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
    "estado": "finalizada",
    "tmdb_status": "Ended",
@@ -3164,7 +3164,7 @@
    "tvdb_id": 73871,
    "tmdb_name": "Futurama",
    "original_name": "Futurama",
-   "match": "exacta",
+   "match": "revisar",
    "poster": "/sqQGouRucsrFV2FgIZEKKkP5fSb.jpg",
    "estado": "finalizada",
    "tmdb_status": "Ended",
@@ -3348,19 +3348,19 @@
    "order": "tmdb",
    "topic_id": 202,
    "title": "Hawaii 5-0",
-   "tmdb_id": 2303,
-   "tvdb_id": 71223,
-   "tmdb_name": "Hawaii 5-0",
-   "original_name": "Hawaii Five-O",
-   "match": "exacta",
-   "poster": "/8iFAlqhfY1D0ithTrfKTxObPlUH.jpg",
+   "tmdb_id": 32798,
+   "tvdb_id": 164541,
+   "tmdb_name": "Hawái 5.0",
+   "original_name": "Hawaii Five-0",
+   "match": "manual",
+   "poster": "/biOw0ArurpZPbJKfZbY1QfVaCzi.jpg",
    "estado": "finalizada",
    "tmdb_status": "Ended",
    "network": "CBS",
-   "first_air": "1969-06-04",
-   "last_air": "1980-04-05",
-   "tmdb_seasons": 12,
-   "tmdb_aired_seasons": 12,
+   "first_air": "2010-09-20",
+   "last_air": "2020-04-03",
+   "tmdb_seasons": 10,
+   "tmdb_aired_seasons": 10,
    "next_air": null,
    "next_ep": null,
    "group_seasons": [
@@ -3379,12 +3379,12 @@
     "1": {
      "packed": 26,
      "episodes": 0,
-     "tmdb_eps": 25
+     "tmdb_eps": 24
     },
     "2": {
      "packed": 21,
      "episodes": 0,
-     "tmdb_eps": 25
+     "tmdb_eps": 23
     },
     "3": {
      "packed": 23,
@@ -3394,43 +3394,40 @@
     "4": {
      "packed": 20,
      "episodes": 0,
-     "tmdb_eps": 24
+     "tmdb_eps": 22
     },
     "5": {
      "packed": 23,
      "episodes": 0,
-     "tmdb_eps": 24
+     "tmdb_eps": 25
     },
     "6": {
      "packed": 33,
      "episodes": 0,
-     "tmdb_eps": 24
+     "tmdb_eps": 25
     },
     "7": {
      "packed": 32,
      "episodes": 0,
-     "tmdb_eps": 24
+     "tmdb_eps": 25
     },
     "8": {
      "packed": 31,
      "episodes": 0,
-     "tmdb_eps": 24
+     "tmdb_eps": 25
     },
     "9": {
      "packed": 49,
      "episodes": 0,
-     "tmdb_eps": 24
+     "tmdb_eps": 25
     },
     "10": {
      "packed": 48,
      "episodes": 0,
-     "tmdb_eps": 24
+     "tmdb_eps": 22
     }
    },
-   "missing": [
-    11,
-    12
-   ],
+   "missing": [],
    "partial": [],
    "size_gb": 612.29,
    "files": 306,
@@ -3704,10 +3701,24 @@
    "last_activity": "2026-01-25"
   },
   {
+   "order": "tmdb",
    "topic_id": 4630,
    "title": "La Resistencia #0 Movistar +",
-   "tmdb_id": null,
-   "estado": "sin_match",
+   "tmdb_id": 76949,
+   "tvdb_id": 341430,
+   "tmdb_name": "La resistencia",
+   "original_name": "La resistencia",
+   "match": "manual",
+   "poster": "/yFwkWTDUjLN0LQmidsUJWEViCmo.jpg",
+   "estado": "sin_confirmar",
+   "tmdb_status": "Returning Series",
+   "network": "Movistar Plus",
+   "first_air": "2018-02-01",
+   "last_air": "2024-07-04",
+   "tmdb_seasons": 7,
+   "tmdb_aired_seasons": 7,
+   "next_air": null,
+   "next_ep": null,
    "group_seasons": [
     1,
     2,
@@ -3717,25 +3728,116 @@
     6,
     7
    ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 87,
+     "tmdb_eps": 84
+    },
+    "2": {
+     "packed": 0,
+     "episodes": 156,
+     "tmdb_eps": 157
+    },
+    "3": {
+     "packed": 0,
+     "episodes": 146,
+     "tmdb_eps": 157
+    },
+    "4": {
+     "packed": 0,
+     "episodes": 130,
+     "tmdb_eps": 157
+    },
+    "5": {
+     "packed": 0,
+     "episodes": 156,
+     "tmdb_eps": 156
+    },
+    "6": {
+     "packed": 0,
+     "episodes": 150,
+     "tmdb_eps": 155
+    },
+    "7": {
+     "packed": 0,
+     "episodes": 103,
+     "tmdb_eps": 156
+    }
+   },
+   "missing": [],
+   "partial": [
+    {
+     "season": 2,
+     "have": 156,
+     "of": 157
+    },
+    {
+     "season": 3,
+     "have": 146,
+     "of": 157
+    },
+    {
+     "season": 4,
+     "have": 130,
+     "of": 157
+    },
+    {
+     "season": 6,
+     "have": 150,
+     "of": 155
+    }
+   ],
    "size_gb": 1100.91,
    "files": 987,
-   "last_activity": "2024-07-05",
-   "missing": [],
-   "partial": []
+   "last_activity": "2024-07-05"
   },
   {
+   "order": "tmdb",
    "topic_id": 17541,
    "title": "La Revuelta (RTVE)",
-   "tmdb_id": null,
-   "estado": "sin_match",
+   "tmdb_id": 270462,
+   "tvdb_id": 454264,
+   "tmdb_name": "La Revuelta",
+   "original_name": "La Revuelta",
+   "match": "manual",
+   "poster": "/d0zSgj4gZkMGE6NEJIkCdulvfR2.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "La 1",
+   "first_air": "2024-09-09",
+   "last_air": "2026-11-18",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": "2026-12-08",
+   "next_ep": {
+    "season": 3,
+    "episode": 44
+   },
    "group_seasons": [
     1
    ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 44,
+     "tmdb_eps": 159
+    }
+   },
+   "missing": [
+    2,
+    3
+   ],
+   "partial": [
+    {
+     "season": 1,
+     "have": 44,
+     "of": 159
+    }
+   ],
    "size_gb": 139.56,
    "files": 58,
-   "last_activity": "2024-12-22",
-   "missing": [],
-   "partial": []
+   "last_activity": "2024-12-22"
   },
   {
    "order": "tmdb",
@@ -4342,7 +4444,7 @@
    "tvdb_id": 304219,
    "tmdb_name": "Marvel - Luke Cage",
    "original_name": "Marvel's Luke Cage",
-   "match": "revisar",
+   "match": "manual",
    "poster": "/yzM1hMB3PUJqbISX0f421b3xOjB.jpg",
    "estado": "cancelada",
    "tmdb_status": "Canceled",
@@ -4501,7 +4603,7 @@
    "tvdb_id": 443586,
    "tmdb_name": "Maxton Hall: Un mundo entre nosotros",
    "original_name": "Maxton Hall – Die Welt zwischen uns",
-   "match": "revisar",
+   "match": "manual",
    "poster": "/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
    "estado": "renovada",
    "tmdb_status": "Returning Series",
@@ -4837,7 +4939,7 @@
    "tvdb_id": 401630,
    "tmdb_name": "NCIS: Hawaiʻi",
    "original_name": "NCIS: Hawaiʻi",
-   "match": "exacta",
+   "match": "manual",
    "poster": "/4R8xtDx2ge0GjEOnEwoR8V8X82q.jpg",
    "estado": "cancelada",
    "tmdb_status": "Canceled",
@@ -5072,10 +5174,27 @@
    "last_activity": "2026-07-04"
   },
   {
+   "order": "tmdb",
    "topic_id": 7018,
    "title": "NCIS Original",
-   "tmdb_id": null,
-   "estado": "sin_match",
+   "tmdb_id": 4614,
+   "tvdb_id": 72108,
+   "tmdb_name": "Navy: Investigación criminal",
+   "original_name": "NCIS",
+   "match": "manual",
+   "poster": "/rkWK3hcCiFwtIhLYnTPKjcZwTTN.jpg",
+   "estado": "emision",
+   "tmdb_status": "Returning Series",
+   "network": "CBS",
+   "first_air": "2003-09-23",
+   "last_air": "2026-11-17",
+   "tmdb_seasons": 24,
+   "tmdb_aired_seasons": 24,
+   "next_air": "2026-12-08",
+   "next_ep": {
+    "season": 24,
+    "episode": 8
+   },
    "group_seasons": [
     1,
     2,
@@ -5100,11 +5219,126 @@
     21,
     22
    ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 45,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "2": {
+     "packed": 39,
+     "episodes": 0,
+     "tmdb_eps": 23
+    },
+    "3": {
+     "packed": 42,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "4": {
+     "packed": 42,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "5": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 19
+    },
+    "6": {
+     "packed": 53,
+     "episodes": 0,
+     "tmdb_eps": 25
+    },
+    "7": {
+     "packed": 52,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "8": {
+     "packed": 38,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "9": {
+     "packed": 36,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "10": {
+     "packed": 23,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "11": {
+     "packed": 43,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "12": {
+     "packed": 35,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "13": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "14": {
+     "packed": 38,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "15": {
+     "packed": 34,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "16": {
+     "packed": 37,
+     "episodes": 0,
+     "tmdb_eps": 24
+    },
+    "17": {
+     "packed": 33,
+     "episodes": 0,
+     "tmdb_eps": 20
+    },
+    "18": {
+     "packed": 26,
+     "episodes": 0,
+     "tmdb_eps": 16
+    },
+    "19": {
+     "packed": 32,
+     "episodes": 0,
+     "tmdb_eps": 21
+    },
+    "20": {
+     "packed": 31,
+     "episodes": 0,
+     "tmdb_eps": 22
+    },
+    "21": {
+     "packed": 15,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "22": {
+     "packed": 28,
+     "episodes": 0,
+     "tmdb_eps": 20
+    }
+   },
+   "missing": [
+    23,
+    24
+   ],
+   "partial": [],
    "size_gb": 1594.61,
    "files": 794,
-   "last_activity": "2025-06-05",
-   "missing": [],
-   "partial": []
+   "last_activity": "2025-06-05"
   },
   {
    "order": "tmdb",
@@ -5866,7 +6100,7 @@
    "tvdb_id": 420279,
    "tmdb_name": "Rick y Morty: El Anime",
    "original_name": "Rick and Morty: The Anime",
-   "match": "revisar",
+   "match": "manual",
    "poster": "/t8afaHdK5mlc7TUkYn4JqL8zBww.jpg",
    "estado": "cancelada",
    "tmdb_status": "Canceled",
@@ -6238,7 +6472,7 @@
    "tvdb_id": 161511,
    "tmdb_name": "Shameless",
    "original_name": "Shameless",
-   "match": "revisar",
+   "match": "manual",
    "poster": "/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
    "estado": "finalizada",
    "tmdb_status": "Ended",
@@ -6741,7 +6975,7 @@
    "tvdb_id": 292086,
    "tmdb_name": "Insane Pools: Off the Deep End",
    "original_name": "Insane Pools: Off the Deep End",
-   "match": "revisar",
+   "match": "manual",
    "poster": "/ltSvN20KApozjOCfZUPohUH7pEc.jpg",
    "estado": "cancelada",
    "tmdb_status": "Canceled",
@@ -6849,7 +7083,7 @@
    "tvdb_id": 328687,
    "tmdb_name": "S.W.A.T.: Los hombres de Harrelson",
    "original_name": "S.W.A.T.",
-   "match": "revisar",
+   "match": "manual",
    "poster": "/1l7vsAIkqOzrqiPwjO27Cb5QdfJ.jpg",
    "estado": "cancelada",
    "tmdb_status": "Canceled",
@@ -7294,7 +7528,7 @@
    "tvdb_id": 365683,
    "tmdb_name": "The Mallorca Files",
    "original_name": "The Mallorca Files",
-   "match": "exacta",
+   "match": "manual",
    "poster": "/jrOSijpP34R1LgbRgxae2aMyzXk.jpg",
    "estado": "sin_confirmar",
    "tmdb_status": "Returning Series",
@@ -7416,18 +7650,39 @@
    "last_activity": "2026-07-03"
   },
   {
+   "order": "tmdb",
    "topic_id": 10974,
    "title": "The Rookie Federales",
-   "tmdb_id": null,
-   "estado": "sin_match",
+   "tmdb_id": 201992,
+   "tvdb_id": 420105,
+   "tmdb_name": "The Rookie: Feds",
+   "original_name": "The Rookie: Feds",
+   "match": "manual",
+   "poster": "/ttqpW20UVabyy8DQFWe56ov1JHS.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "ABC",
+   "first_air": "2022-09-27",
+   "last_air": "2023-05-02",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
    "group_seasons": [
     1
    ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 22,
+     "tmdb_eps": 22
+    }
+   },
+   "missing": [],
+   "partial": [],
    "size_gb": 23.36,
    "files": 22,
-   "last_activity": "2024-04-28",
-   "missing": [],
-   "partial": []
+   "last_activity": "2024-04-28"
   },
   {
    "order": "tmdb",
