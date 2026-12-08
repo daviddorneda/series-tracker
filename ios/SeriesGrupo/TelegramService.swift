@@ -14,8 +14,8 @@ private struct TGState: Codable {
     var topics: [TopicRec] = []
     var files: [IndexedFile] = []
     var tvdbTopics: [Int] = []
-    var syncedAt: Date?
-    var fullSyncAt: Date?
+    var syncedAt: Foundation.Date?
+    var fullSyncAt: Foundation.Date?
 }
 
 @MainActor
@@ -30,7 +30,7 @@ final class TelegramService: ObservableObject {
     @Published private(set) var chatId: Int64?
     @Published private(set) var isSyncing = false
     @Published private(set) var progress = ""
-    @Published private(set) var syncedAt: Date?
+    @Published private(set) var syncedAt: Foundation.Date?
     @Published private(set) var fileCount = 0
     @Published private(set) var topicCount = 0
     @Published private(set) var hasCredentials: Bool
@@ -236,7 +236,7 @@ final class TelegramService: ObservableObject {
 
     private func needsFullSync() -> Bool {
         guard let f = state.fullSyncAt else { return true }
-        return Date().timeIntervalSince(f) > 7 * 24 * 3600      // los borrados se corrigen cada semana
+        return Foundation.Date().timeIntervalSince(f) > 7 * 24 * 3600      // los borrados se corrigen cada semana
     }
 
     /// full: lee todo el grupo desde cero. Si no: solo lo nuevo desde la última vez.
@@ -262,8 +262,8 @@ final class TelegramService: ObservableObject {
             state.topics = Array(topics.values)
             state.files = Array(found.values)
             state.tvdbTopics = Array(tvdb)
-            state.syncedAt = Date()
-            if full { state.fullSyncAt = Date() }
+            state.syncedAt = Foundation.Date()
+            if full { state.fullSyncAt = Foundation.Date() }
             saveState()
             publishCounts()
             rebuildAndPublish()
