@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T14:54:20+00:00",
- "group_parsed_at": "2026-12-08T13:55:33+00:00",
+ "generated_at": "2026-12-08T18:19:59+00:00",
+ "group_parsed_at": "2026-12-08T18:19:09+00:00",
  "series": [
   {
    "order": "tmdb",
@@ -55,7 +55,8 @@
    "partial": [],
    "size_gb": 148.88,
    "files": 75,
-   "last_activity": "2023-12-17"
+   "last_activity": "2023-12-17",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -95,7 +96,8 @@
    "partial": [],
    "size_gb": 33.31,
    "files": 18,
-   "last_activity": "2026-06-15"
+   "last_activity": "2026-06-15",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -178,7 +180,8 @@
    "partial": [],
    "size_gb": 390.65,
    "files": 195,
-   "last_activity": "2026-07-03"
+   "last_activity": "2026-07-03",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -277,42 +280,78 @@
     {
      "season": 3,
      "have": 22,
-     "of": 23
+     "of": 23,
+     "missing_eps": [
+      3
+     ]
     },
     {
      "season": 5,
      "have": 13,
-     "of": 14
+     "of": 14,
+     "missing_eps": [
+      13
+     ]
     },
     {
      "season": 7,
      "have": 10,
-     "of": 11
+     "of": 11,
+     "missing_eps": [
+      11
+     ]
     },
     {
      "season": 8,
      "have": 9,
-     "of": 10
+     "of": 10,
+     "missing_eps": [
+      9
+     ]
     },
     {
      "season": 9,
      "have": 9,
-     "of": 11
+     "of": 11,
+     "missing_eps": [
+      2,
+      10
+     ]
     },
     {
      "season": 10,
      "have": 4,
-     "of": 10
+     "of": 10,
+     "missing_eps": [
+      1,
+      2,
+      3,
+      4,
+      8,
+      9
+     ]
     },
     {
      "season": 11,
      "have": 1,
-     "of": 10
+     "of": 10,
+     "missing_eps": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
     }
    ],
    "size_gb": 236.03,
    "files": 205,
-   "last_activity": "2024-04-02"
+   "last_activity": "2024-04-02",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -359,7 +398,8 @@
    "partial": [],
    "size_gb": 14.51,
    "files": 9,
-   "last_activity": "2023-10-21"
+   "last_activity": "2023-10-21",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -406,7 +446,8 @@
    "partial": [],
    "size_gb": 60.1,
    "files": 37,
-   "last_activity": "2025-06-17"
+   "last_activity": "2025-06-17",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -441,7 +482,8 @@
    "partial": [],
    "size_gb": 23.24,
    "files": 12,
-   "last_activity": "2023-05-13"
+   "last_activity": "2023-05-13",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -478,7 +520,8 @@
    "partial": [],
    "size_gb": 7.5,
    "files": 5,
-   "last_activity": "2024-07-04"
+   "last_activity": "2024-07-04",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -519,7 +562,8 @@
    "partial": [],
    "size_gb": 7.6,
    "files": 12,
-   "last_activity": "2025-12-11"
+   "last_activity": "2025-12-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -584,7 +628,8 @@
    "partial": [],
    "size_gb": 104.62,
    "files": 54,
-   "last_activity": "2024-01-22"
+   "last_activity": "2024-01-22",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -655,7 +700,13 @@
    "partial": [],
    "size_gb": 56.04,
    "files": 32,
-   "last_activity": "2025-04-12"
+   "last_activity": "2025-04-12",
+   "unrecognized": [
+    {
+     "key": "Black Mirror Especiales (1080p)",
+     "count": 1
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -711,16 +762,11 @@
     }
    },
    "missing": [],
-   "partial": [
-    {
-     "season": 4,
-     "have": 21,
-     "of": 22
-    }
-   ],
+   "partial": [],
    "size_gb": 145.23,
    "files": 134,
-   "last_activity": "2024-01-25"
+   "last_activity": "2024-01-25",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -833,7 +879,8 @@
    "partial": [],
    "size_gb": 308.46,
    "files": 293,
-   "last_activity": "2025-06-13"
+   "last_activity": "2025-06-13",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -877,7 +924,8 @@
    "partial": [],
    "size_gb": 42.63,
    "files": 22,
-   "last_activity": "2024-06-19"
+   "last_activity": "2024-06-19",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -979,17 +1027,29 @@
     {
      "season": 5,
      "have": 15,
-     "of": 21
+     "of": 21,
+     "missing_eps": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+     ]
     },
     {
      "season": 8,
      "have": 20,
-     "of": 21
+     "of": 21,
+     "missing_eps": [
+      7
+     ]
     }
    ],
    "size_gb": 89.4,
    "files": 209,
-   "last_activity": "2023-04-27"
+   "last_activity": "2023-04-27",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1054,7 +1114,8 @@
    "partial": [],
    "size_gb": 38.28,
    "files": 21,
-   "last_activity": "2023-12-08"
+   "last_activity": "2023-12-08",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1155,7 +1216,8 @@
    "partial": [],
    "size_gb": 571.78,
    "files": 294,
-   "last_activity": "2023-08-03"
+   "last_activity": "2023-08-03",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1214,7 +1276,8 @@
    "partial": [],
    "size_gb": 108.22,
    "files": 55,
-   "last_activity": "2024-01-15"
+   "last_activity": "2024-01-15",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1291,7 +1354,8 @@
    "partial": [],
    "size_gb": 494.04,
    "files": 246,
-   "last_activity": "2024-01-30"
+   "last_activity": "2024-01-30",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1404,7 +1468,8 @@
    "partial": [],
    "size_gb": 746.62,
    "files": 372,
-   "last_activity": "2026-07-08"
+   "last_activity": "2026-07-08",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1439,7 +1504,8 @@
    "partial": [],
    "size_gb": 9.08,
    "files": 13,
-   "last_activity": "2024-09-08"
+   "last_activity": "2024-09-08",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1526,16 +1592,11 @@
     11,
     12
    ],
-   "partial": [
-    {
-     "season": 4,
-     "have": 1,
-     "of": 22
-    }
-   ],
+   "partial": [],
    "size_gb": 369.05,
    "files": 184,
-   "last_activity": "2025-07-03"
+   "last_activity": "2025-07-03",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1642,7 +1703,8 @@
    "partial": [],
    "size_gb": 577.35,
    "files": 289,
-   "last_activity": "2025-06-24"
+   "last_activity": "2025-06-24",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1701,7 +1763,8 @@
    "partial": [],
    "size_gb": 84.2,
    "files": 43,
-   "last_activity": "2023-07-22"
+   "last_activity": "2023-07-22",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1745,10 +1808,23 @@
     }
    },
    "missing": [],
-   "partial": [],
+   "partial": [
+    {
+     "season": 3,
+     "have": 11,
+     "of": 15,
+     "missing_eps": [
+      12,
+      13,
+      14,
+      15
+     ]
+    }
+   ],
    "size_gb": 7.87,
    "files": 15,
-   "last_activity": "2023-05-30"
+   "last_activity": "2023-05-30",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1783,7 +1859,8 @@
    "partial": [],
    "size_gb": 9.28,
    "files": 8,
-   "last_activity": "2024-07-24"
+   "last_activity": "2024-07-24",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1824,7 +1901,8 @@
    "partial": [],
    "size_gb": 41.05,
    "files": 16,
-   "last_activity": "2026-03-18"
+   "last_activity": "2026-03-18",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -1943,7 +2021,8 @@
    "partial": [],
    "size_gb": 549.91,
    "files": 276,
-   "last_activity": "2023-12-14"
+   "last_activity": "2023-12-14",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2026,7 +2105,8 @@
    "partial": [],
    "size_gb": 281.54,
    "files": 142,
-   "last_activity": "2024-01-13"
+   "last_activity": "2024-01-13",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2067,7 +2147,8 @@
    "partial": [],
    "size_gb": 44.77,
    "files": 23,
-   "last_activity": "2024-01-14"
+   "last_activity": "2024-01-14",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2153,16 +2234,11 @@
     }
    },
    "missing": [],
-   "partial": [
-    {
-     "season": 2,
-     "have": 1,
-     "of": 24
-    }
-   ],
+   "partial": [],
    "size_gb": 329.75,
    "files": 169,
-   "last_activity": "2023-12-23"
+   "last_activity": "2023-12-23",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2209,7 +2285,8 @@
    "partial": [],
    "size_gb": 68.86,
    "files": 38,
-   "last_activity": "2024-06-30"
+   "last_activity": "2024-06-30",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2244,7 +2321,8 @@
    "partial": [],
    "size_gb": 14.24,
    "files": 7,
-   "last_activity": "2024-06-14"
+   "last_activity": "2024-06-14",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2291,7 +2369,8 @@
    "partial": [],
    "size_gb": 24.76,
    "files": 14,
-   "last_activity": "2023-05-12"
+   "last_activity": "2023-05-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2332,7 +2411,8 @@
    "partial": [],
    "size_gb": 29.09,
    "files": 15,
-   "last_activity": "2023-11-16"
+   "last_activity": "2023-11-16",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2385,7 +2465,8 @@
    "partial": [],
    "size_gb": 199.83,
    "files": 131,
-   "last_activity": "2023-08-14"
+   "last_activity": "2023-08-14",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2444,7 +2525,8 @@
    "partial": [],
    "size_gb": 125.84,
    "files": 65,
-   "last_activity": "2023-11-19"
+   "last_activity": "2023-11-19",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2479,7 +2561,8 @@
    "partial": [],
    "size_gb": 6.71,
    "files": 4,
-   "last_activity": "2023-05-12"
+   "last_activity": "2023-05-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2544,7 +2627,8 @@
    "partial": [],
    "size_gb": 57.17,
    "files": 148,
-   "last_activity": "2025-06-26"
+   "last_activity": "2025-06-26",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2597,7 +2681,8 @@
    "partial": [],
    "size_gb": 105.3,
    "files": 54,
-   "last_activity": "2023-10-25"
+   "last_activity": "2023-10-25",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2640,7 +2725,8 @@
    "partial": [],
    "size_gb": 55.73,
    "files": 32,
-   "last_activity": "2023-08-18"
+   "last_activity": "2023-08-18",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2675,7 +2761,13 @@
    "partial": [],
    "size_gb": 11.3,
    "files": 6,
-   "last_activity": "2023-07-31"
+   "last_activity": "2023-07-31",
+   "unrecognized": [
+    {
+     "key": "Fariña (1080p NETFLIX)",
+     "count": 6
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -2740,7 +2832,8 @@
    "partial": [],
    "size_gb": 39.85,
    "files": 22,
-   "last_activity": "2023-05-11"
+   "last_activity": "2023-05-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2813,7 +2906,8 @@
    "partial": [],
    "size_gb": 182.06,
    "files": 92,
-   "last_activity": "2025-12-06"
+   "last_activity": "2025-12-06",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2896,17 +2990,50 @@
     {
      "season": 5,
      "have": 16,
-     "of": 23
+     "of": 23,
+     "missing_eps": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ]
     },
     {
      "season": 8,
      "have": 1,
-     "of": 22
+     "of": 22,
+     "missing_eps": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+     ]
     }
    ],
    "size_gb": 124.47,
    "files": 129,
-   "last_activity": "2025-11-08"
+   "last_activity": "2025-11-08",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -2959,7 +3086,8 @@
    "partial": [],
    "size_gb": 105.73,
    "files": 63,
-   "last_activity": "2025-09-03"
+   "last_activity": "2025-09-03",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3021,10 +3149,23 @@
     }
    },
    "missing": [],
-   "partial": [],
+   "partial": [
+    {
+     "season": 6,
+     "have": 18,
+     "of": 22,
+     "missing_eps": [
+      19,
+      20,
+      21,
+      22
+     ]
+    }
+   ],
    "size_gb": 191.33,
    "files": 108,
-   "last_activity": "2025-05-26"
+   "last_activity": "2025-05-26",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3101,7 +3242,8 @@
    "partial": [],
    "size_gb": 150.3,
    "files": 113,
-   "last_activity": "2024-04-04"
+   "last_activity": "2024-04-04",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3154,7 +3296,8 @@
    "partial": [],
    "size_gb": 146.85,
    "files": 74,
-   "last_activity": "2026-02-23"
+   "last_activity": "2026-02-23",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3256,17 +3399,46 @@
     {
      "season": 6,
      "have": 15,
-     "of": 26
+     "of": 26,
+     "missing_eps": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
     },
     {
      "season": 7,
      "have": 13,
-     "of": 26
+     "of": 26,
+     "missing_eps": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ]
     }
    ],
    "size_gb": 98.97,
    "files": 159,
-   "last_activity": "2024-10-01"
+   "last_activity": "2024-10-01",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3307,7 +3479,8 @@
    "partial": [],
    "size_gb": 62.31,
    "files": 58,
-   "last_activity": "2023-10-17"
+   "last_activity": "2023-10-17",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3342,7 +3515,8 @@
    "partial": [],
    "size_gb": 6.12,
    "files": 6,
-   "last_activity": "2025-12-11"
+   "last_activity": "2025-12-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3431,7 +3605,8 @@
    "partial": [],
    "size_gb": 612.29,
    "files": 306,
-   "last_activity": "2023-05-18"
+   "last_activity": "2023-05-18",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3492,7 +3667,8 @@
    "partial": [],
    "size_gb": 131.71,
    "files": 67,
-   "last_activity": "2024-07-26"
+   "last_activity": "2024-07-26",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3533,7 +3709,8 @@
    "partial": [],
    "size_gb": 49.49,
    "files": 25,
-   "last_activity": "2024-02-05"
+   "last_activity": "2024-02-05",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3568,7 +3745,13 @@
    "partial": [],
    "size_gb": 6.03,
    "files": 3,
-   "last_activity": "2024-01-19"
+   "last_activity": "2024-01-19",
+   "unrecognized": [
+    {
+     "key": "La guerra del hachís (2024)",
+     "count": 3
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -3698,7 +3881,8 @@
    "partial": [],
    "size_gb": 311.32,
    "files": 230,
-   "last_activity": "2026-01-25"
+   "last_activity": "2026-01-25",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -3770,27 +3954,353 @@
     {
      "season": 2,
      "have": 156,
-     "of": 157
+     "of": 157,
+     "missing_eps": [
+      122
+     ]
     },
     {
      "season": 3,
      "have": 146,
-     "of": 157
+     "of": 157,
+     "missing_eps": [
+      1,
+      2,
+      30,
+      43,
+      71,
+      72,
+      75,
+      106,
+      120,
+      123,
+      131
+     ]
     },
     {
      "season": 4,
      "have": 130,
-     "of": 157
+     "of": 157,
+     "missing_eps": [
+      15,
+      27,
+      69,
+      70,
+      73,
+      74,
+      75,
+      78,
+      81,
+      82,
+      83,
+      84,
+      86,
+      87,
+      89,
+      90,
+      92,
+      93,
+      98,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      107,
+      110
+     ]
     },
     {
      "season": 6,
      "have": 150,
-     "of": 155
+     "of": 155,
+     "missing_eps": [
+      17,
+      28,
+      35,
+      132,
+      139
+     ]
+    },
+    {
+     "season": 7,
+     "have": 103,
+     "of": 156,
+     "missing_eps": [
+      26,
+      33,
+      38,
+      40,
+      41,
+      51,
+      52,
+      54,
+      60,
+      63,
+      65,
+      67,
+      68,
+      69,
+      74,
+      75,
+      97,
+      99,
+      100,
+      115,
+      116,
+      117,
+      121,
+      122,
+      123,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156
+     ]
     }
    ],
    "size_gb": 1100.91,
    "files": 987,
-   "last_activity": "2024-07-05"
+   "last_activity": "2024-07-05",
+   "unrecognized": [
+    {
+     "key": "$R8UU8CV",
+     "count": 1
+    },
+    {
+     "key": "2023-10-26 14-16-45",
+     "count": 1
+    },
+    {
+     "key": "2023-11-09 00-15-46",
+     "count": 1
+    },
+    {
+     "key": "2023-11-17 14-02-53",
+     "count": 1
+    },
+    {
+     "key": "2023-11-22 14-38-59",
+     "count": 1
+    },
+    {
+     "key": "2023-11-23 00-17-55",
+     "count": 1
+    },
+    {
+     "key": "2023-12-14 00-13-29",
+     "count": 1
+    },
+    {
+     "key": "2023-12-18 23-53-26",
+     "count": 1
+    },
+    {
+     "key": "2024-01-24 23-41-24",
+     "count": 1
+    },
+    {
+     "key": "2024-02-06 21-30-16",
+     "count": 1
+    },
+    {
+     "key": "2024-02-07 00-10-43",
+     "count": 1
+    },
+    {
+     "key": "2024-03-14 23-42-57",
+     "count": 1
+    },
+    {
+     "key": "2024-04-23 23-30-34 joan pradells",
+     "count": 1
+    },
+    {
+     "key": "2024-04-24 23-35-44 Ana Isabelle",
+     "count": 1
+    },
+    {
+     "key": "2024-04-25 23-32-27 violeta mangriñan",
+     "count": 1
+    },
+    {
+     "key": "2024-05-06 23-30-51 laura escanes 121",
+     "count": 1
+    },
+    {
+     "key": "2024-05-07 23-30-31 supersubmarina 122",
+     "count": 1
+    },
+    {
+     "key": "2024-05-08 23-34-39 bb trickz 123",
+     "count": 1
+    },
+    {
+     "key": "2024-05-13 23-42-56 fat maik 125",
+     "count": 1
+    },
+    {
+     "key": "2024-05-14 23-31-29 trueno 126",
+     "count": 1
+    },
+    {
+     "key": "2024-05-15 23-32-33",
+     "count": 1
+    },
+    {
+     "key": "2024-05-20 23-30-51",
+     "count": 1
+    },
+    {
+     "key": "2024-05-21 23-30-43",
+     "count": 1
+    },
+    {
+     "key": "2024-05-22 23-30-46 esmeralda",
+     "count": 1
+    },
+    {
+     "key": "2024-05-23 23-31-08 Nathy Peluso",
+     "count": 1
+    },
+    {
+     "key": "2024-05-28 00-10-59",
+     "count": 1
+    },
+    {
+     "key": "2024-05-29 01-05-31",
+     "count": 1
+    },
+    {
+     "key": "2024-05-29 23-30-53",
+     "count": 1
+    },
+    {
+     "key": "2024-06-04 23-30-38",
+     "count": 1
+    },
+    {
+     "key": "2024-06-05 23-30-33",
+     "count": 1
+    },
+    {
+     "key": "2024-06-06 23-30-37",
+     "count": 1
+    },
+    {
+     "key": "2024-06-10 23-35-56",
+     "count": 1
+    },
+    {
+     "key": "2024-06-11 23-35-17",
+     "count": 1
+    },
+    {
+     "key": "2024-06-12 23-34-33",
+     "count": 1
+    },
+    {
+     "key": "2024-06-13 23-30-55",
+     "count": 1
+    },
+    {
+     "key": "2024-06-19 23-31-08",
+     "count": 1
+    },
+    {
+     "key": "2024-06-20 23-30-44",
+     "count": 1
+    },
+    {
+     "key": "2024-06-24 23-30-54",
+     "count": 1
+    },
+    {
+     "key": "2024-06-25 23-30-36",
+     "count": 1
+    },
+    {
+     "key": "2024-06-26 23-30-43",
+     "count": 1
+    },
+    {
+     "key": "2024-07-01 23-39-22",
+     "count": 1
+    },
+    {
+     "key": "2024-07-02 23-33-13",
+     "count": 1
+    },
+    {
+     "key": "Cabezote_Hola_susana",
+     "count": 1
+    },
+    {
+     "key": "LA_RESISTENCIA_Alex_Dujshbaev,_Joan",
+     "count": 1
+    },
+    {
+     "key": "LA_RESISTENCIA_Entrevista_a_Iñaki_Gabilondo_#LaResistencia_31_10",
+     "count": 1
+    },
+    {
+     "key": "LDPlayer 2024-01-18 23-21-35~1",
+     "count": 1
+    },
+    {
+     "key": "LR",
+     "count": 1
+    },
+    {
+     "key": "La Resistencia - La historia interminable.",
+     "count": 1
+    },
+    {
+     "key": "La Resistencia con JONE LASPIUR",
+     "count": 1
+    },
+    {
+     "key": "La_Resistencia_Derby_Motoreta's",
+     "count": 1
+    },
+    {
+     "key": "La_resistenccia_Samantha_Vallejo_Nágera,_Jordi_Cruz_y_Pepe_Rodriguez",
+     "count": 1
+    },
+    {
+     "key": "La_resistencia_Blanca_Suarez,_Nadia",
+     "count": 1
+    },
+    {
+     "key": "sdsfdeee",
+     "count": 1
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -3832,12 +4342,187 @@
     {
      "season": 1,
      "have": 44,
-     "of": 159
+     "of": 159,
+     "missing_eps": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      47,
+      48,
+      49,
+      50,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+     ]
     }
    ],
    "size_gb": 139.56,
    "files": 58,
-   "last_activity": "2024-12-22"
+   "last_activity": "2024-12-22",
+   "unrecognized": [
+    {
+     "key": "La Revuelta 125 - Andrés Pajares y Lorena Nogal",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 126 - Sonya Yoncheva",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 127 - Ester Expósito y Dani Fernández",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 128 - Bad Gyal y Juan Enrique Soto",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 129 - Carolina Marín y Emilio Gavira",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 130 - Antonio Díaz El Mago Pop y Chloe DelaRosa",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 132 - Anne Igartiburu",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 133 - Iñaki y Nico Williams",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 147 - Dani Martín",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 149 - Rels B, Gabriela Andrada y Megan Maxwell",
+     "count": 1
+    },
+    {
+     "key": "La Revuelta 150 - Álex de la Iglesia e Inés Hernand",
+     "count": 1
+    },
+    {
+     "key": "La_Revuelta_131_Miquel_Montoro,_Luisa_Mayol,_Luis_Tosar_y_La_María",
+     "count": 1
+    },
+    {
+     "key": "La_Revuelta_134_Mario_Casas_y_el_cantante_mexicano_Carín_León",
+     "count": 1
+    },
+    {
+     "key": "La_Revuelta_148_Lola_Índigo,_Sara_Sálamo_y_Cirque_du_Soleil",
+     "count": 1
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -3887,7 +4572,8 @@
    "partial": [],
    "size_gb": 162.97,
    "files": 82,
-   "last_activity": "2025-12-06"
+   "last_activity": "2025-12-06",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4078,7 +4764,8 @@
    "partial": [],
    "size_gb": 1137.23,
    "files": 331,
-   "last_activity": "2025-12-11"
+   "last_activity": "2025-12-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4334,7 +5021,8 @@
    "partial": [],
    "size_gb": 695.58,
    "files": 368,
-   "last_activity": "2026-06-17"
+   "last_activity": "2026-06-17",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4369,7 +5057,8 @@
    "partial": [],
    "size_gb": 6.17,
    "files": 8,
-   "last_activity": "2024-07-26"
+   "last_activity": "2024-07-26",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4434,7 +5123,8 @@
    "partial": [],
    "size_gb": 159.8,
    "files": 82,
-   "last_activity": "2023-05-09"
+   "last_activity": "2023-05-09",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4475,7 +5165,8 @@
    "partial": [],
    "size_gb": 28.5,
    "files": 26,
-   "last_activity": "2026-03-16"
+   "last_activity": "2026-03-16",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4534,7 +5225,8 @@
    "partial": [],
    "size_gb": 255.33,
    "files": 93,
-   "last_activity": "2025-12-11"
+   "last_activity": "2025-12-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4593,7 +5285,8 @@
    "partial": [],
    "size_gb": 310.23,
    "files": 88,
-   "last_activity": "2025-12-12"
+   "last_activity": "2025-12-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4637,7 +5330,8 @@
    "partial": [],
    "size_gb": 29.81,
    "files": 14,
-   "last_activity": "2025-12-06"
+   "last_activity": "2025-12-06",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4776,7 +5470,13 @@
    "partial": [],
    "size_gb": 950.45,
    "files": 476,
-   "last_activity": "2025-12-13"
+   "last_activity": "2025-12-13",
+   "unrecognized": [
+    {
+     "key": "Mentes Criminales (2011) [1080p DSNP]",
+     "count": 15
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -4835,7 +5535,8 @@
    "partial": [],
    "size_gb": 547.9,
    "files": 200,
-   "last_activity": "2024-05-16"
+   "last_activity": "2024-05-16",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4882,7 +5583,8 @@
    "partial": [],
    "size_gb": 33.7,
    "files": 18,
-   "last_activity": "2023-09-18"
+   "last_activity": "2023-09-18",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -4929,7 +5631,13 @@
    "partial": [],
    "size_gb": 181.34,
    "files": 95,
-   "last_activity": "2023-11-12"
+   "last_activity": "2023-11-12",
+   "unrecognized": [
+    {
+     "key": "sticker.webp",
+     "count": 3
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -4976,7 +5684,8 @@
    "partial": [],
    "size_gb": 61.97,
    "files": 54,
-   "last_activity": "2024-06-04"
+   "last_activity": "2024-06-04",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5089,7 +5798,8 @@
    "partial": [],
    "size_gb": 730.76,
    "files": 366,
-   "last_activity": "2023-12-14"
+   "last_activity": "2023-12-14",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5161,17 +5871,24 @@
     {
      "season": 3,
      "have": 23,
-     "of": 24
+     "of": 24,
+     "missing_eps": [
+      18
+     ]
     },
     {
      "season": 4,
      "have": 23,
-     "of": 24
+     "of": 24,
+     "missing_eps": [
+      24
+     ]
     }
    ],
    "size_gb": 207.29,
    "files": 153,
-   "last_activity": "2026-07-04"
+   "last_activity": "2026-07-04",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5338,7 +6055,13 @@
    "partial": [],
    "size_gb": 1594.61,
    "files": 794,
-   "last_activity": "2025-06-05"
+   "last_activity": "2025-06-05",
+   "unrecognized": [
+    {
+     "key": "NCIS Original Especiales",
+     "count": 4
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -5379,7 +6102,8 @@
    "partial": [],
    "size_gb": 26.91,
    "files": 8,
-   "last_activity": "2025-05-06"
+   "last_activity": "2025-05-06",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5414,7 +6138,8 @@
    "partial": [],
    "size_gb": 30.13,
    "files": 15,
-   "last_activity": "2026-02-21"
+   "last_activity": "2026-02-21",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5449,7 +6174,8 @@
    "partial": [],
    "size_gb": 22.31,
    "files": 11,
-   "last_activity": "2024-06-14"
+   "last_activity": "2024-06-14",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5484,7 +6210,8 @@
    "partial": [],
    "size_gb": 10.34,
    "files": 6,
-   "last_activity": "2024-06-02"
+   "last_activity": "2024-06-02",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5525,7 +6252,8 @@
    "partial": [],
    "size_gb": 13.86,
    "files": 8,
-   "last_activity": "2023-12-16"
+   "last_activity": "2023-12-16",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5560,7 +6288,8 @@
    "partial": [],
    "size_gb": 15.72,
    "files": 8,
-   "last_activity": "2025-01-09"
+   "last_activity": "2025-01-09",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5600,16 +6329,11 @@
    "missing": [
     3
    ],
-   "partial": [
-    {
-     "season": 2,
-     "have": 6,
-     "of": 8
-    }
-   ],
+   "partial": [],
    "size_gb": 51.44,
    "files": 17,
-   "last_activity": "2024-12-20"
+   "last_activity": "2024-12-20",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5656,7 +6380,8 @@
    "partial": [],
    "size_gb": 46.95,
    "files": 24,
-   "last_activity": "2024-03-12"
+   "last_activity": "2024-03-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5825,7 +6550,8 @@
    "partial": [],
    "size_gb": 304.52,
    "files": 159,
-   "last_activity": "2025-12-12"
+   "last_activity": "2025-12-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5890,7 +6616,8 @@
    "partial": [],
    "size_gb": 49.69,
    "files": 27,
-   "last_activity": "2023-05-09"
+   "last_activity": "2023-05-09",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5929,7 +6656,8 @@
    "partial": [],
    "size_gb": 26.23,
    "files": 13,
-   "last_activity": "2023-05-13"
+   "last_activity": "2023-05-13",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5983,12 +6711,37 @@
     {
      "season": 1,
      "have": 12,
-     "of": 13
+     "of": 13,
+     "missing_eps": [
+      7
+     ]
+    },
+    {
+     "season": 2,
+     "have": 12,
+     "of": 13,
+     "missing_eps": [
+      2
+     ]
     }
    ],
    "size_gb": 54.94,
    "files": 51,
-   "last_activity": "2024-03-14"
+   "last_activity": "2024-03-14",
+   "unrecognized": [
+    {
+     "key": "Policías en acción - Capítulo 5 - Phishing",
+     "count": 1
+    },
+    {
+     "key": "Policías en acción - Capítulo 6 - Aeropuerto",
+     "count": 1
+    },
+    {
+     "key": "Policías_en_acción_Capítulo_4_Niña_raptada_en_el_metro",
+     "count": 1
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -6037,7 +6790,8 @@
    "partial": [],
    "size_gb": 71.84,
    "files": 39,
-   "last_activity": "2025-12-12"
+   "last_activity": "2025-12-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6090,7 +6844,8 @@
    "partial": [],
    "size_gb": 21.88,
    "files": 12,
-   "last_activity": "2023-05-09"
+   "last_activity": "2023-05-09",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6125,7 +6880,8 @@
    "partial": [],
    "size_gb": 6.2,
    "files": 10,
-   "last_activity": "2024-10-18"
+   "last_activity": "2024-10-18",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6205,10 +6961,22 @@
     }
    },
    "missing": [],
-   "partial": [],
+   "partial": [
+    {
+     "season": 9,
+     "have": 7,
+     "of": 10,
+     "missing_eps": [
+      8,
+      9,
+      10
+     ]
+    }
+   ],
    "size_gb": 114.52,
    "files": 71,
-   "last_activity": "2026-07-13"
+   "last_activity": "2026-07-13",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6279,7 +7047,8 @@
    "partial": [],
    "size_gb": 188.65,
    "files": 97,
-   "last_activity": "2024-03-28"
+   "last_activity": "2024-03-28",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6333,12 +7102,16 @@
     {
      "season": 3,
      "have": 24,
-     "of": 25
+     "of": 25,
+     "missing_eps": [
+      2
+     ]
     }
    ],
    "size_gb": 66.3,
    "files": 93,
-   "last_activity": "2023-09-25"
+   "last_activity": "2023-09-25",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6409,7 +7182,8 @@
    "partial": [],
    "size_gb": 340.86,
    "files": 173,
-   "last_activity": "2025-06-30"
+   "last_activity": "2025-06-30",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6462,7 +7236,8 @@
    "partial": [],
    "size_gb": 62.31,
    "files": 33,
-   "last_activity": "2023-09-21"
+   "last_activity": "2023-09-21",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6557,7 +7332,8 @@
    "partial": [],
    "size_gb": 177.33,
    "files": 92,
-   "last_activity": "2023-09-15"
+   "last_activity": "2023-09-15",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6603,7 +7379,8 @@
    "partial": [],
    "size_gb": 88.18,
    "files": 44,
-   "last_activity": "2025-01-18"
+   "last_activity": "2025-01-18",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6650,7 +7427,8 @@
    "partial": [],
    "size_gb": 14.61,
    "files": 24,
-   "last_activity": "2023-05-07"
+   "last_activity": "2023-05-07",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6715,7 +7493,8 @@
    "partial": [],
    "size_gb": 60.48,
    "files": 60,
-   "last_activity": "2025-12-12"
+   "last_activity": "2025-12-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6776,7 +7555,13 @@
    "partial": [],
    "size_gb": 43.62,
    "files": 38,
-   "last_activity": "2026-01-07"
+   "last_activity": "2026-01-07",
+   "unrecognized": [
+    {
+     "key": "Solar Opposites Especiales (1080p)",
+     "count": 1
+    }
+   ]
   },
   {
    "order": "tmdb",
@@ -6847,7 +7632,8 @@
    "partial": [],
    "size_gb": 305.39,
    "files": 154,
-   "last_activity": "2024-07-18"
+   "last_activity": "2024-07-18",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6930,7 +7716,8 @@
    "partial": [],
    "size_gb": 139.48,
    "files": 134,
-   "last_activity": "2024-06-27"
+   "last_activity": "2024-06-27",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -6965,7 +7752,8 @@
    "partial": [],
    "size_gb": 30.32,
    "files": 15,
-   "last_activity": "2025-11-03"
+   "last_activity": "2025-11-03",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7008,7 +7796,8 @@
    "partial": [],
    "size_gb": 39.15,
    "files": 20,
-   "last_activity": "2024-02-15"
+   "last_activity": "2024-02-15",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7073,7 +7862,8 @@
    "partial": [],
    "size_gb": 141.8,
    "files": 113,
-   "last_activity": "2023-05-25"
+   "last_activity": "2023-05-25",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7150,7 +7940,8 @@
    "partial": [],
    "size_gb": 406.83,
    "files": 205,
-   "last_activity": "2025-07-11"
+   "last_activity": "2025-07-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7199,7 +7990,8 @@
    "partial": [],
    "size_gb": 131.06,
    "files": 66,
-   "last_activity": "2024-02-12"
+   "last_activity": "2024-02-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7264,7 +8056,8 @@
    "partial": [],
    "size_gb": 86.88,
    "files": 100,
-   "last_activity": "2025-12-11"
+   "last_activity": "2025-12-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7350,16 +8143,11 @@
     }
    },
    "missing": [],
-   "partial": [
-    {
-     "season": 1,
-     "have": 8,
-     "of": 22
-    }
-   ],
+   "partial": [],
    "size_gb": 156.42,
    "files": 87,
-   "last_activity": "2025-12-11"
+   "last_activity": "2025-12-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7418,7 +8206,8 @@
    "partial": [],
    "size_gb": 63.18,
    "files": 32,
-   "last_activity": "2026-05-20"
+   "last_activity": "2026-05-20",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7474,10 +8263,21 @@
     }
    },
    "missing": [],
-   "partial": [],
+   "partial": [
+    {
+     "season": 5,
+     "have": 16,
+     "of": 18,
+     "missing_eps": [
+      9,
+      18
+     ]
+    }
+   ],
    "size_gb": 211.53,
    "files": 64,
-   "last_activity": "2025-12-12"
+   "last_activity": "2025-12-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7518,7 +8318,8 @@
    "partial": [],
    "size_gb": 67.09,
    "files": 34,
-   "last_activity": "2025-05-26"
+   "last_activity": "2025-05-26",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7561,7 +8362,8 @@
    "partial": [],
    "size_gb": 48.87,
    "files": 25,
-   "last_activity": "2024-08-09"
+   "last_activity": "2024-08-09",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7642,12 +8444,17 @@
     {
      "season": 2,
      "have": 18,
-     "of": 20
+     "of": 20,
+     "missing_eps": [
+      5,
+      6
+     ]
     }
    ],
    "size_gb": 146.13,
    "files": 143,
-   "last_activity": "2026-07-03"
+   "last_activity": "2026-07-03",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7682,7 +8489,8 @@
    "partial": [],
    "size_gb": 23.36,
    "files": 22,
-   "last_activity": "2024-04-28"
+   "last_activity": "2024-04-28",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7777,7 +8585,8 @@
    "partial": [],
    "size_gb": 185.56,
    "files": 177,
-   "last_activity": "2023-05-08"
+   "last_activity": "2023-05-08",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7812,7 +8621,8 @@
    "partial": [],
    "size_gb": 18.31,
    "files": 9,
-   "last_activity": "2024-04-04"
+   "last_activity": "2024-04-04",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7849,7 +8659,8 @@
    "partial": [],
    "size_gb": 11.46,
    "files": 10,
-   "last_activity": "2025-12-11"
+   "last_activity": "2025-12-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7896,7 +8707,8 @@
    "partial": [],
    "size_gb": 31.72,
    "files": 17,
-   "last_activity": "2023-09-30"
+   "last_activity": "2023-09-30",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7938,7 +8750,8 @@
    "partial": [],
    "size_gb": 28.39,
    "files": 13,
-   "last_activity": "2024-11-25"
+   "last_activity": "2024-11-25",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -7979,7 +8792,8 @@
    "partial": [],
    "size_gb": 34.79,
    "files": 24,
-   "last_activity": "2023-05-08"
+   "last_activity": "2023-05-08",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -8031,7 +8845,8 @@
    "partial": [],
    "size_gb": 70.07,
    "files": 29,
-   "last_activity": "2025-12-11"
+   "last_activity": "2025-12-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -8080,7 +8895,8 @@
    "partial": [],
    "size_gb": 152.58,
    "files": 56,
-   "last_activity": "2024-04-24"
+   "last_activity": "2024-04-24",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -8127,7 +8943,8 @@
    "partial": [],
    "size_gb": 55.69,
    "files": 29,
-   "last_activity": "2025-04-09"
+   "last_activity": "2025-04-09",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -8168,7 +8985,8 @@
    "partial": [],
    "size_gb": 15.39,
    "files": 26,
-   "last_activity": "2024-01-18"
+   "last_activity": "2024-01-18",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -8227,7 +9045,8 @@
    "partial": [],
    "size_gb": 64.4,
    "files": 50,
-   "last_activity": "2025-05-12"
+   "last_activity": "2025-05-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -8262,7 +9081,8 @@
    "partial": [],
    "size_gb": 27.51,
    "files": 10,
-   "last_activity": "2024-01-20"
+   "last_activity": "2024-01-20",
+   "unrecognized": []
   }
  ],
  "others": [
