@@ -8,10 +8,16 @@ settings:
     SWIFT_VERSION: "5.0"
     MARKETING_VERSION: "0.1.0"
     CURRENT_PROJECT_VERSION: "1"
+packages:
+  TDLibKit:
+    url: https://github.com/Swiftgram/TDLibKit
+    revision: 73744738e652b68b00a74bf0e74b97beffc85115
 targets:
   SeriesGrupo:
     type: application
     platform: iOS
+    dependencies:
+      - package: TDLibKit
     sources:
       - path: SeriesGrupo
     info:

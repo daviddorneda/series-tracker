@@ -46,6 +46,16 @@ struct SettingsView: View {
                     .disabled(key.trimmingCharacters(in: .whitespaces).isEmpty)
                 }
 
+                Section {
+                    NavigationLink {
+                        TelegramView()
+                    } label: {
+                        Label("Telegram", systemImage: "paperplane")
+                    }
+                } footer: {
+                    Text("Lee el grupo con tu cuenta para ver al momento las temporadas nuevas.")
+                }
+
                 Section("Estado") {
                     LabeledContent("Series", value: "\(store.entries.count)")
                     LabeledContent("Última consulta a TMDB",

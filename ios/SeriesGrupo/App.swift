@@ -3,12 +3,15 @@ import SwiftUI
 @main
 struct SeriesGrupoApp: App {
     @StateObject private var store = CatalogStore()
+    @StateObject private var telegram = TelegramService()
 
     var body: some Scene {
         WindowGroup {
             ContentView()
                 .environmentObject(store)
+                .environmentObject(telegram)
                 .task {
+                    telegram.attach(store)
                     await store.refreshIfStale()
                     await store.flushPending()
                 }

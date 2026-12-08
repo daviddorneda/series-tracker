@@ -3,7 +3,7 @@ name: Compilar iOS (IPA sin firmar)
 on:
   workflow_dispatch:
   push:
-    paths: ["ios/**", "data/group.json", ".github/workflows/ios.yml"]
+    paths: ["ios/**", "data/group.json", "overrides.json", ".github/workflows/ios.yml"]
 
 jobs:
   build:
@@ -12,7 +12,9 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Actualizar la copia del grupo que lleva la app
-        run: cp data/group.json ios/SeriesGrupo/Seed/group.json
+        run: |
+          cp data/group.json ios/SeriesGrupo/Seed/group.json
+          cp overrides.json ios/SeriesGrupo/Seed/overrides.json
 
       - name: Instalar XcodeGen
         run: brew install xcodegen

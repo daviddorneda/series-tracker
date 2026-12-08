@@ -50,12 +50,35 @@ final class CatalogStore: ObservableObject {
 
     // MARK: carga / guardado
 
+    private static var liveURL: URL {
+        FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
+            .appendingPathComponent("group_live.json")
+    }
+
     private func loadGroup() {
-        guard let url = Bundle.main.url(forResource: "group", withExtension: "json"),
-              let data = try? Data(contentsOf: url) else { return }
         let dec = JSONDecoder()
         dec.keyDecodingStrategy = .convertFromSnakeCase
+        // Lo leído de Telegram manda sobre la copia que viene dentro de la app.
+        if let data = try? Data(contentsOf: Self.liveURL), let g = try? dec.decode(GroupFile.self, from: data) {
+            group = g
+            return
+        }
+        guard let url = Bundle.main.url(forResource: "group", withExtension: "json"),
+              let data = try? Data(contentsOf: url) else { return }
         if let g = try? dec.decode(GroupFile.self, from: data) { group = g }
+    }
+
+    /// Catálogo leído directamente de Telegram: se guarda y se refleja al momento.
+    func applyGroup(_ g: GroupFile) {
+        let known = Set(group.series.map { $0.topicId })
+        let hasNew = g.series.contains { !known.contains($0.topicId) }
+        group = g
+        let enc = JSONEncoder()
+        enc.keyEncodingStrategy = .convertToSnakeCase
+        if let data = try? enc.encode(g) { try? data.write(to: Self.liveURL, options: .atomic) }
+        rebuild()
+        // Series nuevas en el grupo: se busca su ficha en TMDB.
+        if hasNew && hasKey && !isRefreshing { Task { await refresh() } }
     }
 
     private func loadCache() {
