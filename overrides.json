@@ -1,24 +1,72 @@
 {
- "_ayuda": "Claves = id de tema de Telegram. kind: serie|pelicula (corrige la clasificación; con serie sin temporadas detectadas usa assume_seasons). tmdb_id: fuerza la ficha de TMDB cuando la búsqueda automática se equivoca. ignore: true oculta el tema.",
- "6029": {
-  "kind": "serie",
-  "assume_seasons": [
-   1
-  ]
- },
- "12702": {
-  "kind": "serie",
-  "assume_seasons": [
-   1
-  ]
- },
- "1644": {
-  "kind": "pelicula"
- },
- "5797": {
-  "kind": "pelicula"
- },
- "4574": {
-  "kind": "pelicula"
- }
+  "_ayuda" : "Claves = id de tema de Telegram. kind: serie|pelicula (corrige la clasificación; con serie sin temporadas detectadas usa assume_seasons). tmdb_id: fuerza la ficha de TMDB cuando la búsqueda automática se equivoca. ignore: true oculta el tema.",
+  "202" : {
+    "tmdb_id" : 32798
+  },
+  "561" : {
+    "tmdb_id" : 32726
+  },
+  "1644" : {
+    "kind" : "pelicula"
+  },
+  "4574" : {
+    "kind" : "pelicula"
+  },
+  "4630" : {
+    "tmdb_id" : 76949
+  },
+  "5506" : {
+    "tmdb_id" : 71790
+  },
+  "5797" : {
+    "kind" : "pelicula"
+  },
+  "6029" : {
+    "assume_seasons" : [
+      1
+    ],
+    "kind" : "serie"
+  },
+  "6913" : {
+    "tmdb_id" : 34307
+  },
+  "7018" : {
+    "tmdb_id" : 4614
+  },
+  "10561" : {
+    "tmdb_id" : 1431
+  },
+  "10974" : {
+    "tmdb_id" : 201992
+  },
+  "12507" : {
+    "tmdb_id" : 124271
+  },
+  "12702" : {
+    "assume_seasons" : [
+      1
+    ],
+    "kind" : "serie"
+  },
+  "13528" : {
+    "tmdb_id" : 66661
+  },
+  "16089" : {
+    "tmdb_id" : 250670
+  },
+  "17463" : {
+    "tmdb_id" : 95825
+  },
+  "17498" : {
+    "tmdb_id" : 202282
+  },
+  "17541" : {
+    "tmdb_id" : 270462
+  },
+  "20441" : {
+    "tmdb_id" : 130523
+  },
+  "21297" : {
+    "tmdb_id" : 62126
+  }
 }
