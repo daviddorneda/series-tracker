@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Series del grupo</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--tx:#14171a;--mut:#667;--line:#e3e6ea;--acc:#2a6df4;
+--em:#127a3a;--emb:#dff5e7;--re:#1c5bd6;--reb:#e1ebff;--sc:#8a5a00;--scb:#fff1d0;
+--fi:#475163;--fib:#e8ebf0;--ca:#b3261e;--cab:#fde4e2;--nm:#6b3fa0;--nmb:#efe4fb}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1114;--card:#181b20;--tx:#e8eaed;--mut:#98a0ab;--line:#2a2f37;--acc:#6b9bff;
+--em:#6fd392;--emb:#133322;--re:#8fb3ff;--reb:#16264a;--sc:#f0c35c;--scb:#3a2c0b;
+--fi:#b7c0cd;--fib:#262b33;--ca:#ff8f87;--cab:#401a18;--nm:#c9a6f5;--nmb:#2e1f45}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 14px 8px;border-bottom:1px solid var(--line)}
+h1{font-size:18px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+h1 small{font-weight:400;color:var(--mut);font-size:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+input,select{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}
+input{flex:1 1 180px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:5px 11px;font:inherit;font-size:13px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.chip b{font-weight:600;margin-left:4px;opacity:.7}
+main{padding:10px 14px 40px;max-width:980px;margin:0 auto}
+.tabs{display:flex;gap:6px;margin:6px 0 10px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;overflow:hidden}
+.top{display:flex;gap:12px;padding:10px;cursor:pointer;align-items:center}
+.top:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+.poster{width:44px;height:64px;border-radius:6px;background:var(--fib);flex:none;object-fit:cover}
+.info{flex:1;min-width:0}
+.name{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta{color:var(--mut);font-size:13px;margin-top:2px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.b{font-size:12px;font-weight:600;border-radius:6px;padding:2px 7px;white-space:nowrap}
+.b.emision{color:var(--em);background:var(--emb)}.b.renovada{color:var(--re);background:var(--reb)}
+.b.sin_confirmar{color:var(--sc);background:var(--scb)}.b.finalizada{color:var(--fi);background:var(--fib)}
+.b.cancelada{color:var(--ca);background:var(--cab)}.b.sin_match{color:var(--nm);background:var(--nmb)}
+.b.falta{color:var(--ca);background:var(--cab)}.b.ok{color:var(--em);background:var(--emb)}.b.rev{color:var(--sc);background:var(--scb)}
+.detail{display:none;border-top:1px solid var(--line);padding:10px 12px 12px;font-size:14px}
+.item.open .detail{display:block}
+.seasons{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 10px}
+.s{min-width:34px;text-align:center;padding:3px 6px;border-radius:7px;font-size:12px;font-weight:600;border:1px solid var(--line)}
+.s.have{background:var(--emb);color:var(--em);border-color:transparent}
+.s.miss{background:var(--cab);color:var(--ca);border-color:transparent}
+.s.part{background:var(--scb);color:var(--sc);border-color:transparent}
+.s.next{border-style:dashed;color:var(--re)}
+.s.none{color:var(--mut)}
+.legend{font-size:12px;color:var(--mut)}
+a{color:var(--acc)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:6px 0}
+.kv dt{color:var(--mut)}.kv dd{margin:0;overflow-wrap:anywhere}
+button.copy{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:8px;padding:4px 8px;cursor:pointer}
+.empty,.err{padding:30px 10px;text-align:center;color:var(--mut)}
+footer{color:var(--mut);font-size:12px;text-align:center;padding:10px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Series del grupo <small id="gen"></small></h1>
+  <div class="row">
+    <input id="q" type="search" placeholder="Buscar serie…" autocomplete="off" aria-label="Buscar">
+    <select id="sort" aria-label="Ordenar">
+      <option value="name">Nombre</option>
+      <option value="next">Próximo estreno</option>
+      <option value="act">Última actividad</option>
+      <option value="size">Tamaño</option>
+      <option value="seasons">Nº temporadas</option>
+    </select>
+  </div>
+  <div class="chips" id="chips"></div>
+</header>
+<main>
+  <div class="tabs">
+    <button class="chip" id="tabS" aria-pressed="true">Series</button>
+    <button class="chip" id="tabO" aria-pressed="false">Películas y sagas</button>
+  </div>
+  <div id="list"></div>
+</main>
+<footer id="foot"></footer>
+
+<script>
+const ESTADOS = {emision:"En emisión", renovada:"Renovada", sin_confirmar:"Sin confirmar",
+                 finalizada:"Finalizada", cancelada:"Cancelada", sin_match:"Sin ficha TMDB"};
+const $ = s => document.querySelector(s);
+let DATA = null, filter = "todas", tab = "series";
+
+function el(tag, cls, text){const e=document.createElement(tag); if(cls)e.className=cls; if(text!=null)e.textContent=text; return e}
+function range(a){ if(!a.length) return "—"; const s=[...a].sort((x,y)=>x-y), out=[]; let st=s[0],pv=s[0];
+  for(let i=1;i<=s.length;i++){ if(s[i]!==pv+1){ out.push(st===pv?`T${st}`:`T${st}–${pv}`); st=s[i]; } pv=s[i]; } return out.join(", ") }
+function fmtDate(d){ if(!d) return ""; const [y,m,dd]=d.split("-"); return `${dd}/${m}/${y}` }
+function maxSeason(s){ return Math.max(s.tmdb_seasons||0, ...(s.group_seasons||[0]), 0) }
+
+function matches(s){
+  const q = $("#q").value.trim().toLowerCase();
+  if(q && !(s.title+" "+(s.tmdb_name||"")+" "+(s.original_name||"")).toLowerCase().includes(q)) return false;
+  if(filter==="todas") return true;
+  if(filter==="faltan") return s.missing.length>0;
+  if(filter==="revisar") return s.match==="revisar";
+  return s.estado===filter;
+}
+function sortFn(){
+  const k=$("#sort").value, n=(a,b)=>a.title.localeCompare(b.title,"es");
+  return {
+    name:n,
+    next:(a,b)=>((a.next_air||"9999")>(b.next_air||"9999")?1:(a.next_air||"9999")<(b.next_air||"9999")?-1:n(a,b)),
+    act:(a,b)=>(b.last_activity||"").localeCompare(a.last_activity||"")||n(a,b),
+    size:(a,b)=>(b.size_gb||0)-(a.size_gb||0),
+    seasons:(a,b)=>(b.group_seasons.length-a.group_seasons.length)||n(a,b)
+  }[k];
+}
+
+function seasonGrid(s){
+  const box=el("div","seasons"), have=new Set(s.group_seasons), miss=new Set(s.missing),
+        part=new Map((s.partial||[]).map(p=>[p.season,p]));
+  const total=maxSeason(s), aired=s.tmdb_aired_seasons||0;
+  for(let n=1;n<=total;n++){
+    let cls="s", txt=`T${n}`, tip="";
+    if(have.has(n)){ cls+=part.has(n)?" part":" have"; if(part.has(n)){const p=part.get(n); tip=`${p.have}/${p.of} episodios`; txt+=` ${p.have}/${p.of}`} else tip="En el grupo" }
+    else if(miss.has(n)){ cls+=" miss"; tip="Emitida en TMDB y no está en el grupo" }
+    else if(n>aired && s.tmdb_id){ cls+=" next"; tip="Aún sin emitir" }
+    else { cls+=" none"; tip="No está" }
+    const c=el("span",cls,txt); c.title=tip; box.append(c);
+  }
+  return box;
+}
+
+function card(s){
+  const it=el("div","item"), top=el("div","top"); top.tabIndex=0; top.setAttribute("role","button");
+  const img=el("img","poster"); img.alt=""; img.loading="lazy";
+  if(s.poster) img.src="https://image.tmdb.org/t/p/w92"+s.poster; else img.removeAttribute("src");
+  const info=el("div","info"); info.append(el("div","name",s.title));
+  const g=s.group_seasons.length;
+  let meta=`Grupo: ${range(s.group_seasons)}`+(g?` (${g})`:"");
+  if(s.tmdb_id) meta+=` · TMDB: ${s.tmdb_seasons||"?"} temp.`;
+  info.append(el("div","meta",meta));
+  const bd=el("div","badges");
+  bd.append(el("span","b "+s.estado, ESTADOS[s.estado]||s.estado));
+  if(s.tmdb_id){
+    if(s.missing.length) bd.append(el("span","b falta","Faltan "+range(s.missing)));
+    else if(s.estado!=="sin_match" && s.order!=="tvdb") bd.append(el("span","b ok","Al día"));
+  }
+  if(s.order==="tvdb") bd.append(el("span","b sin_match","Orden TVDB"));
+  if(s.next_air) bd.append(el("span","b renovada","Próx. "+fmtDate(s.next_air)));
+  if(s.match==="revisar") bd.append(el("span","b rev","Revisar ficha"));
+  info.append(bd);
+  top.append(img,info);
+
+  const dt=el("div","detail");
+  if(s.tmdb_id){
+    dt.append(seasonGrid(s));
+    if(s.order==="tvdb") dt.append(el("div","legend","Esta serie está ordenada por TVDB: el estado viene de TMDB, pero las temporadas no se comparan porque la numeración puede diferir. Compruébalo en el enlace de TVDB."));
+    dt.append(el("div","legend","Verde: en el grupo · Rojo: emitida y falta · Ámbar: episodios incompletos · Punteado: aún sin emitir"));
+    const kv=el("dl","kv");
+    const add=(k,v)=>{ if(v==null||v==="") return; kv.append(el("dt",null,k), el("dd",null,String(v))) };
+    add("Ficha TMDB", `${s.tmdb_name||""}${s.original_name&&s.original_name!==s.tmdb_name?" ("+s.original_name+")":""}`);
+    add("Estado TMDB", s.tmdb_status); add("Cadena", s.network);
+    add("Primera emisión", fmtDate(s.first_air)); add("Último episodio", fmtDate(s.last_air));
+    if(s.next_ep) add("Próximo episodio", `T${s.next_ep.season}E${s.next_ep.episode} · ${fmtDate(s.next_air)}`);
+    add("Última actividad en el grupo", fmtDate(s.last_activity));
+    add("Archivos", `${s.files} (${(s.size_gb||0).toFixed(1)} GB)`);
+    dt.append(kv);
+    const links=el("div","row");
+    const a1=el("a",null,"Abrir en TMDB"); a1.href=`https://www.themoviedb.org/tv/${s.tmdb_id}`; a1.target="_blank"; a1.rel="noopener";
+    links.append(a1);
+    if(s.tvdb_id){ const a2=el("a",null,"Abrir en TVDB"); a2.href=`https://thetvdb.com/?tab=series&id=${s.tvdb_id}`; a2.target="_blank"; a2.rel="noopener"; links.append(a2) }
+    const cp=el("button","copy","¿Ficha equivocada? Copiar override");
+    cp.onclick=async e=>{ e.stopPropagation(); const t=`"${s.topic_id}": {"tmdb_id": PON_AQUI_EL_ID}`;
+      try{ await navigator.clipboard.writeText(t); cp.textContent="Copiado" }catch{ cp.textContent=t } };
+    links.append(cp); dt.append(links);
+  } else {
+    dt.append(el("div","meta","No se encontró en TMDB. Añade en overrides.json:  \""+s.topic_id+"\": {\"tmdb_id\": 12345}"));
+  }
+  const toggle=()=>it.classList.toggle("open");
+  top.onclick=toggle; top.onkeydown=e=>{ if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()} };
+  it.append(top,dt); return it;
+}
+
+function renderChips(){
+  const S=DATA.series, count=f=>S.filter(s=>f(s)).length, box=$("#chips"); box.replaceChildren();
+  const defs=[["todas","Todas",S.length],
+    ...Object.keys(ESTADOS).map(k=>[k,ESTADOS[k],count(s=>s.estado===k)]),
+    ["faltan","Faltan temporadas",count(s=>s.missing.length>0)],
+    ["revisar","Revisar ficha",count(s=>s.match==="revisar")]];
+  for(const [k,l,n] of defs){ if(!n&&k!=="todas") continue;
+    const b=el("button","chip",l); b.append(el("b",null,String(n))); b.setAttribute("aria-pressed",String(filter===k));
+    b.onclick=()=>{filter=k; render()}; box.append(b) }
+}
+
+function render(){
+  $("#tabS").setAttribute("aria-pressed",String(tab==="series")); $("#tabO").setAttribute("aria-pressed",String(tab==="otros"));
+  const list=$("#list"); list.replaceChildren();
+  $("#chips").style.display = tab==="series"?"flex":"none";
+  if(tab==="series"){
+    renderChips();
+    const rows=DATA.series.filter(matches).sort(sortFn());
+    if(!rows.length) list.append(el("div","empty","Nada coincide con el filtro."));
+    for(const s of rows) list.append(card(s));
+  } else {
+    const q=$("#q").value.trim().toLowerCase();
+    const rows=DATA.others.filter(o=>!q||o.title.toLowerCase().includes(q)).sort((a,b)=>a.title.localeCompare(b.title,"es"));
+    for(const o of rows){ const it=el("div","item"), t=el("div","top"), i=el("div","info");
+      i.append(el("div","name",o.title), el("div","meta",`${o.files} archivos · ${(o.size_gb||0).toFixed(1)} GB · actividad ${fmtDate(o.last_activity)}`));
+      t.append(i); it.append(t); list.append(it) }
+    if(!rows.length) list.append(el("div","empty","Nada coincide."));
+  }
+}
+
+fetch("catalog.json",{cache:"no-cache"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json() }).then(d=>{
+  DATA=d;
+  $("#gen").textContent="TMDB: "+new Date(d.generated_at).toLocaleDateString("es-ES",{day:"numeric",month:"short"});
+  $("#foot").textContent=`${d.series.length} series · ${d.others.length} películas/sagas · datos del grupo: ${fmtDate((d.group_parsed_at||"").slice(0,10))}`;
+  $("#q").oninput=render; $("#sort").onchange=render;
+  $("#tabS").onclick=()=>{tab="series";render()}; $("#tabO").onclick=()=>{tab="otros";render()};
+  render();
+}).catch(e=>{ $("#list").replaceChildren(el("div","err","No se pudo cargar catalog.json ("+e.message+")")) });
+</script>
+</body>
+</html>

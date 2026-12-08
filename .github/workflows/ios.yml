@@ -1,0 +1,50 @@
+name: Compilar iOS (IPA sin firmar)
+
+on:
+  workflow_dispatch:
+  push:
+    paths: ["ios/**", "data/group.json", ".github/workflows/ios.yml"]
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Actualizar la copia del grupo que lleva la app
+        run: cp data/group.json ios/SeriesGrupo/Seed/group.json
+
+      - name: Instalar XcodeGen
+        run: brew install xcodegen
+
+      - name: Generar el proyecto
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Compilar (sin firma)
+        working-directory: ios
+        run: |
+          set -eo pipefail
+          xcodebuild -project SeriesGrupo.xcodeproj -scheme SeriesGrupo \
+            -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            2>&1 | tee build.log | tail -60
+
+      - name: Empaquetar IPA
+        working-directory: ios
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/SeriesGrupo.app Payload/
+          zip -qry SeriesGrupo.ipa Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SeriesGrupo-ipa
+          path: ios/SeriesGrupo.ipa
+
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: build-log
+          path: ios/build.log

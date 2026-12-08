@@ -1,0 +1,24 @@
+{
+ "_ayuda": "Claves = id de tema de Telegram. kind: serie|pelicula (corrige la clasificación; con serie sin temporadas detectadas usa assume_seasons). tmdb_id: fuerza la ficha de TMDB cuando la búsqueda automática se equivoca. ignore: true oculta el tema.",
+ "6029": {
+  "kind": "serie",
+  "assume_seasons": [
+   1
+  ]
+ },
+ "12702": {
+  "kind": "serie",
+  "assume_seasons": [
+   1
+  ]
+ },
+ "1644": {
+  "kind": "pelicula"
+ },
+ "5797": {
+  "kind": "pelicula"
+ },
+ "4574": {
+  "kind": "pelicula"
+ }
+}

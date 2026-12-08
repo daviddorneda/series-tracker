@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+result.json
+ios/SeriesGrupo.xcodeproj/
+ios/build/
+ios/build.log
+ios/Payload/
+ios/*.ipa
