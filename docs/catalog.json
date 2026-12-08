@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T18:19:59+00:00",
- "group_parsed_at": "2026-12-08T18:19:09+00:00",
+ "generated_at": "2026-12-08T19:10:38+00:00",
+ "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
    "order": "tmdb",
@@ -2417,7 +2417,7 @@
   {
    "order": "tmdb",
    "topic_id": 6376,
-   "title": "El Coche Fantastico (1982)",
+   "title": "El Coche Fantástico (1982)",
    "tmdb_id": 2384,
    "tvdb_id": 77216,
    "tmdb_name": "El coche fantástico",
@@ -2441,7 +2441,7 @@
    ],
    "group_seasons_detail": {
     "1": {
-     "packed": 37,
+     "packed": 0,
      "episodes": 22,
      "tmdb_eps": 21
     },
@@ -2463,8 +2463,44 @@
    },
    "missing": [],
    "partial": [],
-   "size_gb": 199.83,
-   "files": 131,
+   "size_gb": 118.04,
+   "files": 90,
+   "last_activity": "2023-08-11",
+   "unrecognized": []
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1006376,
+   "title": "El Coche Fantástico (2008)",
+   "tmdb_id": 15655,
+   "tvdb_id": 81318,
+   "tmdb_name": "El coche fantástico",
+   "original_name": "Knight Rider",
+   "match": "exacta",
+   "poster": "/e93H0P6GYoDUhHR5uCdmfLDAvKt.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "NBC",
+   "first_air": "2008-09-24",
+   "last_air": "2009-03-04",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 37,
+     "episodes": 0,
+     "tmdb_eps": 17
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 81.79,
+   "files": 41,
    "last_activity": "2023-08-14",
    "unrecognized": []
   },
@@ -5374,12 +5410,12 @@
    ],
    "group_seasons_detail": {
     "1": {
-     "packed": 52,
+     "packed": 30,
      "episodes": 0,
      "tmdb_eps": 22
     },
     "2": {
-     "packed": 51,
+     "packed": 32,
      "episodes": 0,
      "tmdb_eps": 23
     },
@@ -5468,15 +5504,93 @@
     19
    ],
    "partial": [],
-   "size_gb": 950.45,
-   "files": 476,
+   "size_gb": 837.92,
+   "files": 420,
    "last_activity": "2025-12-13",
+   "unrecognized": []
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1013738,
+   "title": "Mentes Criminales: Conducta sospechosa (2011)",
+   "tmdb_id": 32200,
+   "tvdb_id": 168151,
+   "tmdb_name": "Mentes criminales: Conducta sospechosa",
+   "original_name": "Criminal Minds: Suspect Behavior",
+   "match": "exacta",
+   "poster": "/fifOg15YZum0KK07UKyg1gLYXRp.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2011-02-16",
+   "last_air": "2011-05-25",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 0,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 30.29,
+   "files": 15,
+   "last_activity": "2024-04-10",
    "unrecognized": [
     {
      "key": "Mentes Criminales (2011) [1080p DSNP]",
      "count": 15
     }
    ]
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 2013738,
+   "title": "Mentes Criminales: Sin fronteras (2015)",
+   "tmdb_id": 64481,
+   "tvdb_id": 296654,
+   "tmdb_name": "Mentes criminales: Sin fronteras",
+   "original_name": "Criminal Minds: Beyond Borders",
+   "match": "exacta",
+   "poster": "/zj6mKGRAl2FZ8XzYhdawoaaziqn.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "CBS",
+   "first_air": "2016-03-16",
+   "last_air": "2017-05-17",
+   "tmdb_seasons": 2,
+   "tmdb_aired_seasons": 2,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 22,
+     "episodes": 0,
+     "tmdb_eps": 13
+    },
+    "2": {
+     "packed": 19,
+     "episodes": 0,
+     "tmdb_eps": 13
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 82.25,
+   "files": 41,
+   "last_activity": "2024-04-11",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -5612,32 +5726,75 @@
    ],
    "group_seasons_detail": {
     "1": {
-     "packed": 31,
+     "packed": 21,
      "episodes": 0,
      "tmdb_eps": 10
     },
     "2": {
-     "packed": 36,
+     "packed": 26,
      "episodes": 0,
      "tmdb_eps": 10
     },
     "3": {
-     "packed": 25,
+     "packed": 14,
      "episodes": 0,
      "tmdb_eps": 10
     }
    },
    "missing": [],
    "partial": [],
-   "size_gb": 181.34,
-   "files": 95,
-   "last_activity": "2023-11-12",
-   "unrecognized": [
-    {
-     "key": "sticker.webp",
-     "count": 3
+   "size_gb": 119.67,
+   "files": 64,
+   "last_activity": "2023-08-18",
+   "unrecognized": []
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1006548,
+   "title": "Narcos México",
+   "tmdb_id": 80968,
+   "tvdb_id": 353232,
+   "tmdb_name": "Narcos: México",
+   "original_name": "Narcos: Mexico",
+   "match": "exacta",
+   "poster": "/yCid4sQkaVzfa2y4yQWs5E0TES9.jpg",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
+   "network": "Netflix",
+   "first_air": "2018-11-16",
+   "last_air": "2021-11-05",
+   "tmdb_seasons": 3,
+   "tmdb_aired_seasons": 3,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1,
+    2,
+    3
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "2": {
+     "packed": 10,
+     "episodes": 0,
+     "tmdb_eps": 10
+    },
+    "3": {
+     "packed": 11,
+     "episodes": 0,
+     "tmdb_eps": 10
     }
-   ]
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 61.67,
+   "files": 31,
+   "last_activity": "2023-11-12",
+   "unrecognized": []
   },
   {
    "order": "tmdb",
@@ -8093,7 +8250,7 @@
    "group_seasons_detail": {
     "1": {
      "packed": 6,
-     "episodes": 8,
+     "episodes": 0,
      "tmdb_eps": 22
     },
     "2": {
@@ -8144,8 +8301,44 @@
    },
    "missing": [],
    "partial": [],
-   "size_gb": 156.42,
-   "files": 87,
+   "size_gb": 150.1,
+   "files": 79,
+   "last_activity": "2024-04-19",
+   "unrecognized": []
+  },
+  {
+   "order": "tmdb",
+   "topic_id": 1001495,
+   "title": "The Blacklist: Redemption",
+   "tmdb_id": 68018,
+   "tvdb_id": 311903,
+   "tmdb_name": "The Blacklist: Redemption",
+   "original_name": "The Blacklist: Redemption",
+   "match": "exacta",
+   "poster": "/cEyPdB8KFolsfhXJYZHI9fIV86H.jpg",
+   "estado": "cancelada",
+   "tmdb_status": "Canceled",
+   "network": "NBC",
+   "first_air": "2017-02-23",
+   "last_air": "2017-04-13",
+   "tmdb_seasons": 1,
+   "tmdb_aired_seasons": 1,
+   "next_air": null,
+   "next_ep": null,
+   "group_seasons": [
+    1
+   ],
+   "group_seasons_detail": {
+    "1": {
+     "packed": 0,
+     "episodes": 8,
+     "tmdb_eps": 8
+    }
+   },
+   "missing": [],
+   "partial": [],
+   "size_gb": 6.32,
+   "files": 8,
    "last_activity": "2025-12-11",
    "unrecognized": []
   },
