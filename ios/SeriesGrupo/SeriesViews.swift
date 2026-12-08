@@ -283,9 +283,16 @@ struct SeasonGrid: View {
 
     var body: some View {
         let total = max(entry.details?.numberOfSeasons ?? 0, entry.groupSeasons.max() ?? 0, 1)
-        LazyVGrid(columns: [GridItem(.adaptive(minimum: 58), spacing: 6)], spacing: 6) {
-            ForEach(1...total, id: \.self) { n in
-                cell(n)
+        VStack(alignment: .leading, spacing: 8) {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 58), spacing: 6)], spacing: 6) {
+                ForEach(1...total, id: \.self) { n in
+                    cell(n)
+                }
+            }
+            ForEach(entry.missingEps.keys.sorted(), id: \.self) { n in
+                Text("T\(n): faltan " + (entry.missingEps[n] ?? []).map { "E\($0)" }.joined(separator: ", "))
+                    .font(.footnote)
+                    .foregroundStyle(.orange)
             }
         }
         .padding(.vertical, 4)
@@ -296,11 +303,14 @@ struct SeasonGrid: View {
         let have = entry.groupSeasons.contains(n)
         let have_eps = entry.group.seasons[String(n)]?.episodes.count ?? 0
         let tm = entry.details?.seasons?.first(where: { $0.seasonNumber == n })?.episodeCount
-        let partial = have && have_eps > 0 && (tm ?? 0) > have_eps && n < entry.airedSeasons
+        let missEps = entry.missingEps[n] ?? []
+        let partial = !missEps.isEmpty || (have && have_eps > 0 && (tm ?? 0) > have_eps && n < entry.airedSeasons
+                                           && entry.missingEps.isEmpty)
         let future = !have && n > entry.airedSeasons && entry.details != nil
         let missing = entry.missing.contains(n)
         let color: Color = partial ? .orange : have ? .green : missing ? .red : future ? .blue : .gray
-        let label = partial ? "T\(n) \(have_eps)/\(tm ?? 0)" : "T\(n)"
+        let label = !missEps.isEmpty ? "T\(n) \(have_eps)/\(have_eps + missEps.count)"
+            : partial ? "T\(n) \(have_eps)/\(tm ?? 0)" : "T\(n)"
 
         Text(label)
             .font(.caption.weight(.semibold))

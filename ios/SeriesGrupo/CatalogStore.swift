@@ -4,6 +4,7 @@ struct DiskCache: Codable {
     var matches: [Int: Match] = [:]        // tema de Telegram -> ficha TMDB
     var details: [Int: TVDetails] = [:]    // id TMDB -> ficha
     var syncedAt: Date?
+    var seasonEps: [String: [Int]]?        // "idTMDB-temporada" -> episodios ya emitidos
     var pending: [Int: Int]?               // fichas corregidas aún sin subir a GitHub (tema -> id TMDB)
 }
 
@@ -12,6 +13,7 @@ struct ResolveResult {
     var match: Match?
     var details: TVDetails?
     var failed: Bool
+    var eps: [String: [Int]] = [:]
 }
 
 @MainActor
@@ -94,7 +96,7 @@ final class CatalogStore: ObservableObject {
         if let data = try? enc.encode(cache) { try? data.write(to: cacheURL, options: .atomic) }
     }
 
-    private static func today() -> String {
+    nonisolated private static func today() -> String {
         let f = DateFormatter()
         f.locale = Locale(identifier: "en_US_POSIX")
         f.dateFormat = "yyyy-MM-dd"
@@ -107,7 +109,8 @@ final class CatalogStore: ObservableObject {
         entries = group.series.map { s in
             let m = cache.matches[s.topicId]
             let d = m.flatMap { cache.details[$0.tmdbId] }
-            return SeriesEntry(group: s, match: m, details: d, synced: synced, today: today)
+            return SeriesEntry(group: s, match: m, details: d, synced: synced, today: today,
+                               seasonEps: cache.seasonEps ?? [:])
         }.sorted { $0.title.localizedCaseInsensitiveCompare($1.title) == .orderedAscending }
         others = group.others.sorted { $0.title.localizedCaseInsensitiveCompare($1.title) == .orderedAscending }
         syncedAt = cache.syncedAt
@@ -197,6 +200,11 @@ final class CatalogStore: ObservableObject {
                 if r.failed { failures += 1 }
                 if let m = r.match { cache.matches[r.topicId] = m }
                 if let m = r.match, let d = r.details { cache.details[m.tmdbId] = d }
+                if !r.eps.isEmpty {
+                    var all = cache.seasonEps ?? [:]
+                    for (k, v) in r.eps { all[k] = v }
+                    cache.seasonEps = all
+                }
                 done += 1
             }
         }
@@ -214,7 +222,19 @@ final class CatalogStore: ObservableObject {
             if match == nil { match = try await client.findShow(names: s.searchNames, year: s.yearHint) }
             guard let m = match else { return ResolveResult(topicId: s.topicId, match: nil, details: nil, failed: false) }
             let d = try await client.details(id: m.tmdbId)
-            return ResolveResult(topicId: s.topicId, match: m, details: d, failed: d == nil)
+            var eps: [String: [Int]] = [:]
+            if let d = d, s.order != "tvdb" {
+                let today = Self.today()
+                for (key, info) in s.seasons {
+                    guard let n = Int(key), n > 0, info.packed == 0, !info.episodes.isEmpty else { continue }
+                    let total = d.seasons?.first(where: { $0.seasonNumber == n })?.episodeCount ?? 0
+                    guard Set(info.episodes).count < total else { continue }
+                    if let list = await client.airedEpisodes(id: d.id, season: n, today: today) {
+                        eps["\(d.id)-\(n)"] = list
+                    }
+                }
+            }
+            return ResolveResult(topicId: s.topicId, match: m, details: d, failed: d == nil, eps: eps)
         } catch {
             return ResolveResult(topicId: s.topicId, match: known, details: nil, failed: true)
         }

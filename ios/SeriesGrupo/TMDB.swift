@@ -60,6 +60,16 @@ struct TMDBClient {
         return try decoder().decode(TVDetails.self, from: data)
     }
 
+    /// Episodios ya emitidos de una temporada (según TMDB). nil si no se pudo consultar.
+    func airedEpisodes(id: Int, season: Int, today: String) async -> [Int]? {
+        guard let data = try? await request("/tv/\(id)/season/\(season)", ["language": "es-ES"]),
+              let s = try? decoder().decode(SeasonDetail.self, from: data) else { return nil }
+        return (s.episodes ?? [])
+            .filter { ($0.airDate ?? "") != "" && ($0.airDate ?? "") <= today }
+            .map { $0.episodeNumber }
+            .sorted()
+    }
+
     /// Busca la serie por sus nombres posibles (igual que tmdb_sync.py).
     func findShow(names: [String], year: Int?) async throws -> Match? {
         let years: [Int?] = year != nil ? [year, nil] : [nil]

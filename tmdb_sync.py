@@ -100,6 +100,15 @@ def derive_status(d, today):
     return "sin_confirmar"
 
 
+def aired_episodes(show_id, season, today):
+    """Números de episodio ya emitidos de una temporada según TMDB, o None si no se pudo consultar."""
+    s = tmdb_get(f"/tv/{show_id}/season/{season}", language=LANG)
+    if not s:
+        return None
+    return sorted(e["episode_number"] for e in s.get("episodes", [])
+                  if e.get("air_date") and e["air_date"] <= today)
+
+
 def build_entry(g, d, confianza, today):
     last = d.get("last_episode_to_air") or {}
     nxt = d.get("next_episode_to_air") or None
@@ -108,11 +117,23 @@ def build_entry(g, d, confianza, today):
     group = {int(k): v for k, v in g["seasons"].items() if int(k) > 0}
     missing = [n for n in range(1, aired_max + 1) if n not in group]
     # temporadas cuyo nº de episodios sueltos es menor que el de TMDB (solo si ya emitida completa)
+    # Episodios sueltos: se comprueba cuáles faltan exactamente (solo los ya emitidos).
     partial = []
-    for n, v in group.items():
+    for n, v in sorted(group.items()):
         t = tm_seasons.get(n)
-        if v["episodes"] and t and n < aired_max and len(v["episodes"]) < t["episode_count"]:
-            partial.append({"season": n, "have": len(v["episodes"]), "of": t["episode_count"]})
+        if not (v["episodes"] and t) or v["packed"]:
+            continue                      # sin episodios sueltos, o hay pack: se da por completa
+        have = set(v["episodes"])
+        if len(have) >= t["episode_count"]:
+            continue
+        aired = aired_episodes(d["id"], n, today)
+        if aired is None:                 # sin datos por episodio: comparación por cantidad
+            if n < aired_max:
+                partial.append({"season": n, "have": len(have), "of": t["episode_count"], "missing_eps": []})
+            continue
+        miss = [e for e in aired if e not in have]
+        if miss:
+            partial.append({"season": n, "have": len(aired) - len(miss), "of": len(aired), "missing_eps": miss})
     # Coincidencia "exacta" pero el grupo tiene más temporadas de las que TMDB conoce: casi seguro otra serie
     gmax = max(group) if group else 0
     if confianza == "exacta" and gmax > max(d.get("number_of_seasons") or 0, aired_max):

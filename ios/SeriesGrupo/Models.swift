@@ -67,6 +67,15 @@ struct EpisodeRef: Codable {
     var airDate: String?
 }
 
+struct SeasonDetail: Decodable {
+    var episodes: [SeasonEpisode]?
+}
+
+struct SeasonEpisode: Decodable {
+    var episodeNumber: Int
+    var airDate: String?
+}
+
 struct Network: Codable { var name: String? }
 struct ExternalIDs: Codable { var tvdbId: Int? }
 
@@ -127,6 +136,8 @@ struct SeriesEntry: Identifiable {
     let groupSeasons: [Int]
     let airedSeasons: Int
     let missing: [Int]
+    /// Temporada -> episodios ya emitidos que no están en el grupo (solo temporadas con episodios sueltos)
+    let missingEps: [Int: [Int]]
 
     var id: Int { group.topicId }
     var title: String { group.title }
@@ -145,7 +156,8 @@ struct SeriesEntry: Identifiable {
         return URL(string: "https://image.tmdb.org/t/p/w185" + p)
     }
 
-    init(group: GroupSeries, match: Match?, details: TVDetails?, synced: Bool, today: String) {
+    init(group: GroupSeries, match: Match?, details: TVDetails?, synced: Bool, today: String,
+         seasonEps: [String: [Int]] = [:]) {
         self.group = group
         self.match = match
         self.details = details
@@ -158,10 +170,21 @@ struct SeriesEntry: Identifiable {
             self.airedSeasons = aired
             // Con orden TVDB la numeración puede diferir de TMDB: no se compara.
             self.missing = (aired > 0 && group.order != "tvdb") ? (1...aired).filter { !gs.contains($0) } : []
+            var me: [Int: [Int]] = [:]
+            if group.order != "tvdb" {
+                for n in gs {
+                    guard let info = group.seasons[String(n)], info.packed == 0, !info.episodes.isEmpty,
+                          let airedEps = seasonEps["\(d.id)-\(n)"] else { continue }
+                    let miss = airedEps.filter { !info.episodes.contains($0) }
+                    if !miss.isEmpty { me[n] = miss }
+                }
+            }
+            self.missingEps = me
         } else {
             self.estado = synced ? .sinFicha : .sinConsultar
             self.airedSeasons = 0
             self.missing = []
+            self.missingEps = [:]
         }
     }
 }

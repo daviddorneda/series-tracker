@@ -121,7 +121,7 @@ function seasonGrid(s){
   const total=maxSeason(s), aired=s.tmdb_aired_seasons||0;
   for(let n=1;n<=total;n++){
     let cls="s", txt=`T${n}`, tip="";
-    if(have.has(n)){ cls+=part.has(n)?" part":" have"; if(part.has(n)){const p=part.get(n); tip=`${p.have}/${p.of} episodios`; txt+=` ${p.have}/${p.of}`} else tip="En el grupo" }
+    if(have.has(n)){ cls+=part.has(n)?" part":" have"; if(part.has(n)){const p=part.get(n); tip=`${p.have}/${p.of} episodios`+(p.missing_eps&&p.missing_eps.length?` · faltan: ${p.missing_eps.map(e=>"E"+e).join(", ")}`:""); txt+=` ${p.have}/${p.of}`} else tip="En el grupo" }
     else if(miss.has(n)){ cls+=" miss"; tip="Emitida en TMDB y no está en el grupo" }
     else if(n>aired && s.tmdb_id){ cls+=" next"; tip="Aún sin emitir" }
     else { cls+=" none"; tip="No está" }
@@ -143,7 +143,9 @@ function card(s){
   bd.append(el("span","b "+s.estado, ESTADOS[s.estado]||s.estado));
   if(s.tmdb_id){
     if(s.missing.length) bd.append(el("span","b falta","Faltan "+range(s.missing)));
-    else if(s.estado!=="sin_match" && s.order!=="tvdb") bd.append(el("span","b ok","Al día"));
+    else if(s.estado!=="sin_match" && s.order!=="tvdb" && !(s.partial||[]).length) bd.append(el("span","b ok","Al día"));
+    const pe=(s.partial||[]).filter(p=>p.missing_eps&&p.missing_eps.length);
+    if(pe.length) bd.append(el("span","b falta","Faltan episodios: "+pe.map(p=>`T${p.season} ${p.missing_eps.map(e=>"E"+e).join(" ")}`).join(" · ")));
   }
   if(s.order==="tvdb") bd.append(el("span","b sin_match","Orden TVDB"));
   if(s.next_air) bd.append(el("span","b renovada","Próx. "+fmtDate(s.next_air)));

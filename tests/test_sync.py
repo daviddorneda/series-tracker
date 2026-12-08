@@ -30,6 +30,9 @@ def fake_get(path, **p):
         q = p["query"]
         if q.lower().startswith("zzz"): return {"results": []}
         return {"results": [{"id": abs(hash(q)) % 100000, "name": q, "original_name": q}]}
+    if "/season/" in path:       # T1 con los episodios 1-4 ya emitidos y el 5 futuro
+        return {"episodes": [{"episode_number": n, "air_date": "2020-01-0%d" % n} for n in range(1, 5)]
+                + [{"episode_number": 5, "air_date": "2999-01-01"}]}
     calls["tv"] += 1
     i = int(path.split("/")[-1])
     return show(i, f"Show{i}", "Returning Series", [(1,10),(2,10),(3,10)], ep(3,10,"2026-06-01"), None)
@@ -52,3 +55,10 @@ assert s["missing"] == [], s["missing"]           # el mock dice 3 temporadas em
 n = calls["search"]; sys.argv = sys.argv[:]; t.main()
 assert calls["search"] == n, "no debería buscar de nuevo"
 print("flujo completo OK:", len(cat["series"]), "series;", calls)
+
+# --- episodios sueltos: faltan exactamente los que no están y ya se emitieron
+g1 = {"topic_id": 1, "title": "X", "size_gb": 1, "file_count": 3, "last_activity": "2026-01-01",
+      "seasons": {"1": {"packed": 0, "episodes": [1, 3, 4]}, "2": {"packed": 1, "episodes": []}}}
+e = t.build_entry(g1, show(7, "X", "Returning Series", [(1, 10), (2, 10)], ep(2, 10, "2026-06-01")), "exacta", TODAY)
+assert e["partial"] == [{"season": 1, "have": 3, "of": 4, "missing_eps": [2]}], e["partial"]
+print("episodios sueltos OK")
