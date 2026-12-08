@@ -1,4 +1,6 @@
-# Series del grupo
+# Capítulo
+
+Seguimiento de las series de un grupo de Telegram con temas (antes "series-tracker").
 
 Web para ver, por cada tema del grupo de Telegram: nombre, temporadas que hay en el grupo,
 estado en TMDB (en emisión / renovada / finalizada / cancelada) y qué temporadas te faltan.
@@ -28,6 +30,12 @@ Cuando quieras refrescar lo que hay en el grupo (series nuevas, temporadas añad
 El push lanza el workflow y la web se actualiza sola. (No subas `result.json`, pesa varios MB.)
 
 ## Corregir fichas y clasificación
+
+**Desde la app (recomendado):** en el detalle de una serie, "La ficha es correcta" o "Elegir otra". Si en Ajustes → GitHub
+pones un token (fine-grained, solo este repo, permiso *Contents: Read and write*), la app guarda la ficha en
+`overrides.json` y la web se actualiza sola. Sin token, la corrección solo vive en el iPhone.
+
+**A mano:**
 
 La búsqueda en TMDB es automática. Las coincidencias dudosas salen con la etiqueta **Revisar ficha**.
 Para corregir una, abre `overrides.json` y añade el id del tema (el botón *Copiar override* de la web

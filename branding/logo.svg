@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141852"/>
+      <stop offset="1" stop-color="#6D4AFF"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4338E8"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- pila de temporadas -->
+  <g transform="translate(0 28)">
+    <rect x="304" y="196" width="416" height="300" rx="56" fill="#fff" fill-opacity=".32"/>
+    <rect x="258" y="262" width="508" height="340" rx="64" fill="#fff" fill-opacity=".58"/>
+    <rect x="212" y="334" width="600" height="420" rx="78" fill="#fff"/>
+    <path d="M458 462 L458 626 L600 544 Z" fill="url(#play)" stroke="url(#play)" stroke-width="30" stroke-linejoin="round"/>
+  </g>
+</svg>

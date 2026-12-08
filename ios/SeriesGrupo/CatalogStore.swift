@@ -4,6 +4,7 @@ struct DiskCache: Codable {
     var matches: [Int: Match] = [:]        // tema de Telegram -> ficha TMDB
     var details: [Int: TVDetails] = [:]    // id TMDB -> ficha
     var syncedAt: Date?
+    var pending: [Int: Int]?               // fichas corregidas aún sin subir a GitHub (tema -> id TMDB)
 }
 
 struct ResolveResult {
@@ -23,18 +24,25 @@ final class CatalogStore: ObservableObject {
     @Published private(set) var syncedAt: Date?
     @Published private(set) var groupDate: String?
     @Published private(set) var hasKey: Bool
+    @Published private(set) var hasGitHub: Bool
+    @Published private(set) var githubRepo: String
+    @Published var githubStatus: String?
     @Published var errorMessage: String?
 
     private var group = GroupFile(series: [], others: [])
     private var cache = DiskCache()
     private let cacheURL: URL
     private static let keyName = "tmdb_key"
+    private static let ghTokenName = "github_token"
+    private static let ghRepoName = "github_repo"
 
     init() {
         let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         cacheURL = dir.appendingPathComponent("cache.json")
         hasKey = !(UserDefaults.standard.string(forKey: Self.keyName) ?? "").isEmpty
+        hasGitHub = !(UserDefaults.standard.string(forKey: Self.ghTokenName) ?? "").isEmpty
+        githubRepo = UserDefaults.standard.string(forKey: Self.ghRepoName) ?? "daviddorneda/series-tracker"
         loadGroup()
         loadCache()
         rebuild()
@@ -92,6 +100,43 @@ final class CatalogStore: ObservableObject {
         hasKey = !key.isEmpty
     }
 
+    // MARK: GitHub (opcional)
+
+    func saveGitHub(token: String, repo: String) {
+        let t = token.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !t.isEmpty { UserDefaults.standard.set(t, forKey: Self.ghTokenName) }
+        let r = repo.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !r.isEmpty { UserDefaults.standard.set(r, forKey: Self.ghRepoName); githubRepo = r }
+        hasGitHub = !(UserDefaults.standard.string(forKey: Self.ghTokenName) ?? "").isEmpty
+    }
+
+    var pendingCount: Int { cache.pending?.count ?? 0 }
+
+    /// Sube a overrides.json las fichas pendientes. Si falla, quedan guardadas y se reintenta más tarde.
+    func flushPending() async {
+        guard hasGitHub, let items = cache.pending, !items.isEmpty,
+              let token = UserDefaults.standard.string(forKey: Self.ghTokenName) else { return }
+        do {
+            try await GitHubSync(token: token, repo: githubRepo).pushOverrides(items)
+            cache.pending = [:]
+            saveCache()
+            objectWillChange.send()
+            githubStatus = "Enviadas a GitHub: \(items.count). La web se actualizará en un par de minutos."
+        } catch {
+            githubStatus = "No se pudo enviar a GitHub (\(error.localizedDescription)). Se reintentará."
+        }
+    }
+
+    /// Envía todas las fichas que has elegido o confirmado a mano en este iPhone.
+    func pushAllManual() async {
+        var p = cache.pending ?? [:]
+        for (topic, m) in cache.matches where m.kind == "manual" { p[topic] = m.tmdbId }
+        cache.pending = p
+        saveCache()
+        if p.isEmpty { githubStatus = "No hay fichas elegidas a mano que enviar."; return }
+        await flushPending()
+    }
+
     // MARK: sincronización con TMDB
 
     func refreshIfStale() async {
@@ -137,6 +182,7 @@ final class CatalogStore: ObservableObject {
         saveCache()
         rebuild()
         isRefreshing = false
+        await flushPending()
     }
 
     nonisolated private static func resolve(_ s: GroupSeries, client: TMDBClient, known: Match?) async -> ResolveResult {
@@ -158,14 +204,24 @@ final class CatalogStore: ObservableObject {
         return (try? await TMDBClient(key: key).search(query: query, year: nil)) ?? []
     }
 
+    /// "La ficha es correcta": fija la ficha actual como confirmada.
+    func confirmMatch(topicId: Int) async {
+        guard let m = cache.matches[topicId] else { return }
+        await setOverride(topicId: topicId, tmdbId: m.tmdbId)
+    }
+
     func setOverride(topicId: Int, tmdbId: Int) async {
         guard hasKey else { return }
         let client = TMDBClient(key: key)
         if let d = try? await client.details(id: tmdbId) {
             cache.matches[topicId] = Match(tmdbId: tmdbId, kind: "manual")
             cache.details[tmdbId] = d
+            var p = cache.pending ?? [:]
+            p[topicId] = tmdbId
+            cache.pending = p
             saveCache()
             rebuild()
+            await flushPending()
         } else {
             errorMessage = "No se pudo cargar esa ficha."
         }

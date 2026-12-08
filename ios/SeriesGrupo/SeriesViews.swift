@@ -16,6 +16,10 @@ extension Estado {
     }
 }
 
+extension Color {
+    static let brand = Color(red: 0.357, green: 0.302, blue: 0.941)   // #5B4DF0, el del logo
+}
+
 struct Badge: View {
     let text: String
     let color: Color
@@ -257,6 +261,11 @@ struct SeriesDetailView: View {
                     }
                     if let tv = d.externalIds?.tvdbId, let url = URL(string: "https://thetvdb.com/?tab=series&id=\(tv)") {
                         Link("Abrir en TVDB", destination: url)
+                    }
+                }
+                if e.needsReview {
+                    Button("La ficha es correcta") {
+                        Task { await store.confirmMatch(topicId: e.id) }
                     }
                 }
                 NavigationLink("¿Ficha equivocada? Elegir otra") {

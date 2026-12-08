@@ -130,7 +130,14 @@ struct SeriesEntry: Identifiable {
 
     var id: Int { group.topicId }
     var title: String { group.title }
-    var needsReview: Bool { match?.kind == "revisar" }
+    var needsReview: Bool {
+        if match?.kind == "revisar" { return true }
+        // Coincidencia exacta pero el grupo tiene más temporadas de las que TMDB conoce: probable ficha equivocada
+        if match?.kind == "exacta", let n = details?.numberOfSeasons, (groupSeasons.max() ?? 0) > max(n, airedSeasons) {
+            return true
+        }
+        return false
+    }
     var isTVDB: Bool { group.order == "tvdb" }
     var nextAirDate: String? { details?.nextEpisodeToAir?.airDate }
     var posterURL: URL? {

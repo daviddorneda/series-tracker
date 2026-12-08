@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Series del grupo</title>
+<title>Capítulo</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#5B4DF0">
 <meta name="robots" content="noindex,nofollow">
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--tx:#14171a;--mut:#667;--line:#e3e6ea;--acc:#2a6df4;
@@ -16,6 +18,7 @@
 body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 header{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 14px 8px;border-bottom:1px solid var(--line)}
 h1{font-size:18px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.brand{display:flex;align-items:center;gap:8px}.brand img{border-radius:6px}
 h1 small{font-weight:400;color:var(--mut);font-size:12px}
 .row{display:flex;gap:8px;flex-wrap:wrap}
 input,select{font:inherit;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}
@@ -59,7 +62,7 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:10px}
 </head>
 <body>
 <header>
-  <h1>Series del grupo <small id="gen"></small></h1>
+  <h1><span class="brand"><img src="favicon.svg" alt="" width="26" height="26">Capítulo</span> <small id="gen"></small></h1>
   <div class="row">
     <input id="q" type="search" placeholder="Buscar serie…" autocomplete="off" aria-label="Buscar">
     <select id="sort" aria-label="Ordenar">

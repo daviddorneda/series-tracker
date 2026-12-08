@@ -113,6 +113,10 @@ def build_entry(g, d, confianza, today):
         t = tm_seasons.get(n)
         if v["episodes"] and t and n < aired_max and len(v["episodes"]) < t["episode_count"]:
             partial.append({"season": n, "have": len(v["episodes"]), "of": t["episode_count"]})
+    # Coincidencia "exacta" pero el grupo tiene más temporadas de las que TMDB conoce: casi seguro otra serie
+    gmax = max(group) if group else 0
+    if confianza == "exacta" and gmax > max(d.get("number_of_seasons") or 0, aired_max):
+        confianza = "revisar"
     order = g.get("order", "tmdb")
     if order == "tvdb":
         # La numeración de temporadas de TVDB puede no coincidir con la de TMDB: no se compara.

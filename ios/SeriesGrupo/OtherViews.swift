@@ -28,6 +28,8 @@ struct OthersView: View {
 struct SettingsView: View {
     @EnvironmentObject var store: CatalogStore
     @State private var key = ""
+    @State private var ghToken = ""
+    @State private var ghRepo = ""
 
     var body: some View {
         NavigationStack {
@@ -59,6 +61,31 @@ struct SettingsView: View {
                         .disabled(store.isRefreshing || !store.hasKey)
                 }
 
+                Section {
+                    SecureField(store.hasGitHub ? "Token guardado (escribe para cambiarlo)" : "Token de GitHub", text: $ghToken)
+                        .textInputAutocapitalization(.never)
+                        .autocorrectionDisabled()
+                    TextField("usuario/repositorio", text: $ghRepo)
+                        .textInputAutocapitalization(.never)
+                        .autocorrectionDisabled()
+                    Button("Guardar") {
+                        store.saveGitHub(token: ghToken, repo: ghRepo)
+                        ghToken = ""
+                    }
+                    Button("Enviar todas mis fichas elegidas") { Task { await store.pushAllManual() } }
+                        .disabled(!store.hasGitHub)
+                    if store.pendingCount > 0 {
+                        Text("Pendientes de enviar: \(store.pendingCount)").font(.footnote).foregroundStyle(.secondary)
+                    }
+                    if let m = store.githubStatus {
+                        Text(m).font(.footnote).foregroundStyle(.secondary)
+                    }
+                } header: {
+                    Text("GitHub (opcional)")
+                } footer: {
+                    Text("Con un token de acceso limitado a este repositorio (permiso Contents: lectura y escritura), las fichas que corrijas aquí se guardan también en overrides.json y la web las usa.")
+                }
+
                 Section("Datos del grupo") {
                     LabeledContent("Copia del export", value: fmtDate(store.groupDate) ?? "—")
                     Text("Esta versión usa una copia del export de Telegram incluida en la app. La lectura directa del grupo con tu cuenta llega en la siguiente tanda.")
@@ -66,6 +93,7 @@ struct SettingsView: View {
                 }
             }
             .navigationTitle("Ajustes")
+            .onAppear { if ghRepo.isEmpty { ghRepo = store.githubRepo } }
         }
     }
 }

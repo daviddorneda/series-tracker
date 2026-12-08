@@ -1,11 +1,13 @@
-# App iOS (SwiftUI)
+# Capítulo — app iOS (SwiftUI)
 
 Versión 0.1 (tanda 1): app nativa que muestra el mismo catálogo que la web, **sin servidor**.
 
 - Lleva incluida una copia de `data/group.json` (el export del grupo ya procesado).
 - Consulta TMDB directamente desde el iPhone con tu clave (se guarda en el propio iPhone) y cachea el resultado.
 - Se actualiza sola al abrirla (si han pasado más de 12 h) y al tirar de la lista hacia abajo.
-- Si una ficha de TMDB es incorrecta: detalle de la serie → "¿Ficha equivocada? Elegir otra".
+- Si una ficha de TMDB es incorrecta: detalle de la serie → "¿Ficha equivocada? Elegir otra". Si es correcta: "La ficha es correcta".
+- Opcional: con un token de GitHub en Ajustes, las fichas que confirmes o cambies se envían a `overrides.json` y la web las usa también.
+- Logo: `branding/logo.svg` (la pila de temporadas con el play). El icono 1024 se regenera desde ahí.
 
 ## Compilar e instalar
 
