@@ -226,7 +226,7 @@ final class CatalogStore: ObservableObject {
             if let d = d, s.order != "tvdb" {
                 let today = Self.today()
                 for (key, info) in s.seasons {
-                    guard let n = Int(key), n > 0, !info.episodes.isEmpty else { continue }
+                    guard let n = Int(key), n > 0, info.packed == 0, !info.episodes.isEmpty else { continue }
                     let total = d.seasons?.first(where: { $0.seasonNumber == n })?.episodeCount ?? 0
                     guard Set(info.episodes).count < total else { continue }
                     if let list = await client.airedEpisodes(id: d.id, season: n, today: today) {

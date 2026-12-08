@@ -173,10 +173,8 @@ struct SeriesEntry: Identifiable {
             var me: [Int: [Int]] = [:]
             if group.order != "tvdb" {
                 for n in gs {
-                    guard let info = group.seasons[String(n)], !info.episodes.isEmpty,
+                    guard let info = group.seasons[String(n)], info.packed == 0, !info.episodes.isEmpty,
                           let airedEps = seasonEps["\(d.id)-\(n)"] else { continue }
-                    // Pack + pocos episodios sueltos: el pack ya trae la temporada.
-                    if info.packed > 0 && info.episodes.count * 2 < airedEps.count { continue }
                     let miss = airedEps.filter { !info.episodes.contains($0) }
                     if !miss.isEmpty { me[n] = miss }
                 }

@@ -121,13 +121,11 @@ def build_entry(g, d, confianza, today):
     partial = []
     for n, v in sorted(group.items()):
         t = tm_seasons.get(n)
-        if not (v["episodes"] and t):
-            continue                      # solo pack (partes de RAR): se da por completa
+        if not (v["episodes"] and t) or v["packed"]:
+            continue                      # un pack es siempre la temporada completa: no se comprueba
         have = set(v["episodes"])
         if len(have) >= t["episode_count"]:
             continue
-        if v["packed"] and len(have) * 2 < t["episode_count"]:
-            continue                      # pack + algún episodio suelto: el pack ya trae la temporada
         aired = aired_episodes(d["id"], n, today)
         if aired is None:                 # sin datos por episodio: comparación por cantidad
             if n < aired_max:
@@ -135,8 +133,7 @@ def build_entry(g, d, confianza, today):
             continue
         miss = [e for e in aired if e not in have]
         if miss:
-            partial.append({"season": n, "have": len(aired) - len(miss), "of": len(aired), "missing_eps": miss,
-                            "pack": bool(v["packed"])})
+            partial.append({"season": n, "have": len(aired) - len(miss), "of": len(aired), "missing_eps": miss})
     # Coincidencia "exacta" pero el grupo tiene más temporadas de las que TMDB conoce: casi seguro otra serie
     gmax = max(group) if group else 0
     if confianza == "exacta" and gmax > max(d.get("number_of_seasons") or 0, aired_max):

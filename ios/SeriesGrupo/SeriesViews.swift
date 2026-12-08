@@ -290,8 +290,7 @@ struct SeasonGrid: View {
                 }
             }
             ForEach(entry.missingEps.keys.sorted(), id: \.self) { n in
-                Text("T\(n): faltan " + (entry.missingEps[n] ?? []).map { "E\($0)" }.joined(separator: ", ")
-                     + ((entry.group.seasons[String(n)]?.packed ?? 0) > 0 ? " (hay también pack: pueden estar dentro)" : ""))
+                Text("T\(n): faltan " + (entry.missingEps[n] ?? []).map { "E\($0)" }.joined(separator: ", "))
                     .font(.footnote)
                     .foregroundStyle(.orange)
             }
