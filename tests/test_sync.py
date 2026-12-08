@@ -60,5 +60,5 @@ print("flujo completo OK:", len(cat["series"]), "series;", calls)
 g1 = {"topic_id": 1, "title": "X", "size_gb": 1, "file_count": 3, "last_activity": "2026-01-01",
       "seasons": {"1": {"packed": 0, "episodes": [1, 3, 4]}, "2": {"packed": 1, "episodes": []}}}
 e = t.build_entry(g1, show(7, "X", "Returning Series", [(1, 10), (2, 10)], ep(2, 10, "2026-06-01")), "exacta", TODAY)
-assert e["partial"] == [{"season": 1, "have": 3, "of": 4, "missing_eps": [2]}], e["partial"]
+assert e["partial"] == [{"season": 1, "have": 3, "of": 4, "missing_eps": [2], "pack": False}], e["partial"]
 print("episodios sueltos OK")

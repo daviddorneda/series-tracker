@@ -121,7 +121,7 @@ function seasonGrid(s){
   const total=maxSeason(s), aired=s.tmdb_aired_seasons||0;
   for(let n=1;n<=total;n++){
     let cls="s", txt=`T${n}`, tip="";
-    if(have.has(n)){ cls+=part.has(n)?" part":" have"; if(part.has(n)){const p=part.get(n); tip=`${p.have}/${p.of} episodios`+(p.missing_eps&&p.missing_eps.length?` · faltan: ${p.missing_eps.map(e=>"E"+e).join(", ")}`:""); txt+=` ${p.have}/${p.of}`} else tip="En el grupo" }
+    if(have.has(n)){ cls+=part.has(n)?" part":" have"; if(part.has(n)){const p=part.get(n); tip=`${p.have}/${p.of} episodios`+(p.pack?" (hay también partes de pack: pueden estar dentro)":"")+(p.missing_eps&&p.missing_eps.length?` · faltan: ${p.missing_eps.map(e=>"E"+e).join(", ")}`:""); txt+=` ${p.have}/${p.of}`} else tip="En el grupo" }
     else if(miss.has(n)){ cls+=" miss"; tip="Emitida en TMDB y no está en el grupo" }
     else if(n>aired && s.tmdb_id){ cls+=" next"; tip="Aún sin emitir" }
     else { cls+=" none"; tip="No está" }
