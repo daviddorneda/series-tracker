@@ -1,72 +1,148 @@
 {
-  "_ayuda" : "Claves = id de tema de Telegram. kind: serie|pelicula (corrige la clasificación; con serie sin temporadas detectadas usa assume_seasons). tmdb_id: fuerza la ficha de TMDB cuando la búsqueda automática se equivoca. ignore: true oculta el tema.",
-  "202" : {
-    "tmdb_id" : 32798
+ "_ayuda": "Claves = id de tema de Telegram. kind: serie|pelicula (corrige la clasificación; con serie sin temporadas detectadas usa assume_seasons). tmdb_id: fuerza la ficha de TMDB cuando la búsqueda automática se equivoca. ignore: true oculta el tema. split: separa varias series que viven en un mismo tema (parent = nuevo nombre del tema; parts = series extra con title, match = expresión regular sobre el nombre del archivo, search = nombres para buscar en TMDB, year). Cada una recibe el id tema + 1.000.000 × n. files: aclara archivos sin reconocer por tema y nombre (sin .partNN.rar): {season, episode?} o {ignore: true}.",
+ "202": {
+  "tmdb_id": 32798
+ },
+ "561": {
+  "tmdb_id": 32726
+ },
+ "1644": {
+  "kind": "pelicula"
+ },
+ "4574": {
+  "kind": "pelicula"
+ },
+ "4630": {
+  "tmdb_id": 76949
+ },
+ "5506": {
+  "tmdb_id": 71790
+ },
+ "5797": {
+  "kind": "pelicula"
+ },
+ "6029": {
+  "assume_seasons": [
+   1
+  ],
+  "kind": "serie"
+ },
+ "6913": {
+  "tmdb_id": 34307
+ },
+ "7018": {
+  "tmdb_id": 4614
+ },
+ "10561": {
+  "tmdb_id": 1431
+ },
+ "10974": {
+  "tmdb_id": 201992
+ },
+ "12507": {
+  "tmdb_id": 124271
+ },
+ "12702": {
+  "assume_seasons": [
+   1
+  ],
+  "kind": "serie"
+ },
+ "13528": {
+  "tmdb_id": 66661
+ },
+ "16089": {
+  "tmdb_id": 250670
+ },
+ "17463": {
+  "tmdb_id": 95825
+ },
+ "17498": {
+  "tmdb_id": 202282
+ },
+ "17541": {
+  "tmdb_id": 270462
+ },
+ "20441": {
+  "tmdb_id": 130523
+ },
+ "21297": {
+  "tmdb_id": 62126
+ },
+ "split": {
+  "6548": {
+   "parent": "Narcos",
+   "parts": [
+    {
+     "title": "Narcos México",
+     "match": "Narcos M[eé]xico",
+     "search": [
+      "Narcos: México",
+      "Narcos México"
+     ]
+    }
+   ]
   },
-  "561" : {
-    "tmdb_id" : 32726
+  "1495": {
+   "parts": [
+    {
+     "title": "The Blacklist: Redemption",
+     "match": "Redemption",
+     "search": [
+      "The Blacklist: Redemption",
+      "The Blacklist Redemption"
+     ]
+    }
+   ]
   },
-  "1644" : {
-    "kind" : "pelicula"
+  "13738": {
+   "parts": [
+    {
+     "title": "Mentes Criminales: Conducta sospechosa (2011)",
+     "match": "\\(2011\\)",
+     "search": [
+      "Mentes Criminales: Conducta sospechosa",
+      "Criminal Minds: Suspect Behavior"
+     ],
+     "year": 2011
+    },
+    {
+     "title": "Mentes Criminales: Sin fronteras (2015)",
+     "match": "\\(2015\\)",
+     "search": [
+      "Mentes Criminales: Sin fronteras",
+      "Criminal Minds: Beyond Borders"
+     ],
+     "year": 2015
+    }
+   ]
   },
-  "4574" : {
-    "kind" : "pelicula"
-  },
-  "4630" : {
-    "tmdb_id" : 76949
-  },
-  "5506" : {
-    "tmdb_id" : 71790
-  },
-  "5797" : {
-    "kind" : "pelicula"
-  },
-  "6029" : {
-    "assume_seasons" : [
-      1
-    ],
-    "kind" : "serie"
-  },
-  "6913" : {
-    "tmdb_id" : 34307
-  },
-  "7018" : {
-    "tmdb_id" : 4614
-  },
-  "10561" : {
-    "tmdb_id" : 1431
-  },
-  "10974" : {
-    "tmdb_id" : 201992
-  },
-  "12507" : {
-    "tmdb_id" : 124271
-  },
-  "12702" : {
-    "assume_seasons" : [
-      1
-    ],
-    "kind" : "serie"
-  },
-  "13528" : {
-    "tmdb_id" : 66661
-  },
-  "16089" : {
-    "tmdb_id" : 250670
-  },
-  "17463" : {
-    "tmdb_id" : 95825
-  },
-  "17498" : {
-    "tmdb_id" : 202282
-  },
-  "17541" : {
-    "tmdb_id" : 270462
-  },
-  "20441" : {
-    "tmdb_id" : 130523
-  },
-  "21297" : {
-    "tmdb_id" : 62126
+  "6376": {
+   "parent": "El Coche Fantástico (1982)",
+   "parts": [
+    {
+     "title": "El Coche Fantástico (2008)",
+     "match": "\\(2008\\)",
+     "search": [
+      "El Coche Fantástico",
+      "Knight Rider"
+     ],
+     "year": 2008
+    }
+   ]
   }
+ },
+ "1013738": {
+  "kind": "serie",
+  "assume_seasons": [
+   1
+  ]
+ },
+ "files": {
+  "6548": {
+   "sticker.webp": {
+    "ignore": true
+   }
+  }
+ }
 }

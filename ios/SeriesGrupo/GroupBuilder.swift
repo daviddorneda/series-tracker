@@ -138,14 +138,67 @@ enum GroupBuilder {
         return out
     }
 
+    /// Temas con más de una serie dentro (overrides.json -> "split"): se separan por nombre de archivo.
+    struct SplitPart {
+        var title: String
+        var match: NSRegularExpression
+        var search: [String]?
+        var year: Int?
+    }
+
+    struct SplitSpec {
+        var parent: String?
+        var parts: [SplitPart]
+    }
+
+    static func loadSplits() -> [Int: SplitSpec] {
+        guard let url = Bundle.main.url(forResource: "overrides", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let obj = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any],
+              let split = obj["split"] as? [String: Any] else { return [:] }
+        var out: [Int: SplitSpec] = [:]
+        for (k, v) in split {
+            guard let id = Int(k), let d = v as? [String: Any], let parts = d["parts"] as? [[String: Any]] else { continue }
+            var spec = SplitSpec(parent: d["parent"] as? String, parts: [])
+            for p in parts {
+                guard let title = p["title"] as? String, let m = p["match"] as? String,
+                      let rx = try? NSRegularExpression(pattern: m, options: .caseInsensitive) else { continue }
+                spec.parts.append(SplitPart(title: title, match: rx, search: p["search"] as? [String], year: p["year"] as? Int))
+            }
+            out[id] = spec
+        }
+        return out
+    }
+
     // MARK: construcción del catálogo
 
-    static func build(topics: [Int: TopicRec],
+    static func build(topics topicsIn: [Int: TopicRec],
                       files: [IndexedFile],
-                      tvdbTopics: Set<Int>,
-                      overrides: [Int: TopicOverride]) -> GroupFile {
+                      tvdbTopics tvdbIn: Set<Int>,
+                      overrides: [Int: TopicOverride],
+                      splits: [Int: SplitSpec] = GroupBuilder.loadSplits()) -> GroupFile {
+        var topics = topicsIn
+        var tvdbTopics = tvdbIn
         var byTopic: [Int: [IndexedFile]] = [:]
         for f in files { byTopic[f.topic, default: []].append(f) }
+
+        // Cada trozo separado es un tema virtual con id = tema + 1.000.000 × n (igual que parse_export.py).
+        var extra: [Int: (search: [String]?, year: Int?)] = [:]
+        for (tid, spec) in splits {
+            guard var parent = topics[tid] else { continue }
+            var rest = byTopic[tid] ?? []
+            for (i, part) in spec.parts.enumerated() {
+                let vid = tid + 1_000_000 * (i + 1)
+                let sel = rest.filter { part.match.firstMatch(in: $0.name, options: [], range: full($0.name)) != nil }
+                rest = rest.filter { part.match.firstMatch(in: $0.name, options: [], range: full($0.name)) == nil }
+                topics[vid] = TopicRec(id: vid, name: part.title, created: parent.created, isGeneral: false)
+                byTopic[vid] = sel
+                extra[vid] = (part.search, part.year)
+                if tvdbTopics.contains(tid) { tvdbTopics.insert(vid) }
+            }
+            byTopic[tid] = rest
+            if let p = spec.parent { parent.name = p; topics[tid] = parent }
+        }
 
         var series: [GroupSeries] = []
         var others: [OtherTopic] = []
@@ -156,7 +209,9 @@ enum GroupBuilder {
             if t.isGeneral || ov.ignore || ignoredTitles.contains(low) { continue }
 
             let fs = byTopic[tid] ?? []
-            let (names, year) = cleanTitle(t.name)
+            var (names, year) = cleanTitle(t.name)
+            if let s = extra[tid]?.search { names = s }
+            if let y = extra[tid]?.year { year = y }
             let size = Double(fs.reduce(Int64(0)) { $0 + $1.size }) / 1e9
             let sizeGb = (size * 100).rounded() / 100
             let last = fs.map { $0.date }.max() ?? t.created

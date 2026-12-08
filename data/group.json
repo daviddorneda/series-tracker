@@ -1,6 +1,6 @@
 {
  "source": "🍿",
- "generated_at": "2026-12-08T18:19:09+00:00",
+ "generated_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
    "topic_id": 1980,
@@ -2323,20 +2323,20 @@
   },
   {
    "topic_id": 6376,
-   "title": "El Coche Fantastico (1982)",
+   "title": "El Coche Fantástico (1982)",
    "search_names": [
-    "El Coche Fantastico"
+    "El Coche Fantástico"
    ],
    "year_hint": 1982,
-   "file_count": 131,
-   "size_gb": 199.83,
+   "file_count": 90,
+   "size_gb": 118.04,
    "created": "2023-08-11",
-   "last_activity": "2023-08-14",
+   "last_activity": "2023-08-11",
    "kind": "serie",
    "order": "tmdb",
    "seasons": {
     "1": {
-     "packed": 37,
+     "packed": 0,
      "episodes": [
       1,
       2,
@@ -2444,12 +2444,35 @@
       21,
       22
      ]
-    },
+    }
+   },
+   "unrecognized_files": 0,
+   "unrecognized": []
+  },
+  {
+   "topic_id": 1006376,
+   "title": "El Coche Fantástico (2008)",
+   "search_names": [
+    "El Coche Fantástico",
+    "Knight Rider"
+   ],
+   "year_hint": 2008,
+   "file_count": 41,
+   "size_gb": 81.79,
+   "created": "2023-08-11",
+   "last_activity": "2023-08-14",
+   "kind": "serie",
+   "order": "tmdb",
+   "seasons": {
     "0": {
      "packed": 0,
      "episodes": [
       1
      ]
+    },
+    "1": {
+     "packed": 37,
+     "episodes": []
     }
    },
    "unrecognized_files": 0,
@@ -6127,19 +6150,19 @@
     "Mentes Criminales"
    ],
    "year_hint": 2005,
-   "file_count": 476,
-   "size_gb": 950.45,
+   "file_count": 420,
+   "size_gb": 837.92,
    "created": "2024-03-05",
    "last_activity": "2025-12-13",
    "kind": "serie",
    "order": "tmdb",
    "seasons": {
     "1": {
-     "packed": 52,
+     "packed": 30,
      "episodes": []
     },
     "2": {
-     "packed": 51,
+     "packed": 32,
      "episodes": []
     },
     "3": {
@@ -6229,6 +6252,30 @@
      ]
     }
    },
+   "unrecognized_files": 0,
+   "unrecognized": []
+  },
+  {
+   "topic_id": 1013738,
+   "title": "Mentes Criminales: Conducta sospechosa (2011)",
+   "search_names": [
+    "Mentes Criminales: Conducta sospechosa",
+    "Criminal Minds: Suspect Behavior"
+   ],
+   "year_hint": 2011,
+   "file_count": 15,
+   "size_gb": 30.29,
+   "created": "2024-03-05",
+   "last_activity": "2024-04-10",
+   "kind": "serie",
+   "order": "tmdb",
+   "seasons": {
+    "1": {
+     "packed": 0,
+     "episodes": [],
+     "assumed": true
+    }
+   },
    "unrecognized_files": 15,
    "unrecognized": [
     {
@@ -6236,6 +6283,33 @@
      "count": 15
     }
    ]
+  },
+  {
+   "topic_id": 2013738,
+   "title": "Mentes Criminales: Sin fronteras (2015)",
+   "search_names": [
+    "Mentes Criminales: Sin fronteras",
+    "Criminal Minds: Beyond Borders"
+   ],
+   "year_hint": 2015,
+   "file_count": 41,
+   "size_gb": 82.25,
+   "created": "2024-03-05",
+   "last_activity": "2024-04-11",
+   "kind": "serie",
+   "order": "tmdb",
+   "seasons": {
+    "1": {
+     "packed": 22,
+     "episodes": []
+    },
+    "2": {
+     "packed": 19,
+     "episodes": []
+    }
+   },
+   "unrecognized_files": 0,
+   "unrecognized": []
   },
   {
    "topic_id": 15813,
@@ -6429,23 +6503,23 @@
     "Narcos"
    ],
    "year_hint": null,
-   "file_count": 95,
-   "size_gb": 181.34,
+   "file_count": 64,
+   "size_gb": 119.67,
    "created": "2023-08-18",
-   "last_activity": "2023-11-12",
+   "last_activity": "2023-08-18",
    "kind": "serie",
    "order": "tmdb",
    "seasons": {
     "1": {
-     "packed": 31,
+     "packed": 21,
      "episodes": []
     },
     "2": {
-     "packed": 36,
+     "packed": 26,
      "episodes": []
     },
     "3": {
-     "packed": 25,
+     "packed": 14,
      "episodes": []
     }
    },
@@ -6456,6 +6530,37 @@
      "count": 3
     }
    ]
+  },
+  {
+   "topic_id": 1006548,
+   "title": "Narcos México",
+   "search_names": [
+    "Narcos: México",
+    "Narcos México"
+   ],
+   "year_hint": null,
+   "file_count": 31,
+   "size_gb": 61.67,
+   "created": "2023-08-18",
+   "last_activity": "2023-11-12",
+   "kind": "serie",
+   "order": "tmdb",
+   "seasons": {
+    "1": {
+     "packed": 10,
+     "episodes": []
+    },
+    "2": {
+     "packed": 10,
+     "episodes": []
+    },
+    "3": {
+     "packed": 11,
+     "episodes": []
+    }
+   },
+   "unrecognized_files": 0,
+   "unrecognized": []
   },
   {
    "topic_id": 12507,
@@ -8898,25 +9003,16 @@
     "The Blacklist"
    ],
    "year_hint": null,
-   "file_count": 87,
-   "size_gb": 156.42,
+   "file_count": 79,
+   "size_gb": 150.1,
    "created": "2023-04-29",
-   "last_activity": "2025-12-11",
+   "last_activity": "2024-04-19",
    "kind": "serie",
    "order": "tmdb",
    "seasons": {
     "1": {
      "packed": 6,
-     "episodes": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
+     "episodes": []
     },
     "2": {
      "packed": 6,
@@ -8953,6 +9049,38 @@
     "10": {
      "packed": 13,
      "episodes": []
+    }
+   },
+   "unrecognized_files": 0,
+   "unrecognized": []
+  },
+  {
+   "topic_id": 1001495,
+   "title": "The Blacklist: Redemption",
+   "search_names": [
+    "The Blacklist: Redemption",
+    "The Blacklist Redemption"
+   ],
+   "year_hint": null,
+   "file_count": 8,
+   "size_gb": 6.32,
+   "created": "2023-04-29",
+   "last_activity": "2025-12-11",
+   "kind": "serie",
+   "order": "tmdb",
+   "seasons": {
+    "1": {
+     "packed": 0,
+     "episodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
     }
    },
    "unrecognized_files": 0,

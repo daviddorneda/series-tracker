@@ -99,7 +99,7 @@ def main():
         if m.get("type") == "service" and m.get("action") == "topic_created":
             topics[m["id"]] = {"title": m.get("title", "").strip(), "created": m["date"]}
 
-    per = defaultdict(lambda: {"files": [], "dates": [], "size": 0, "tvdb": False})
+    per = defaultdict(lambda: {"files": [], "sizes": [], "fdates": [], "dates": [], "size": 0, "tvdb": False})
     for m in msgs:
         if m.get("type") != "message":
             continue
@@ -114,15 +114,43 @@ def main():
         fn = m.get("file_name")
         if fn:
             p["files"].append(fn)
+            p["sizes"].append(m.get("file_size") or 0)
+            p["fdates"].append(m["date"])
             p["size"] += m.get("file_size") or 0
+
+    # Temas con más de una serie dentro (overrides.json -> "split"): se separan por nombre de archivo.
+    for tid_s, spec in (overrides.get("split") or {}).items():
+        tid = int(tid_s)
+        if tid not in topics:
+            continue
+        p = per[tid]
+        rest = list(zip(p["files"], p["sizes"], p["fdates"]))
+        for i, part in enumerate(spec.get("parts", []), 1):
+            rx = re.compile(part["match"], re.I)
+            sel = [x for x in rest if rx.search(x[0])]
+            rest = [x for x in rest if not rx.search(x[0])]
+            vid = tid + 1_000_000 * i
+            topics[vid] = {"title": part["title"], "created": topics[tid]["created"],
+                           "search": part.get("search"), "year": part.get("year")}
+            per[vid] = {"files": [x[0] for x in sel], "sizes": [x[1] for x in sel],
+                        "fdates": [x[2] for x in sel], "dates": [x[2] for x in sel],
+                        "size": sum(x[1] for x in sel), "tvdb": p["tvdb"]}
+        p["files"], p["sizes"], p["fdates"] = [x[0] for x in rest], [x[1] for x in rest], [x[2] for x in rest]
+        p["dates"], p["size"] = list(p["fdates"]), sum(p["sizes"])
+        if spec.get("parent"):
+            topics[tid]["title"] = spec["parent"]
 
     series, others = [], []
     for tid, t in topics.items():
-        p = per.get(tid, {"files": [], "dates": [], "size": 0, "tvdb": False})
+        p = per.get(tid, {"files": [], "sizes": [], "fdates": [], "dates": [], "size": 0, "tvdb": False})
         ov = overrides.get(str(tid), {})
         if ov.get("ignore") or plain(t["title"]) in IGNORED_TITLES:
             continue
         names, year = clean_title(t["title"])
+        if t.get("search"):
+            names = t["search"]
+        if t.get("year"):
+            year = t["year"]
         base = {
             "topic_id": tid,
             "title": t["title"],
