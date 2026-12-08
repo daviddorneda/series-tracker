@@ -18,6 +18,36 @@ private struct TGState: Codable {
     var fullSyncAt: Foundation.Date?
 }
 
+// Estructura del fichero que se exporta (JSON legible, para revisar el grupo fuera de la app).
+private struct ExportFile: Encodable {
+    var name: String
+    var size: Int64
+    var date: String
+}
+
+private struct ExportTopic: Encodable {
+    var id: Int
+    var name: String
+    var created: String
+    var fileCount: Int
+    var files: [ExportFile]
+}
+
+private struct ExportIndexMessage: Encodable {
+    var date: String
+    var text: String
+}
+
+private struct ExportDoc: Encodable {
+    var exportedAt: String
+    var chatId: Int64
+    var topicCount: Int
+    var fileCount: Int
+    var topics: [ExportTopic]
+    var indexTopic: String?
+    var indexMessages: [ExportIndexMessage]
+}
+
 @MainActor
 final class TelegramService: ObservableObject {
     enum Stage: Equatable {
@@ -34,6 +64,8 @@ final class TelegramService: ObservableObject {
     @Published private(set) var fileCount = 0
     @Published private(set) var topicCount = 0
     @Published private(set) var hasCredentials: Bool
+    @Published private(set) var exportURL: URL?
+    @Published private(set) var isExporting = false
 
     private var manager: TDLibClientManager?
     private var client: TDLibClient?
@@ -348,6 +380,66 @@ final class TelegramService: ObservableObject {
         let se = GroupBuilder.seasonOf(name)
         return IndexedFile(id: m.id, topic: t.forumTopicId, name: name, size: size, date: m.date,
                            season: se?.0, episode: se?.1)
+    }
+
+    // MARK: exportar el grupo
+
+    /// Genera un JSON con los temas, los archivos de cada tema y los mensajes del tema "Índice".
+    func prepareExport() async {
+        guard let client, let chat = chatId, !isExporting else { return }
+        isExporting = true
+        exportURL = nil
+        message = nil
+        defer { isExporting = false; progress = "" }
+        do {
+            if state.syncedAt == nil { await sync(full: true) }
+            progress = "Leyendo el índice…"
+            let topics = Dictionary(state.topics.map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
+
+            var indexName: String?
+            var indexMessages: [ExportIndexMessage] = []
+            if let idx = state.topics.first(where: { GroupBuilder.plain($0.name).contains("ndice") }) {
+                indexName = idx.name
+                var from: Int64 = 0
+                while true {
+                    let res = try await client.searchChatMessages(
+                        chatId: chat, filter: nil, fromMessageId: from, limit: 100, offset: 0, query: "",
+                        senderId: nil, topicId: .messageTopicForum(MessageTopicForum(forumTopicId: idx.id)))
+                    if res.messages.isEmpty { break }
+                    for m in res.messages {
+                        if case .messageText(let t) = m.content, !t.text.text.isEmpty {
+                            indexMessages.append(ExportIndexMessage(date: Self.iso(m.date), text: t.text.text))
+                        }
+                    }
+                    from = res.nextFromMessageId
+                    if from == 0 { break }
+                }
+                indexMessages.reverse()      // de más antiguo a más reciente
+            }
+
+            var byTopic: [Int: [IndexedFile]] = [:]
+            for f in state.files { byTopic[f.topic, default: []].append(f) }
+            let out = topics.values.sorted { $0.id < $1.id }.map { t -> ExportTopic in
+                let fs = (byTopic[t.id] ?? []).sorted { $0.date < $1.date }
+                return ExportTopic(id: t.id, name: t.name, created: Self.iso(t.created), fileCount: fs.count,
+                                   files: fs.map { ExportFile(name: $0.name, size: $0.size, date: Self.iso($0.date)) })
+            }
+            let doc = ExportDoc(exportedAt: Self.iso(Int(Foundation.Date().timeIntervalSince1970)), chatId: chat,
+                                topicCount: out.count, fileCount: state.files.count, topics: out,
+                                indexTopic: indexName, indexMessages: indexMessages)
+            let enc = JSONEncoder()
+            enc.keyEncodingStrategy = .convertToSnakeCase
+            enc.outputFormatting = [.prettyPrinted, .withoutEscapingSlashes]
+            let url = FileManager.default.temporaryDirectory.appendingPathComponent("capitulo_grupo.json")
+            try enc.encode(doc).write(to: url, options: .atomic)
+            exportURL = url
+        } catch {
+            fail(error)
+        }
+    }
+
+    private static func iso(_ unix: Int) -> String {
+        ISO8601DateFormatter().string(from: Foundation.Date(timeIntervalSince1970: TimeInterval(unix)))
     }
 
     // MARK: cambios en vivo (con la app abierta)

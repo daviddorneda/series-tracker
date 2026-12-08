@@ -116,6 +116,21 @@ struct TelegramView: View {
         }
 
         Section {
+            Button("Preparar exportación del grupo") { Task { await tg.prepareExport() } }
+                .disabled(tg.chatId == nil || tg.isSyncing || tg.isExporting)
+            if tg.isExporting {
+                HStack { ProgressView(); Text(tg.progress.isEmpty ? "Preparando…" : tg.progress).font(.footnote).padding(.leading, 8) }
+            }
+            if let url = tg.exportURL {
+                ShareLink(item: url) { Label("Compartir el fichero (JSON)", systemImage: "square.and.arrow.up") }
+            }
+        } header: {
+            Text("Exportar")
+        } footer: {
+            Text("Genera un JSON con todos los temas, el nombre de los archivos de cada tema y los mensajes del tema Índice, para revisarlo fuera de la app.")
+        }
+
+        Section {
             Button("Cerrar sesión de Telegram", role: .destructive) { tg.logOut() }
         } footer: {
             Text("Tampoco pasa nada si no la cierras: puedes ver y cerrar esta sesión desde Telegram → Ajustes → Dispositivos.")
