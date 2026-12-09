@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:10:38+00:00",
+ "generated_at": "2026-12-09T18:58:11+00:00",
  "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
@@ -4355,10 +4355,10 @@
    "last_air": "2026-11-18",
    "tmdb_seasons": 3,
    "tmdb_aired_seasons": 3,
-   "next_air": "2026-12-08",
+   "next_air": "2026-12-09",
    "next_ep": {
     "season": 3,
-    "episode": 44
+    "episode": 45
    },
    "group_seasons": [
     1
@@ -4817,7 +4817,7 @@
    "tmdb_status": "Returning Series",
    "network": "FOX",
    "first_air": "1989-12-17",
-   "last_air": "2026-11-29",
+   "last_air": "2026-12-06",
    "tmdb_seasons": 38,
    "tmdb_aired_seasons": 38,
    "next_air": "2026-12-13",
@@ -5334,7 +5334,7 @@
    "original_name": "Maxton Hall – Die Welt zwischen uns",
    "match": "manual",
    "poster": "/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-   "estado": "renovada",
+   "estado": "emision",
    "tmdb_status": "Returning Series",
    "network": "Prime Video",
    "first_air": "2024-05-09",
@@ -6064,10 +6064,10 @@
    "last_air": "2026-11-17",
    "tmdb_seasons": 24,
    "tmdb_aired_seasons": 24,
-   "next_air": "2026-12-08",
+   "next_air": "2027-01-12",
    "next_ep": {
     "season": 24,
-    "episode": 8
+    "episode": 9
    },
    "group_seasons": [
     1,
