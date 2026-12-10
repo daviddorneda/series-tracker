@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:58:11+00:00",
+ "generated_at": "2026-12-10T20:53:38+00:00",
  "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
@@ -1374,10 +1374,10 @@
    "last_air": "2026-11-18",
    "tmdb_seasons": 15,
    "tmdb_aired_seasons": 15,
-   "next_air": "2026-12-09",
+   "next_air": "2027-01-06",
    "next_ep": {
     "season": 15,
-    "episode": 8
+    "episode": 9
    },
    "group_seasons": [
     1,
@@ -1524,10 +1524,10 @@
    "last_air": "2026-11-18",
    "tmdb_seasons": 12,
    "tmdb_aired_seasons": 12,
-   "next_air": "2026-12-09",
+   "next_air": "2027-01-06",
    "next_ep": {
     "season": 12,
-    "episode": 8
+    "episode": 9
    },
    "group_seasons": [
     1,
@@ -1615,10 +1615,10 @@
    "last_air": "2026-11-18",
    "tmdb_seasons": 14,
    "tmdb_aired_seasons": 14,
-   "next_air": "2026-12-09",
+   "next_air": "2027-01-06",
    "next_ep": {
     "season": 14,
-    "episode": 8
+    "episode": 9
    },
    "group_seasons": [
     1,
@@ -4355,10 +4355,10 @@
    "last_air": "2026-11-18",
    "tmdb_seasons": 3,
    "tmdb_aired_seasons": 3,
-   "next_air": "2026-12-09",
+   "next_air": "2026-12-10",
    "next_ep": {
     "season": 3,
-    "episode": 45
+    "episode": 46
    },
    "group_seasons": [
     1
@@ -5338,13 +5338,13 @@
    "tmdb_status": "Returning Series",
    "network": "Prime Video",
    "first_air": "2024-05-09",
-   "last_air": "2025-11-28",
+   "last_air": "2026-12-09",
    "tmdb_seasons": 3,
-   "tmdb_aired_seasons": 2,
-   "next_air": "2026-12-09",
+   "tmdb_aired_seasons": 3,
+   "next_air": "2026-12-16",
    "next_ep": {
     "season": 3,
-    "episode": 1
+    "episode": 3
    },
    "group_seasons": [
     1,
@@ -5362,7 +5362,9 @@
      "tmdb_eps": 6
     }
    },
-   "missing": [],
+   "missing": [
+    3
+   ],
    "partial": [],
    "size_gb": 29.81,
    "files": 14,
