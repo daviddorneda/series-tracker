@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:53:38+00:00",
+ "generated_at": "2026-12-11T21:58:14+00:00",
  "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
@@ -4355,10 +4355,10 @@
    "last_air": "2026-11-18",
    "tmdb_seasons": 3,
    "tmdb_aired_seasons": 3,
-   "next_air": "2026-12-10",
+   "next_air": "2026-12-14",
    "next_ep": {
     "season": 3,
-    "episode": 46
+    "episode": 47
    },
    "group_seasons": [
     1
