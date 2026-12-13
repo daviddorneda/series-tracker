@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:43:33+00:00",
+ "generated_at": "2026-12-13T19:55:36+00:00",
  "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
@@ -9004,7 +9004,7 @@
    "tmdb_status": "Returning Series",
    "network": "Paramount+",
    "first_air": "2022-11-13",
-   "last_air": "2026-12-04",
+   "last_air": "2026-12-11",
    "tmdb_seasons": 4,
    "tmdb_aired_seasons": 4,
    "next_air": "2026-12-18",
