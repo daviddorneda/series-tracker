@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:55:36+00:00",
+ "generated_at": "2026-12-14T22:37:15+00:00",
  "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
@@ -1521,7 +1521,7 @@
    "tmdb_status": "Returning Series",
    "network": "NBC",
    "first_air": "2015-11-17",
-   "last_air": "2026-11-18",
+   "last_air": "2026-12-09",
    "tmdb_seasons": 12,
    "tmdb_aired_seasons": 12,
    "next_air": "2027-01-06",
@@ -3295,7 +3295,7 @@
    "tmdb_status": "Returning Series",
    "network": "CBS",
    "first_air": "2022-10-07",
-   "last_air": "2026-11-13",
+   "last_air": "2026-12-11",
    "tmdb_seasons": 5,
    "tmdb_aired_seasons": 5,
    "next_air": "2026-12-18",
@@ -4817,13 +4817,13 @@
    "tmdb_status": "Returning Series",
    "network": "FOX",
    "first_air": "1989-12-17",
-   "last_air": "2026-12-06",
+   "last_air": "2026-12-13",
    "tmdb_seasons": 46,
    "tmdb_aired_seasons": 38,
-   "next_air": "2026-12-13",
+   "next_air": "2026-12-20",
    "next_ep": {
     "season": 38,
-    "episode": 11
+    "episode": 12
    },
    "group_seasons": [
     1,
@@ -6063,7 +6063,7 @@
    "tmdb_status": "Returning Series",
    "network": "CBS",
    "first_air": "2003-09-23",
-   "last_air": "2026-11-17",
+   "last_air": "2026-12-08",
    "tmdb_seasons": 24,
    "tmdb_aired_seasons": 24,
    "next_air": "2027-01-12",
@@ -8999,7 +8999,7 @@
    "tmdb_name": "Tulsa King",
    "original_name": "Tulsa King",
    "match": "exacta",
-   "poster": "/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+   "poster": "/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
    "estado": "emision",
    "tmdb_status": "Returning Series",
    "network": "Paramount+",
