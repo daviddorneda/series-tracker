@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:09:44+00:00",
+ "generated_at": "2026-12-16T15:58:10+00:00",
  "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
@@ -4355,10 +4355,10 @@
    "last_air": "2026-11-18",
    "tmdb_seasons": 3,
    "tmdb_aired_seasons": 3,
-   "next_air": "2026-12-15",
+   "next_air": "2026-12-16",
    "next_ep": {
     "season": 3,
-    "episode": 48
+    "episode": 49
    },
    "group_seasons": [
     1
@@ -8828,7 +8828,7 @@
    "tmdb_name": "Tierra de mafiosos",
    "original_name": "MobLand",
    "match": "exacta",
-   "poster": "/xOBnonAeHiZuiTPOLBFMFSPI6jy.jpg",
+   "poster": "/eTPbSopejE9fQeloyJiBTOSFKKh.jpg",
    "estado": "renovada",
    "tmdb_status": "Returning Series",
    "network": "Paramount+",
