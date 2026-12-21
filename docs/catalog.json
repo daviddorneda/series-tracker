@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:49:28+00:00",
+ "generated_at": "2026-12-21T12:58:19+00:00",
  "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
@@ -937,15 +937,18 @@
    "original_name": "Bob's Burgers",
    "match": "manual",
    "poster": "/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
-   "estado": "sin_confirmar",
+   "estado": "renovada",
    "tmdb_status": "Returning Series",
    "network": "FOX",
    "first_air": "2011-01-09",
    "last_air": "2026-05-17",
-   "tmdb_seasons": 16,
+   "tmdb_seasons": 17,
    "tmdb_aired_seasons": 16,
-   "next_air": null,
-   "next_ep": null,
+   "next_air": "2027-02-21",
+   "next_ep": {
+    "season": 17,
+    "episode": 1
+   },
    "group_seasons": [
     1,
     2,
@@ -4820,10 +4823,10 @@
    "last_air": "2026-12-13",
    "tmdb_seasons": 38,
    "tmdb_aired_seasons": 38,
-   "next_air": "2026-12-20",
+   "next_air": "2026-12-27",
    "next_ep": {
     "season": 38,
-    "episode": 12
+    "episode": 13
    },
    "group_seasons": [
     1,
