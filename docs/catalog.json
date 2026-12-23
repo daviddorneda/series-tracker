@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:41:47+00:00",
+ "generated_at": "2026-12-23T12:18:04+00:00",
  "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
@@ -3806,7 +3806,7 @@
    "tmdb_status": "Returning Series",
    "network": "Telecinco",
    "first_air": "2007-04-22",
-   "last_air": "2026-12-07",
+   "last_air": "2026-12-21",
    "tmdb_seasons": 18,
    "tmdb_aired_seasons": 17,
    "next_air": null,
@@ -4355,10 +4355,10 @@
    "last_air": "2026-11-18",
    "tmdb_seasons": 3,
    "tmdb_aired_seasons": 3,
-   "next_air": "2026-12-22",
+   "next_air": "2026-12-23",
    "next_ep": {
     "season": 3,
-    "episode": 51
+    "episode": 52
    },
    "group_seasons": [
     1
@@ -6552,15 +6552,18 @@
    "original_name": "Family Guy",
    "match": "exacta",
    "poster": "/oalgdH3vglKvg1SB4OaMyoJ29sx.jpg",
-   "estado": "sin_confirmar",
+   "estado": "renovada",
    "tmdb_status": "Returning Series",
    "network": "FOX",
    "first_air": "1999-01-31",
    "last_air": "2026-05-17",
-   "tmdb_seasons": 24,
+   "tmdb_seasons": 25,
    "tmdb_aired_seasons": 24,
-   "next_air": null,
-   "next_ep": null,
+   "next_air": "2027-02-21",
+   "next_ep": {
+    "season": 25,
+    "episode": 1
+   },
    "group_seasons": [
     1,
     2,
@@ -8574,7 +8577,7 @@
    "tmdb_status": "Returning Series",
    "network": "ABC",
    "first_air": "2018-10-16",
-   "last_air": "2026-08-12",
+   "last_air": "2026-05-04",
    "tmdb_seasons": 9,
    "tmdb_aired_seasons": 8,
    "next_air": "2027-01-06",
