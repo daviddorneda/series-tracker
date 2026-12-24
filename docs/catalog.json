@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:18:04+00:00",
+ "generated_at": "2026-12-24T12:26:45+00:00",
  "group_parsed_at": "2026-12-08T19:09:52+00:00",
  "series": [
   {
@@ -3298,7 +3298,7 @@
    "tmdb_status": "Returning Series",
    "network": "CBS",
    "first_air": "2022-10-07",
-   "last_air": "2026-12-11",
+   "last_air": "2026-12-18",
    "tmdb_seasons": 5,
    "tmdb_aired_seasons": 5,
    "next_air": "2027-01-08",
@@ -4348,18 +4348,15 @@
    "original_name": "La Revuelta",
    "match": "manual",
    "poster": "/d0zSgj4gZkMGE6NEJIkCdulvfR2.jpg",
-   "estado": "emision",
+   "estado": "sin_confirmar",
    "tmdb_status": "Returning Series",
    "network": "La 1",
    "first_air": "2024-09-09",
    "last_air": "2026-11-18",
    "tmdb_seasons": 3,
    "tmdb_aired_seasons": 3,
-   "next_air": "2026-12-23",
-   "next_ep": {
-    "season": 3,
-    "episode": 52
-   },
+   "next_air": null,
+   "next_ep": null,
    "group_seasons": [
     1
    ],
@@ -5334,18 +5331,15 @@
    "original_name": "Maxton Hall – Die Welt zwischen uns",
    "match": "manual",
    "poster": "/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-   "estado": "emision",
-   "tmdb_status": "Returning Series",
+   "estado": "finalizada",
+   "tmdb_status": "Ended",
    "network": "Prime Video",
    "first_air": "2024-05-09",
    "last_air": "2026-12-16",
    "tmdb_seasons": 3,
    "tmdb_aired_seasons": 3,
-   "next_air": "2026-12-23",
-   "next_ep": {
-    "season": 3,
-    "episode": 5
-   },
+   "next_air": null,
+   "next_ep": null,
    "group_seasons": [
     1,
     2
